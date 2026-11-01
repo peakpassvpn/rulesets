@@ -19,7 +19,7 @@
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "f7533065e164cbe0cf24b488a77ca75b8e897923",
+      "commit": "aa3728d7070b52722ebb4f42ce373147250a2ab2",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },
@@ -23329,18 +23329,18 @@
         }
       },
       "cn-ip": {
-        "canonical_count": 9649,
-        "portable_count": 9649,
+        "canonical_count": 9652,
+        "portable_count": 9652,
         "omitted_from_portable_clients": {
           "unsupported_rules": 0
         },
         "clients": {
-          "mihomo": 9649,
-          "singbox": 9649,
-          "surge": 9649,
-          "loon": 9649,
-          "shadowrocket": 9649,
-          "quantumultx": 9649
+          "mihomo": 9652,
+          "singbox": 9652,
+          "surge": 9652,
+          "loon": 9652,
+          "shadowrocket": 9652,
+          "quantumultx": 9652
         }
       }
     }
@@ -23358,12 +23358,12 @@
     },
     {
       "path": "README.md",
-      "sha256": "e4fcc6c2da38862cfe0cad098a424367880a235a4927569c7455aeef5a3603bd",
+      "sha256": "960a5ebdd4540cab56ccf34ed8a94d074efece22970722b4e58936c63d1bb178",
       "size": 918751
     },
     {
       "path": "catalog.json",
-      "sha256": "3bc8e05b566872089ff9f00e0dac4a2f37ee369ce981cfab1039b59634fd591b",
+      "sha256": "31cfbc216faa4ee13fb951f2b035b022a89b43e4ff5af01173898c58d3500eee",
       "size": 1257680
     },
     {
@@ -25258,8 +25258,8 @@
     },
     {
       "path": "loon/cn-ip.list",
-      "sha256": "c9b3d1a0e58c704c3b5c963a76972776f76094902d3abaaeb8dbaeadfe8b0360",
-      "size": 340684
+      "sha256": "61748e08e1af42233a9fcc7d7eb27fb9ef67bc25032f83ba45e408c71f6a4ab0",
+      "size": 340794
     },
     {
       "path": "loon/cn.list",
@@ -33028,8 +33028,8 @@
     },
     {
       "path": "mihomo/cn-ip.yaml",
-      "sha256": "49762cd9bb1713a960cd5e79aa1d777815c44606747a88cd17c6962a679e3468",
-      "size": 292449
+      "sha256": "f85c8983ced2318e25afd35c6404858ef50e45006f7eeccdd296d25a450c92b9",
+      "size": 292544
     },
     {
       "path": "mihomo/cn.yaml",
@@ -40798,8 +40798,8 @@
     },
     {
       "path": "quantumultx/cn-ip.list",
-      "sha256": "eda6902a2d1491dce2e52f8bdb776260b55fe9977aefd7d652759f8d8e955378",
-      "size": 292439
+      "sha256": "28633e137602edf79a4c3c533c4c425cf2d789992b81b64d917707e43452f55f",
+      "size": 292534
     },
     {
       "path": "quantumultx/cn.list",
@@ -48568,8 +48568,8 @@
     },
     {
       "path": "shadowrocket/cn-ip.list",
-      "sha256": "c9b3d1a0e58c704c3b5c963a76972776f76094902d3abaaeb8dbaeadfe8b0360",
-      "size": 340684
+      "sha256": "61748e08e1af42233a9fcc7d7eb27fb9ef67bc25032f83ba45e408c71f6a4ab0",
+      "size": 340794
     },
     {
       "path": "shadowrocket/cn.list",
@@ -56338,8 +56338,8 @@
     },
     {
       "path": "singbox/cn-ip.srs",
-      "sha256": "e00c218388cd552180ec58c2789e5c42c8d840a0f2625e3003f3451ecaa8a879",
-      "size": 36402
+      "sha256": "655fb16c362d5ec83917a6547aca210df67b33b112460e6a1ce36be2ab16bb5a",
+      "size": 36413
     },
     {
       "path": "singbox/cn.srs",
@@ -64108,8 +64108,8 @@
     },
     {
       "path": "surge/cn-ip.list",
-      "sha256": "c9b3d1a0e58c704c3b5c963a76972776f76094902d3abaaeb8dbaeadfe8b0360",
-      "size": 340684
+      "sha256": "61748e08e1af42233a9fcc7d7eb27fb9ef67bc25032f83ba45e408c71f6a4ab0",
+      "size": 340794
     },
     {
       "path": "surge/cn.list",

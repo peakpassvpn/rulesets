@@ -9,7 +9,7 @@
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "f7533065e164cbe0cf24b488a77ca75b8e897923",
+      "commit": "aa3728d7070b52722ebb4f42ce373147250a2ab2",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },
