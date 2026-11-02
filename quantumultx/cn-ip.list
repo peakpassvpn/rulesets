@@ -2327,7 +2327,6 @@ ip-cidr,103.169.162.0/23,cn-ip
 ip-cidr,103.169.202.0/23,cn-ip
 ip-cidr,103.170.4.0/23,cn-ip
 ip-cidr,103.170.134.0/23,cn-ip
-ip-cidr,103.170.210.0/23,cn-ip
 ip-cidr,103.170.212.0/23,cn-ip
 ip-cidr,103.171.32.0/23,cn-ip
 ip-cidr,103.171.166.0/24,cn-ip
@@ -5893,7 +5892,7 @@ ip-cidr,203.217.164.0/22,cn-ip
 ip-cidr,203.223.16.0/24,cn-ip
 ip-cidr,203.223.21.0/24,cn-ip
 ip-cidr,203.223.22.0/23,cn-ip
-ip-cidr,206.109.70.0/23,cn-ip
+ip-cidr,206.109.71.0/24,cn-ip
 ip-cidr,206.109.75.0/24,cn-ip
 ip-cidr,210.2.0.0/19,cn-ip
 ip-cidr,210.5.0.0/19,cn-ip
@@ -8575,7 +8574,7 @@ ip6-cidr,2406:840:e900::/40,cn-ip
 ip6-cidr,2406:840:ea00::/40,cn-ip
 ip6-cidr,2406:840:eb06::/48,cn-ip
 ip6-cidr,2406:840:eb09::/48,cn-ip
-ip6-cidr,2406:840:eb0a::/47,cn-ip
+ip6-cidr,2406:840:eb0a::/48,cn-ip
 ip6-cidr,2406:840:eb0c::/47,cn-ip
 ip6-cidr,2406:840:eb0e::/48,cn-ip
 ip6-cidr,2406:840:eb10::/44,cn-ip
@@ -8795,7 +8794,6 @@ ip6-cidr,2406:840:fe26::/48,cn-ip
 ip6-cidr,2406:840:fe28::/45,cn-ip
 ip6-cidr,2406:840:fe30::/44,cn-ip
 ip6-cidr,2406:840:fe40::/44,cn-ip
-ip6-cidr,2406:840:fe51::/48,cn-ip
 ip6-cidr,2406:840:fe52::/47,cn-ip
 ip6-cidr,2406:840:fe54::/46,cn-ip
 ip6-cidr,2406:840:fe58::/45,cn-ip
@@ -9255,6 +9253,7 @@ ip6-cidr,2408:4004::/30,cn-ip
 ip6-cidr,2408:4008::/29,cn-ip
 ip6-cidr,2408:4010::/30,cn-ip
 ip6-cidr,2408:4014::/31,cn-ip
+ip6-cidr,2408:4016:1::/48,cn-ip
 ip6-cidr,2408:4016:2::/47,cn-ip
 ip6-cidr,2408:4016:4::/46,cn-ip
 ip6-cidr,2408:4016:8::/45,cn-ip
@@ -9537,7 +9536,9 @@ ip6-cidr,2a0a:d685:220::/43,cn-ip
 ip6-cidr,2a0a:d685:240::/42,cn-ip
 ip6-cidr,2a0a:d685:280::/41,cn-ip
 ip6-cidr,2a0a:d685:400::/40,cn-ip
-ip6-cidr,2a0a:d685:500::/45,cn-ip
+ip6-cidr,2a0a:d685:500::/46,cn-ip
+ip6-cidr,2a0a:d685:504::/48,cn-ip
+ip6-cidr,2a0a:d685:506::/47,cn-ip
 ip6-cidr,2a0a:d685:508::/48,cn-ip
 ip6-cidr,2a0a:d685:50a::/47,cn-ip
 ip6-cidr,2a0a:d685:50c::/46,cn-ip

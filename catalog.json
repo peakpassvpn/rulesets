@@ -3,17 +3,17 @@
   "sources": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "commit": "1daade8c4bb957d21d1f5c09c2b050d699e8e96c",
+      "commit": "01add61fbaf719b55673d969615cd328e80f214c",
       "license": "MIT",
       "url": "https://github.com/v2fly/domain-list-community"
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "aa3728d7070b52722ebb4f42ce373147250a2ab2",
+      "commit": "939c8f9be0c240c58d7f98ad71f6d288886ae261",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },
-    "ruleset_count": 1554
+    "ruleset_count": 1555
   },
   "rulesets": [
     {
@@ -47927,6 +47927,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/webex.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "webflow",
+      "upstream_key": "webflow",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/webflow.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/webflow.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/webflow.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/webflow.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/webflow.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/webflow.list",
           "format": "text",
           "requires_force_policy": true
         }

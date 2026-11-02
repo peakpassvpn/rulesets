@@ -107,6 +107,8 @@ host-suffix,bintray.com,category-dev
 host-suffix,bitvise.com,category-dev
 host-suffix,blazor.net,category-dev
 host-suffix,blogoverflow.com,category-dev
+host-suffix,bmonkeys.net,category-dev
+host-suffix,boldgrid.com,category-dev
 host-suffix,bootstrapcdn.com,category-dev
 host-suffix,botframework.com,category-dev
 host-suffix,botorch.org,category-dev
@@ -125,6 +127,7 @@ host-suffix,centos.org,category-dev
 host-suffix,chocolatey.org,category-dev
 host-suffix,clearlinux.org,category-dev
 host-suffix,clojure.org,category-dev
+host-suffix,cloudwp.dev,category-dev
 host-suffix,cnpmjs.org,category-dev
 host-suffix,codeberg.org,category-dev
 host-suffix,codeberg.page,category-dev
@@ -169,6 +172,7 @@ host-suffix,dot.net,category-dev
 host-suffix,dotdeb.org,category-dev
 host-suffix,draftjs.org,category-dev
 host-suffix,ecr.aws,category-dev
+host-suffix,editorx.com,category-dev
 host-suffix,electronjs.org,category-dev
 host-suffix,elegantthemes.com,category-dev
 host-suffix,elementary.io,category-dev
@@ -444,6 +448,7 @@ host-suffix,packagecloud.io,category-dev
 host-suffix,packagist.org,category-dev
 host-suffix,packer.io,category-dev
 host-suffix,paint.net,category-dev
+host-suffix,parastorage.com,category-dev
 host-suffix,parse.com,category-dev
 host-suffix,pcre.org,category-dev
 host-suffix,perl.org,category-dev
@@ -614,12 +619,22 @@ host-suffix,vscodeedu.com,category-dev
 host-suffix,w.org,category-dev
 host-suffix,wapm.io,category-dev
 host-suffix,wasmer.io,category-dev
+host-suffix,webflow-ext.com,category-dev
 host-suffix,webflow.com,category-dev
+host-suffix,webflow.io,category-dev
 host-suffix,webkit.org,category-dev
 host-suffix,webkitgtk.org,category-dev
 host-suffix,weblate.org,category-dev
 host-suffix,webobjects.com,category-dev
+host-suffix,website-files.com,category-dev
 host-suffix,wireshark.org,category-dev
+host-suffix,wix-code.com,category-dev
+host-suffix,wix.com,category-dev
+host-suffix,wixanswers.com,category-dev
+host-suffix,wixapps.net,category-dev
+host-suffix,wixmp.com,category-dev
+host-suffix,wixsite.com,category-dev
+host-suffix,wixstatic.com,category-dev
 host-suffix,wordcamp.org,category-dev
 host-suffix,wordpress.com,category-dev
 host-suffix,wordpress.net,category-dev

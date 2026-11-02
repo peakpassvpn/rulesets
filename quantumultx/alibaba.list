@@ -90,6 +90,7 @@ host-suffix,alisports.com,alibaba
 host-suffix,alitianji.com,alibaba
 host-suffix,alitrip.com,alibaba
 host-suffix,aliunicorn.com,alibaba
+host-suffix,alivecdn.com,alibaba
 host-suffix,aliway.com,alibaba
 host-suffix,aliwork.com,alibaba
 host-suffix,aliwx.com.cn,alibaba
@@ -187,6 +188,7 @@ host-suffix,hemamax.com,alibaba
 host-suffix,hemaos.com,alibaba
 host-suffix,hemashare.cn,alibaba
 host-suffix,hichina.com,alibaba
+host-suffix,hmxs.cn,alibaba
 host-suffix,hotfix-api.aliyuncs.com,alibaba
 host-suffix,hupan.com,alibaba
 host-suffix,hzchengdun.com,alibaba
@@ -246,6 +248,7 @@ host-suffix,m-now.cn,alibaba
 host-suffix,maitix.com,alibaba
 host-suffix,mappcloud.com,alibaba
 host-suffix,mashort.cn,alibaba
+host-suffix,mayibao.cn,alibaba
 host-suffix,mdeer.com,alibaba
 host-suffix,mei.com,alibaba
 host-suffix,miaostreet.com,alibaba

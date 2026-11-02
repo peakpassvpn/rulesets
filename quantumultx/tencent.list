@@ -457,6 +457,7 @@ host-suffix,tendbcluster.com,tencent
 host-suffix,tendis.net,tencent
 host-suffix,tengmed.com,tencent
 host-suffix,tenpay.com,tencent
+host-suffix,tenpayglobal.com,tencent
 host-suffix,testjrzk.net.cn,tencent
 host-suffix,testmeet.cn,tencent
 host-suffix,testwaf.com,tencent
@@ -512,6 +513,8 @@ host-suffix,weixinbridge.com,tencent
 host-suffix,weixinsxy.com,tencent
 host-suffix,weiyun.com,tencent
 host-suffix,werepository.com.cn,tencent
+host-suffix,wesure.cn,tencent
+host-suffix,wesure100.com,tencent
 host-suffix,wetv.vip,tencent
 host-suffix,wetvinfo.com,tencent
 host-suffix,weui.io,tencent

@@ -239,6 +239,7 @@ host-suffix,vodafone.com.tr,category-cas
 host-suffix,vodafone.de,category-cas
 host-suffix,vodafone.it,category-cas
 host-suffix,vodafone.nl,category-cas
+host-suffix,vodafoneziggo.nl,category-cas
 host-suffix,wisecoin.com,category-cas
 host-suffix,wiseid.com,category-cas
 host-suffix,wisekey.com,category-cas
@@ -247,3 +248,4 @@ host-suffix,ws.symantec.com,category-cas
 host-suffix,wsimg.com,category-cas
 host-suffix,x.co,category-cas
 host-suffix,zert.ch,category-cas
+host-suffix,ziggo.nl,category-cas
