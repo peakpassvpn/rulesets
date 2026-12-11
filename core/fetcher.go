@@ -8,6 +8,7 @@ import (
 	"net/http"
 	"os"
 	"os/exec"
+	"path"
 	"strings"
 	"sync"
 	"time"
@@ -106,7 +107,7 @@ func downloadWithRetry(client *http.Client, url, dest string, retries int) bool 
 				out.Close()
 
 				if err == nil {
-					if err := postProcessBinary(url, dest); err != nil {
+					if err := postProcessBinary(req.URL.Path, dest); err != nil {
 						fmt.Printf("⚠️ 警告：处理二进制文件失败 [%s]: %v\n", url, err)
 						os.Remove(dest)
 						return false
@@ -127,16 +128,13 @@ func downloadWithRetry(client *http.Client, url, dest string, retries int) bool 
 	return false
 }
 
-func postProcessBinary(url string, dest string) error {
-	lowerURL := strings.ToLower(url)
-
-	if strings.HasSuffix(lowerURL, ".srs") {
+func postProcessBinary(sourcePath, dest string) error {
+	switch strings.ToLower(path.Ext(sourcePath)) {
+	case ".srs":
 		return decodeSRS(dest)
-	}
-	if strings.HasSuffix(lowerURL, ".mrs") {
+	case ".mrs":
 		return decodeMRS(dest)
-	}
-	if strings.HasSuffix(lowerURL, ".json") {
+	case ".json":
 		return convertSingboxJSONToText(dest, dest)
 	}
 
