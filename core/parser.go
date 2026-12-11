@@ -3,10 +3,13 @@ package core
 import (
 	"bufio"
 	"fmt"
+	"math"
 	"net/netip"
 	"os"
 	"regexp"
 	"strings"
+
+	"gopkg.in/yaml.v3"
 )
 
 type Rule struct{ Type, Value string }
@@ -49,9 +52,11 @@ func parseRule(line, format, egernSection string) *Rule {
 		return nil
 	}
 
-	line = stripInlineRuleComments(line)
-	if line == "" {
-		return nil
+	if format != "egern" {
+		line = stripInlineRuleComments(line)
+		if line == "" {
+			return nil
+		}
 	}
 
 	var r *Rule
@@ -84,13 +89,26 @@ func parseRule(line, format, egernSection string) *Rule {
 	return r
 }
 
-func InferParser(filePath string) string {
-	f, err := os.Open(filePath)
+func readRuleLines(path string, visit func(string)) error {
+	f, err := os.Open(path)
 	if err != nil {
-		return "clash"
+		return err
 	}
 	defer f.Close()
 
+	scanner := bufio.NewScanner(f)
+	// Rules and comments have no format-defined line length limit.
+	scanner.Buffer(nil, math.MaxInt)
+	for scanner.Scan() {
+		visit(scanner.Text())
+	}
+	if err := scanner.Err(); err != nil {
+		return fmt.Errorf("%s: %w", path, err)
+	}
+	return nil
+}
+
+func InferParser(filePath string) (string, error) {
 	scores := make(map[string]int)
 	scoreLine := func(line string) {
 		line = strings.TrimSpace(line)
@@ -126,23 +144,21 @@ func InferParser(filePath string) string {
 	}
 
 	const checkLimit = 500
-	scanner := bufio.NewScanner(f)
 
 	rollingTail := make([]string, checkLimit)
 	tailIdx := 0
 	totalLines := 0
 
-	for scanner.Scan() {
-		line := scanner.Text()
+	err := readRuleLines(filePath, func(line string) {
 		if totalLines < checkLimit {
 			scoreLine(line)
 		}
 		rollingTail[tailIdx] = line
 		tailIdx = (tailIdx + 1) % checkLimit
 		totalLines++
-	}
-	if err := scanner.Err(); err != nil {
-		fmt.Printf("⚠️ 推断文件格式时发生读取错误: %v\n", err)
+	})
+	if err != nil {
+		return "", err
 	}
 
 	tailStart := totalLines - checkLimit
@@ -170,7 +186,7 @@ func InferParser(filePath string) string {
 			bestParser = parser
 		}
 	}
-	return bestParser
+	return bestParser, nil
 }
 
 func ParseClash(line string) *Rule {
@@ -199,7 +215,18 @@ func ParseEgern(line string, section string) *Rule {
 	} else if strings.HasPrefix(line, "-") {
 		line = strings.TrimSpace(line[1:])
 	}
-	line = strings.Trim(line, "'\"\t ")
+	plain := stripInlineRuleComments(line)
+	if plain != line && (strings.HasPrefix(line, "'") || strings.HasPrefix(line, "\"")) {
+		// A comment marker inside a quoted YAML scalar is part of the rule.
+		var value string
+		if yaml.Unmarshal([]byte(line), &value) == nil {
+			return egernRule(value, section)
+		}
+	}
+	return egernRule(strings.Trim(plain, "'\"\t "), section)
+}
+
+func egernRule(line, section string) *Rule {
 	if line == "" || strings.HasPrefix(line, "#") || strings.HasPrefix(line, "//") {
 		return nil
 	}

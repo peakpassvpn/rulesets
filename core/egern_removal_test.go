@@ -62,3 +62,11 @@ dest_port_set:
 		})
 	}
 }
+
+func TestEgernQuotedCommentMarkerRemainsPartOfRule(t *testing.T) {
+	line := `- '^before # after$' # this part is a comment`
+	want := Rule{Type: "DOMAIN-REGEX", Value: "^before # after$"}
+	if got := parseRule(line, "egern", "domain_regex_set"); got == nil || *got != want {
+		t.Fatalf("rule = %v, want %v", got, want)
+	}
+}
