@@ -269,6 +269,8 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 
 		if isAdd {
 			res.AddCount++
+			// Only prune with added rule types that every target can emit.
+			// An exact host may be needed by a client that omits regexes or wildcards.
 			if !isExactAdd {
 				if r.Type == "DOMAIN" {
 					rmDomains[r.Value] = true
@@ -278,12 +280,6 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 				}
 				if r.Type == "DOMAIN-KEYWORD" {
 					rmKeywords[r.Value] = true
-				}
-				if r.Type == "DOMAIN-REGEX" {
-					rmRegexes[r.Value] = true
-				}
-				if r.Type == "DOMAIN-WILDCARD" {
-					rmWildcards[r.Value] = true
 				}
 			} else {
 				addExact[*r] = true
