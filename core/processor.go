@@ -156,7 +156,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		ExactCounts:           make(map[string]int),
 	}
 
-	processLine := func(line string, parserType string, isAdd bool, isRm bool, upURL string) {
+	processLine := withHostsAliases(func(line string, parserType string, isAdd bool, isRm bool, upURL string) {
 		cleanLine := strings.TrimSpace(line)
 		if cleanLine == "" || strings.HasPrefix(cleanLine, "#") || strings.HasPrefix(cleanLine, "!") || strings.HasPrefix(cleanLine, "//") || strings.HasPrefix(cleanLine, "[") {
 			return
@@ -308,7 +308,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		default:
 			others[*r] = true
 		}
-	}
+	})
 
 	loadEgernUpstream := func(f *os.File, upURL string) {
 		scanner := bufio.NewScanner(f)
