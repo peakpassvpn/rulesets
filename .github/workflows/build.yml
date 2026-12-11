@@ -92,7 +92,6 @@ jobs:
             exit 0
           fi
           git -C "${publish_checkout}" commit -m "Update rulesets $(date -u +'%Y-%m-%d')"
-          git -C "${publish_checkout}" push origin publish
           tag="rulesets-$(date -u +'%Y%m%d%H%M%S')"
           git -C "${publish_checkout}" tag "${tag}"
-          git -C "${publish_checkout}" push origin "${tag}"
+          git -C "${publish_checkout}" push --atomic origin refs/heads/publish "refs/tags/${tag}"
