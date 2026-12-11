@@ -31,16 +31,25 @@ var (
 )
 
 func Parse(line, format string) *Rule {
-	line = strings.TrimSpace(line)
-	if line == "" || strings.HasPrefix(line, "#") || strings.HasPrefix(line, "//") || strings.HasPrefix(line, "!") || strings.HasPrefix(line, ";") || strings.HasPrefix(line, "[") {
-		return nil
-	}
+	return parseRule(line, format, "")
+}
 
+func stripInlineRuleComments(line string) string {
 	for _, commentMark := range []string{" #", "\t#", " //", "\t//"} {
 		if idx := strings.Index(line, commentMark); idx != -1 {
 			line = strings.TrimSpace(line[:idx])
 		}
 	}
+	return line
+}
+
+func parseRule(line, format, egernSection string) *Rule {
+	line = strings.TrimSpace(line)
+	if line == "" || strings.HasPrefix(line, "#") || strings.HasPrefix(line, "//") || strings.HasPrefix(line, "!") || strings.HasPrefix(line, ";") || strings.HasPrefix(line, "[") {
+		return nil
+	}
+
+	line = stripInlineRuleComments(line)
 	if line == "" {
 		return nil
 	}
@@ -62,7 +71,7 @@ func Parse(line, format string) *Rule {
 	case "white":
 		r = ParseWhite(line)
 	case "egern":
-		r = ParseEgern(line, "")
+		r = ParseEgern(line, egernSection)
 	case "surge", "shadowrocket", "loon", "quantumultx", "stash":
 		r = ParseAppleClients(line)
 	default:
@@ -150,6 +159,12 @@ func InferParser(filePath string) string {
 	bestParser := "clash"
 	maxScore := 0
 	for parser, score := range scores {
+		// Egern sections identify the file even when generic YAML list
+		// markers give Clash a higher score.
+		if parser == "egern" {
+			bestParser = parser
+			break
+		}
 		if score > maxScore {
 			maxScore = score
 			bestParser = parser

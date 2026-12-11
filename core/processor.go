@@ -156,6 +156,28 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		ExactCounts:           make(map[string]int),
 	}
 
+	removeRule := func(r Rule, exact bool) {
+		res.RmCount++
+		rmExact[r] = true
+		if exact {
+			return
+		}
+		switch r.Type {
+		case "DOMAIN":
+			rmDomains[r.Value] = true
+		case "DOMAIN-SUFFIX":
+			rmSuffixes[r.Value] = true
+		case "DOMAIN-KEYWORD":
+			rmKeywords[r.Value] = true
+		case "DOMAIN-REGEX":
+			rmRegexes[r.Value] = true
+		case "DOMAIN-WILDCARD":
+			rmWildcards[r.Value] = true
+		case "IP-CIDR", "IP-CIDR6":
+			removeIP(r.Value, ipv4Trie, ipv6Trie)
+		}
+	}
+
 	processLine := func(line string, parserType string, isAdd bool, isRm bool, upURL string) {
 		cleanLine := strings.TrimSpace(line)
 		if cleanLine == "" || strings.HasPrefix(cleanLine, "#") || strings.HasPrefix(cleanLine, "!") || strings.HasPrefix(cleanLine, "//") || strings.HasPrefix(cleanLine, "[") {
@@ -242,28 +264,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		}
 
 		if isRm {
-			res.RmCount++
-			rmExact[*r] = true
-			if !isExactRm {
-				if r.Type == "DOMAIN" {
-					rmDomains[r.Value] = true
-				}
-				if r.Type == "DOMAIN-SUFFIX" {
-					rmSuffixes[r.Value] = true
-				}
-				if r.Type == "DOMAIN-KEYWORD" {
-					rmKeywords[r.Value] = true
-				}
-				if r.Type == "DOMAIN-REGEX" {
-					rmRegexes[r.Value] = true
-				}
-				if r.Type == "DOMAIN-WILDCARD" {
-					rmWildcards[r.Value] = true
-				}
-				if r.Type == "IP-CIDR" || r.Type == "IP-CIDR6" {
-					removeIP(r.Value, ipv4Trie, ipv6Trie)
-				}
-			}
+			removeRule(*r, isExactRm)
 			return
 		}
 
@@ -310,25 +311,32 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		}
 	}
 
-	loadEgernUpstream := func(f *os.File, upURL string) {
+	loadEgern := func(f *os.File, upURL string, remove bool) {
 		scanner := bufio.NewScanner(f)
 		linesBefore := res.RawCount
 		currentEgernSection := ""
 
 		for scanner.Scan() {
-			line := scanner.Text()
-			trimmed := strings.TrimSpace(line)
-			if strings.HasSuffix(trimmed, ":") {
-				currentEgernSection = strings.TrimSuffix(trimmed, ":")
+			line := strings.TrimSpace(scanner.Text())
+			if line == "" || strings.HasPrefix(line, "#") || strings.HasPrefix(line, "!") || strings.HasPrefix(line, "//") {
 				continue
 			}
-
-			cleanLine := strings.TrimSpace(line)
-			if cleanLine == "" || strings.HasPrefix(cleanLine, "#") || strings.HasPrefix(cleanLine, "!") || strings.HasPrefix(cleanLine, "//") {
-				continue
+			if !strings.HasPrefix(line, "-") {
+				if section, ok := strings.CutSuffix(stripInlineRuleComments(line), ":"); ok {
+					currentEgernSection = section
+					continue
+				}
 			}
 
-			if r := ParseEgern(line, currentEgernSection); r != nil {
+			exact := remove && strings.HasPrefix(line, "EXACT:")
+			if exact {
+				line = strings.TrimSpace(strings.TrimPrefix(line, "EXACT:"))
+			}
+			if r := parseRule(line, "egern", currentEgernSection); r != nil {
+				if remove {
+					removeRule(*r, exact)
+					continue
+				}
 				res.RawCount++
 				switch r.Type {
 				case "DOMAIN":
@@ -364,7 +372,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 				}
 
 				if parserType == "egern" {
-					loadEgernUpstream(f, up.URL)
+					loadEgern(f, up.URL, false)
 				} else {
 					scanner := bufio.NewScanner(f)
 					linesBefore := res.RawCount
@@ -439,11 +447,16 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 	for i, rmUp := range cat.RemoveURLs {
 		filePath := fmt.Sprintf("%s/rm_%s_%d.txt", "temp/raw", cat.Name, i+1)
 		if f, err := os.Open(filePath); err == nil {
-			scanner := bufio.NewScanner(f)
 			parserType := rmUp.Parser
 			if parserType == "" {
 				parserType = InferParser(filePath)
 			}
+			if parserType == "egern" {
+				loadEgern(f, "", true)
+				f.Close()
+				continue
+			}
+			scanner := bufio.NewScanner(f)
 			for scanner.Scan() {
 				processLine(scanner.Text(), parserType, false, true, "Remote Remove")
 			}
