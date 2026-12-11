@@ -40,7 +40,8 @@ published as compiled SRS.
 
 Some v2fly categories contain regular-expression domain rules. They are kept
 for Mihomo and sing-box, but omitted for clients whose native remote rule-set
-syntax cannot represent them safely. The exact per-client counts and omissions
+syntax cannot represent them safely. Targets that omit a pattern still cover any
+explicitly listed hosts it matches. The exact per-client counts and omissions
 are published in `manifest.json`; no omission is silent.
 
 ## Release contract
