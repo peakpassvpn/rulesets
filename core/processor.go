@@ -1,7 +1,7 @@
 package core
 
 import (
-	"bufio"
+	"errors"
 	"fmt"
 	"net/netip"
 	"os"
@@ -27,6 +27,8 @@ func getCachedRegex(pattern string) *regexp.Regexp {
 }
 
 type ProcessedResult struct {
+	// Err is set if a category input could not be read. No rule output is valid in that case.
+	Err                   error
 	DomRules              map[string][]string
 	IPRules               map[string][]string
 	WhiteDomRules         map[string][]string
@@ -310,22 +312,36 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		}
 	}
 
-	loadEgernUpstream := func(f *os.File, upURL string) {
-		scanner := bufio.NewScanner(f)
+	loadUpstream := func(filePath string, up Upstream, remove bool) error {
+		parserType := up.Parser
+		if parserType == "" {
+			var err error
+			parserType, err = InferParser(filePath)
+			if err != nil {
+				return err
+			}
+		}
+		if remove {
+			return readRuleLines(filePath, func(line string) {
+				processLine(line, parserType, false, true, "Remote Remove")
+			})
+		}
+
 		linesBefore := res.RawCount
 		currentEgernSection := ""
-
-		for scanner.Scan() {
-			line := scanner.Text()
+		err := readRuleLines(filePath, func(line string) {
+			if parserType != "egern" {
+				processLine(line, parserType, false, false, up.URL)
+				return
+			}
 			trimmed := strings.TrimSpace(line)
 			if strings.HasSuffix(trimmed, ":") {
 				currentEgernSection = strings.TrimSuffix(trimmed, ":")
-				continue
+				return
 			}
 
-			cleanLine := strings.TrimSpace(line)
-			if cleanLine == "" || strings.HasPrefix(cleanLine, "#") || strings.HasPrefix(cleanLine, "!") || strings.HasPrefix(cleanLine, "//") {
-				continue
+			if trimmed == "" || strings.HasPrefix(trimmed, "#") || strings.HasPrefix(trimmed, "!") || strings.HasPrefix(trimmed, "//") {
+				return
 			}
 
 			if r := ParseEgern(line, currentEgernSection); r != nil {
@@ -345,47 +361,33 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 					others[*r] = true
 				}
 			}
+		})
+		if err != nil {
+			return err
 		}
-		if err := scanner.Err(); err != nil {
-			fmt.Printf("⚠️ 读取 Egern 上游时出错: %v\n", err)
-		}
-		if upURL != "" {
-			res.UpstreamStats[upURL] += res.RawCount - linesBefore
-		}
+		res.UpstreamStats[up.URL] += res.RawCount - linesBefore
+		return nil
 	}
 
-	loadUpstreams := func(targetCat Category) {
-		for i, up := range targetCat.Upstreams {
-			filePath := fmt.Sprintf("%s/%s_%d.txt", "temp/raw", targetCat.Name, i+1)
-			if f, err := os.Open(filePath); err == nil {
-				parserType := up.Parser
-				if parserType == "" {
-					parserType = InferParser(filePath)
-				}
-
-				if parserType == "egern" {
-					loadEgernUpstream(f, up.URL)
-				} else {
-					scanner := bufio.NewScanner(f)
-					linesBefore := res.RawCount
-					for scanner.Scan() {
-						processLine(scanner.Text(), parserType, false, false, up.URL)
-					}
-					if err := scanner.Err(); err != nil {
-						fmt.Printf("⚠️ 读取上游文件 [%s] 时出错: %v\n", up.URL, err)
-					}
-					res.UpstreamStats[up.URL] += res.RawCount - linesBefore
-				}
-				f.Close()
+	loadUpstreams := func(target Category) error {
+		for i, up := range target.Upstreams {
+			path := fmt.Sprintf("temp/raw/%s_%d.txt", target.Name, i+1)
+			if err := loadUpstream(path, up, false); err != nil {
+				return err
 			}
 		}
+		return nil
 	}
 
-	loadUpstreams(cat)
+	if err := loadUpstreams(cat); err != nil {
+		return &ProcessedResult{Err: err}
+	}
 	for _, mergeCatName := range cat.MergeFrom {
 		for _, c := range cfg.Categories {
 			if c.Name == mergeCatName {
-				loadUpstreams(c)
+				if err := loadUpstreams(c); err != nil {
+					return &ProcessedResult{Err: err}
+				}
 				break
 			}
 		}
@@ -414,43 +416,28 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 		processLine(cleanLine, parserType, isAdd, isRm, source)
 	}
 
-	if f, err := os.Open(fmt.Sprintf("add/%s.list", cat.Name)); err == nil {
-		scanner := bufio.NewScanner(f)
-		for scanner.Scan() {
-			processLocalLine(scanner.Text(), true, false, "Local Add")
+	readOptionalList := func(path string, add bool, source string) error {
+		err := readRuleLines(path, func(line string) {
+			processLocalLine(line, add, !add, source)
+		})
+		if errors.Is(err, os.ErrNotExist) {
+			return nil
 		}
-		if err := scanner.Err(); err != nil {
-			fmt.Printf("⚠️ 读取 add/%s.list 时出错: %v\n", cat.Name, err)
-		}
-		f.Close()
+		return err
+	}
+	if err := readOptionalList(fmt.Sprintf("add/%s.list", cat.Name), true, "Local Add"); err != nil {
+		return &ProcessedResult{Err: err}
+	}
+	if err := readOptionalList(fmt.Sprintf("remove/%s.list", cat.Name), false, "Local Remove"); err != nil {
+		return &ProcessedResult{Err: err}
 	}
 
-	if f, err := os.Open(fmt.Sprintf("remove/%s.list", cat.Name)); err == nil {
-		scanner := bufio.NewScanner(f)
-		for scanner.Scan() {
-			processLocalLine(scanner.Text(), false, true, "Local Remove")
+	for i, up := range cat.RemoveURLs {
+		if up.URL == "" {
+			continue // FetchAll skips empty removal URLs.
 		}
-		if err := scanner.Err(); err != nil {
-			fmt.Printf("⚠️ 读取 remove/%s.list 时出错: %v\n", cat.Name, err)
-		}
-		f.Close()
-	}
-
-	for i, rmUp := range cat.RemoveURLs {
-		filePath := fmt.Sprintf("%s/rm_%s_%d.txt", "temp/raw", cat.Name, i+1)
-		if f, err := os.Open(filePath); err == nil {
-			scanner := bufio.NewScanner(f)
-			parserType := rmUp.Parser
-			if parserType == "" {
-				parserType = InferParser(filePath)
-			}
-			for scanner.Scan() {
-				processLine(scanner.Text(), parserType, false, true, "Remote Remove")
-			}
-			if err := scanner.Err(); err != nil {
-				fmt.Printf("⚠️ 读取远程剔除文件时出错: %v\n", err)
-			}
-			f.Close()
+		if err := loadUpstream(fmt.Sprintf("temp/raw/rm_%s_%d.txt", cat.Name, i+1), up, true); err != nil {
+			return &ProcessedResult{Err: err}
 		}
 	}
 
