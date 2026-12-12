@@ -1,12 +1,15 @@
 package core
 
 import (
+	"bytes"
 	"encoding/json"
 	"fmt"
 	"log"
 	"os"
 	"strconv"
 	"strings"
+
+	"gopkg.in/yaml.v3"
 )
 
 type SingboxRuleSet struct {
@@ -621,44 +624,49 @@ func (e *RuleExporter) exportEgern() {
 
 	egDomRules, egIPRules := e.res.DomRules, e.res.IPRules
 
-	buildEgernYaml := func(doms, ips map[string][]string) string {
-		var sb strings.Builder
-		sb.WriteString("no_resolve: true\n")
-
-		writeSet := func(key, setName, format string) {
-			if vals, ok := doms[key]; ok && len(vals) > 0 {
-				sb.WriteString(setName)
-				sb.WriteString(":\n")
-				for _, v := range vals {
-					sb.WriteString(fmt.Sprintf(format, v))
-				}
+	writeEgern := func(name string, doms, ips map[string][]string) {
+		var asns []string
+		for _, asn := range ips["IP-ASN"] {
+			if !strings.HasPrefix(strings.ToUpper(asn), "AS") {
+				asn = "AS" + asn
 			}
-			if vals, ok := ips[key]; ok && len(vals) > 0 {
-				sb.WriteString(setName)
-				sb.WriteString(":\n")
-				for _, v := range vals {
-					if key == "IP-ASN" && !strings.HasPrefix(strings.ToUpper(v), "AS") {
-						v = "AS" + v
-					}
-					sb.WriteString(fmt.Sprintf(format, v))
-				}
-			}
+			asns = append(asns, asn)
 		}
 
-		writeSet("DOMAIN", "domain_set", "  - %s\n")
-		writeSet("DOMAIN-KEYWORD", "domain_keyword_set", "  - %s\n")
-		writeSet("DOMAIN-SUFFIX", "domain_suffix_set", "  - %s\n")
-		writeSet("DOMAIN-WILDCARD", "domain_wildcard_set", "  - \"%s\"\n")
-		writeSet("DOMAIN-REGEX", "domain_regex_set", "  - \"%s\"\n")
-		writeSet("URL-REGEX", "url_regex_set", "  - \"%s\"\n")
-		writeSet("USER-AGENT", "user_agent_set", "  - \"%s\"\n")
-
-		writeSet("IP-CIDR", "ip_cidr_set", "  - %s\n")
-		writeSet("IP-CIDR6", "ip_cidr6_set", "  - \"%s\"\n")
-		writeSet("IP-ASN", "asn_set", "  - \"%s\"\n")
-		writeSet("DST-PORT", "dest_port_set", "  - \"%s\"\n")
-
-		return sb.String()
+		rules := struct {
+			NoResolve     bool     `yaml:"no_resolve"`
+			Domains       []string `yaml:"domain_set,omitempty"`
+			Keywords      []string `yaml:"domain_keyword_set,omitempty"`
+			Suffixes      []string `yaml:"domain_suffix_set,omitempty"`
+			Wildcards     []string `yaml:"domain_wildcard_set,omitempty"`
+			DomainRegexes []string `yaml:"domain_regex_set,omitempty"`
+			URLRegexes    []string `yaml:"url_regex_set,omitempty"`
+			UserAgents    []string `yaml:"user_agent_set,omitempty"`
+			IPv4          []string `yaml:"ip_cidr_set,omitempty"`
+			IPv6          []string `yaml:"ip_cidr6_set,omitempty"`
+			ASNs          []string `yaml:"asn_set,omitempty"`
+			Ports         []string `yaml:"dest_port_set,omitempty"`
+		}{
+			NoResolve:     true,
+			Domains:       doms["DOMAIN"],
+			Keywords:      doms["DOMAIN-KEYWORD"],
+			Suffixes:      doms["DOMAIN-SUFFIX"],
+			Wildcards:     doms["DOMAIN-WILDCARD"],
+			DomainRegexes: doms["DOMAIN-REGEX"],
+			URLRegexes:    doms["URL-REGEX"],
+			UserAgents:    doms["USER-AGENT"],
+			IPv4:          ips["IP-CIDR"],
+			IPv6:          ips["IP-CIDR6"],
+			ASNs:          asns,
+			Ports:         ips["DST-PORT"],
+		}
+		var buf bytes.Buffer
+		encoder := yaml.NewEncoder(&buf)
+		encoder.SetIndent(2)
+		if err := encoder.Encode(rules); err != nil {
+			log.Fatalf("❌ Egern 规则集 [%s] 编码失败: %v", name, err)
+		}
+		writeToFile("publish/egern/"+name+".yaml", buf.Bytes())
 	}
 
 	domCount, ipCount := countRules(egDomRules, nil), countRules(nil, egIPRules)
@@ -667,14 +675,14 @@ func (e *RuleExporter) exportEgern() {
 
 	if e.catOut.Egern.SingleFile {
 		if domCount+ipCount > 0 {
-			writeToFile(fmt.Sprintf("publish/egern/%s.yaml", e.catName), []byte(buildEgernYaml(egDomRules, egIPRules)))
+			writeEgern(e.catName, egDomRules, egIPRules)
 		}
 	} else {
 		if domCount > 0 {
-			writeToFile(fmt.Sprintf("publish/egern/%s.yaml", e.catName), []byte(buildEgernYaml(egDomRules, nil)))
+			writeEgern(e.catName, egDomRules, nil)
 		}
 		if ipCount > 0 {
-			writeToFile(fmt.Sprintf("publish/egern/%s_ip.yaml", e.catName), []byte(buildEgernYaml(nil, egIPRules)))
+			writeEgern(e.catName+"_ip", nil, egIPRules)
 		}
 	}
 }
