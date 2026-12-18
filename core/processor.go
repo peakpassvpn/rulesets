@@ -354,6 +354,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 			res.UpstreamStats[upURL] += res.RawCount - linesBefore
 		}
 	}
+	processLine = withDnsmasqDomains(processLine)
 
 	loadUpstreams := func(targetCat Category) {
 		for i, up := range targetCat.Upstreams {

@@ -87,8 +87,41 @@ func TestNativeDNSMasqPreservesOtherDomainsOnSharedLine(t *testing.T) {
 		PublishDnsmasq: true,
 	}
 	res := ProcessCategory(cat, &Config{})
+	if got := res.DomRules["DOMAIN-SUFFIX"]; !slices.Equal(got, []string{"keep.example", "other.example"}) {
+		t.Errorf("normalized suffixes = %v", got)
+	}
 	want := []string{"server=/keep.example/192.0.2.1#53 # a/b", "address=/other.example/0.0.0.0"}
 	if !slices.Equal(res.RawDnsmasqRules, want) {
 		t.Errorf("got %q, want %q", res.RawDnsmasqRules, want)
+	}
+}
+
+func TestSharedDnsmasqDirectivesCountAndFilterEachDomain(t *testing.T) {
+	withWorkingDirectory(t, t.TempDir())
+	if err := os.MkdirAll("temp/raw", 0755); err != nil {
+		t.Fatal(err)
+	}
+	for path, content := range map[string]string{
+		"temp/raw/sample_1.txt":    "server=/drop.example/KEEP.example/also-drop.example/192.0.2.1 # list/a\n",
+		"temp/raw/rm_sample_1.txt": "local=/drop.example/also-drop.example/\n",
+	} {
+		if err := os.WriteFile(path, []byte(content), 0644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	cat := Category{
+		Name:       "sample",
+		Upstreams:  []Upstream{{URL: "source", Parser: "dnsmasq"}},
+		RemoveURLs: []Upstream{{URL: "removals", Parser: "dnsmasq"}},
+	}
+	res := ProcessCategory(cat, &Config{})
+	if res.RawCount != 3 || res.RmCount != 2 || res.FinalCount != 1 {
+		t.Errorf("raw = %d, removed = %d, final = %d", res.RawCount, res.RmCount, res.FinalCount)
+	}
+	if got := res.DomRules["DOMAIN-SUFFIX"]; !slices.Equal(got, []string{"keep.example"}) {
+		t.Errorf("suffixes = %v", got)
+	}
+	if !slices.Equal(res.RawDnsmasqRules, []string{"server=/KEEP.example/192.0.2.1 # list/a"}) {
+		t.Errorf("native output = %v", res.RawDnsmasqRules)
 	}
 }
