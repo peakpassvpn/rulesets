@@ -65,6 +65,10 @@ func main() {
 			defer wg.Done()
 
 			res := core.ProcessCategory(c, cfg)
+			if res.Err != nil {
+				buildErrors <- fmt.Errorf("规则集 %q: %w", c.Name, res.Err)
+				return
+			}
 			if res.FinalCount == 0 {
 				buildErrors <- fmt.Errorf("规则集 %q 为空", c.Name)
 				return
