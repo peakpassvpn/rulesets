@@ -11,6 +11,8 @@ func TestEgernRemovalListsKeepSectionTypes(t *testing.T) {
 DOMAIN,other.example
 DOMAIN,tracker.other
 DOMAIN,exact.other
+DOMAIN,escaped.test
+DOMAIN,escapedxtest
 DOMAIN,keep.example
 IP-CIDR,192.0.2.0/24
 DST-PORT,443
@@ -22,6 +24,8 @@ domain_keyword_set:
   - TRACKER
 domain_set:
   - exact.other
+domain_regex_set:
+  - "^escaped\\.test$"
 ip_cidr_set:
   - 192.0.2.128/25
 dest_port_set:
@@ -47,7 +51,7 @@ dest_port_set:
 				RemoveURLs: []Upstream{{URL: "remove", Parser: parser}},
 			}
 			r := ProcessCategory(cat, &Config{})
-			if got := r.DomRules["DOMAIN"]; !slices.Equal(got, []string{"keep.example"}) {
+			if got := r.DomRules["DOMAIN"]; !slices.Equal(got, []string{"escapedxtest", "keep.example"}) {
 				t.Errorf("domains = %v", got)
 			}
 			if got := r.IPRules["IP-CIDR"]; !slices.Equal(got, []string{"192.0.2.0/25"}) {
@@ -56,8 +60,8 @@ dest_port_set:
 			if got := r.IPRules["DST-PORT"]; len(got) != 0 {
 				t.Errorf("remaining ports = %v", got)
 			}
-			if r.RmCount != 6 {
-				t.Errorf("removal count = %d, want 6", r.RmCount)
+			if r.RmCount != 7 {
+				t.Errorf("removal count = %d, want 7", r.RmCount)
 			}
 		})
 	}

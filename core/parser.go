@@ -215,14 +215,14 @@ func ParseEgern(line string, section string) *Rule {
 	} else if strings.HasPrefix(line, "-") {
 		line = strings.TrimSpace(line[1:])
 	}
-	plain := stripInlineRuleComments(line)
-	if plain != line && (strings.HasPrefix(line, "'") || strings.HasPrefix(line, "\"")) {
-		// A comment marker inside a quoted YAML scalar is part of the rule.
+	if strings.HasPrefix(line, "'") || strings.HasPrefix(line, "\"") {
+		// Quoted YAML rules can have escapes even without an inline comment.
 		var value string
 		if yaml.Unmarshal([]byte(line), &value) == nil {
 			return egernRule(value, section)
 		}
 	}
+	plain := stripInlineRuleComments(line)
 	return egernRule(strings.Trim(plain, "'\"\t "), section)
 }
 
