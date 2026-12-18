@@ -135,6 +135,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 
 	rmExact := make(map[Rule]bool)
 	addExact := make(map[Rule]bool)
+	addSuffixes, addKeywords := make(map[string]bool), make(map[string]bool)
 	rmDomains, rmSuffixes, rmKeywords, rmRegexes, rmWildcards := make(map[string]bool), make(map[string]bool), make(map[string]bool), make(map[string]bool), make(map[string]bool)
 	whiteDomains, whiteSuffixes, whiteRegexes := make(map[string]bool), make(map[string]bool), make(map[string]bool)
 
@@ -274,10 +275,10 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 					rmDomains[r.Value] = true
 				}
 				if r.Type == "DOMAIN-SUFFIX" {
-					rmSuffixes[r.Value] = true
+					addSuffixes[r.Value] = true
 				}
 				if r.Type == "DOMAIN-KEYWORD" {
-					rmKeywords[r.Value] = true
+					addKeywords[r.Value] = true
 				}
 				if r.Type == "DOMAIN-REGEX" {
 					rmRegexes[r.Value] = true
@@ -353,6 +354,7 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 			res.UpstreamStats[upURL] += res.RawCount - linesBefore
 		}
 	}
+	processLine = withDnsmasqDomains(processLine)
 
 	loadUpstreams := func(targetCat Category) {
 		for i, up := range targetCat.Upstreams {
@@ -470,6 +472,19 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 	suffixTrie := NewSuffixTrie()
 	for s := range rmSuffixes {
 		suffixTrie.Insert(s)
+	}
+
+	// Apply only removals to native lines. Positive parents used for deduplication
+	// below must not suppress a child's custom target or options.
+	if len(rmExact) != 0 && len(res.RawAdblockRules)+len(res.RawDnsmasqRules)+len(res.RawSmartDNSRules) != 0 {
+		res.filterNativeDomains(rmExact, NewRuleMatcher(rmKeywords, nil, suffixTrie))
+	}
+
+	for s := range addSuffixes {
+		suffixTrie.Insert(s)
+	}
+	for k := range addKeywords {
+		rmKeywords[k] = true
 	}
 	for s := range suffixes {
 		if !rmExact[Rule{"DOMAIN-SUFFIX", s}] && !addExact[Rule{"DOMAIN-SUFFIX", s}] {
