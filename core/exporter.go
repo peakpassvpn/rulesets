@@ -299,7 +299,7 @@ func (e *RuleExporter) exportMihomo() {
 			var yaml strings.Builder
 			yaml.WriteString("payload:\n")
 			for _, l := range classicalLines {
-				yaml.WriteString(fmt.Sprintf("  - '%s'\n", l))
+				yaml.WriteString(fmt.Sprintf("  - '%s'\n", strings.ReplaceAll(l, "'", "''")))
 			}
 			writeToFile(fmt.Sprintf("%s/%s.yaml", "publish/mihomo", name), []byte(yaml.String()))
 		}
