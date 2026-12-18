@@ -66,7 +66,7 @@ func filterDnsmasqDomains(line string, removed func(Rule) bool) string {
 	return prefix + strings.Join(domains, "/") + suffix
 }
 
-type dnsmasqLineProcessor func(line, format string, isAdd, isRm bool, source string)
+type dnsmasqLineProcessor = func(line, format string, isAdd, isRm bool, source string)
 
 // Parse retains the first suffix and records the original native line.
 // Pass the other suffixes through the ordinary rules path so they contribute
