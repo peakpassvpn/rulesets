@@ -50,5 +50,23 @@ func clashPayloadValue(line string) string {
 			}
 		}
 	}
-	return strings.Trim(line, "'\"\t ")
+	return unquoteClashValue(line)
+}
+
+// A list may quote just the value, optionally followed by policy flags.
+// Remove a matched pair only. A literal closing quote can be part of a path.
+func unquoteClashValue(value string) string {
+	if len(value) < 2 || (value[0] != '\'' && value[0] != '"') {
+		return value
+	}
+	if value[len(value)-1] == value[0] {
+		return value[1 : len(value)-1]
+	}
+	if field, rest, ok := strings.Cut(value, ","); ok {
+		field = strings.TrimSpace(field)
+		if len(field) >= 2 && field[len(field)-1] == value[0] {
+			return field[1:len(field)-1] + "," + rest
+		}
+	}
+	return value
 }

@@ -309,11 +309,7 @@ func parseStandardClash(line string) *Rule {
 	}
 	idx := strings.Index(line, ",")
 	t := strings.ToUpper(strings.TrimSpace(line[:idx]))
-	v := strings.TrimSpace(line[idx+1:])
-	// A closing quote alone can be part of a decoded path.
-	if len(v) >= 2 && (v[0] == '\'' || v[0] == '"') && v[0] == v[len(v)-1] {
-		v = v[1 : len(v)-1]
-	}
+	v := unquoteClashValue(strings.TrimSpace(line[idx+1:]))
 
 	parts := strings.Split(v, ",")
 	cleanV := strings.TrimSpace(parts[0])

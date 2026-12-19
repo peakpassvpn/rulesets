@@ -15,6 +15,13 @@ func TestClashQuotedPayloads(t *testing.T) {
 		{"- \"PROCESS-PATH,C:\\\\tools\\\\bin\\\\foo.exe\"", "PROCESS-PATH", "C:\\tools\\bin\\foo.exe"},
 		{"- \"PROCESS-PATH,/Applications/Editor \\\"Preview\\\"\"", "PROCESS-PATH", "/Applications/Editor \"Preview\""},
 		{"- 'PROCESS-PATH,/Applications/Users'' Documents'''", "PROCESS-PATH", "/Applications/Users' Documents'"},
+		{"DOMAIN,\"EXAMPLE.ORG\"", "DOMAIN", "example.org"},
+		{"DOMAIN,'EXAMPLE.ORG'", "DOMAIN", "example.org"},
+		{"- DOMAIN,\"EXAMPLE.ORG\"", "DOMAIN", "example.org"},
+		{"DOMAIN,\"foo.org\",DIRECT", "DOMAIN", "foo.org"},
+		{"- 'DOMAIN,\"EXAMPLE.ORG\"'", "DOMAIN", "example.org"},
+		{"PROCESS-PATH,\"C:\\tools\\bin\\foo.exe\"", "PROCESS-PATH", "C:\\tools\\bin\\foo.exe"},
+		{"IP-CIDR,\"192.0.2.1/32\"", "IP-CIDR", "192.0.2.1/32"},
 		{"- PROCESS-PATH,/Apps/O'Neil.app # ignored", "PROCESS-PATH", "/Apps/O'Neil.app"},
 		{"- DOMAIN,UPPER.Example // ignored", "DOMAIN", "upper.example"},
 	} {
