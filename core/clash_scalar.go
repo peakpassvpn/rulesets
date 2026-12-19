@@ -38,14 +38,17 @@ func ruleCommentIndex(line, mark string) int {
 	return first
 }
 
-// Keep the legacy fallback for unquoted values and non-YAML lists.
-func quotedClashScalar(line string) (string, bool) {
-	if len(line) < 2 || (line[0] != '\'' && line[0] != '"') {
-		return "", false
+// Only YAML list items use YAML escaping. Quoted lines in a plain text
+// list can contain literal Windows path separators.
+func clashPayloadValue(line string) string {
+	if tail, ok := strings.CutPrefix(line, "- "); ok {
+		line = strings.TrimSpace(tail)
+		if len(line) >= 2 && (line[0] == '\'' || line[0] == '"') {
+			var scalar string
+			if err := yaml.Unmarshal([]byte(line), &scalar); err == nil {
+				return scalar
+			}
+		}
 	}
-	var scalar string
-	if err := yaml.Unmarshal([]byte(line), &scalar); err != nil {
-		return "", false
-	}
-	return scalar, true
+	return strings.Trim(line, "'\"\t ")
 }

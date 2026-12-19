@@ -159,16 +159,7 @@ func InferParser(filePath string) string {
 }
 
 func ParseClash(line string) *Rule {
-	line = strings.TrimSpace(line)
-	if strings.HasPrefix(line, "- ") {
-		line = strings.TrimSpace(line[2:])
-	}
-	if scalar, ok := quotedClashScalar(line); ok {
-		line = scalar
-	} else {
-		line = strings.Trim(line, "'\"\t ")
-	}
-
+	line = clashPayloadValue(strings.TrimSpace(line))
 	if line == "payload:" || line == "" {
 		return nil
 	}
@@ -319,7 +310,10 @@ func parseStandardClash(line string) *Rule {
 	idx := strings.Index(line, ",")
 	t := strings.ToUpper(strings.TrimSpace(line[:idx]))
 	v := strings.TrimSpace(line[idx+1:])
-	v = strings.Trim(v, "'\"\t ")
+	// A closing quote alone can be part of a decoded path.
+	if len(v) >= 2 && (v[0] == '\'' || v[0] == '"') && v[0] == v[len(v)-1] {
+		v = v[1 : len(v)-1]
+	}
 
 	parts := strings.Split(v, ",")
 	cleanV := strings.TrimSpace(parts[0])
