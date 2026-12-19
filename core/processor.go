@@ -495,11 +495,13 @@ func ProcessCategory(cat Category, cfg *Config) *ProcessedResult {
 			res.DomRules["DOMAIN-SUFFIX"] = append(res.DomRules["DOMAIN-SUFFIX"], s)
 		}
 	}
+	removals := regexRemovals(rmExact, rmSuffixes, rmKeywords)
 	for r := range regexes {
 		if rmExact[Rule{"DOMAIN-REGEX", r}] {
 			continue
 		}
-		if !matcher.IsCrossKilled(r, "DOMAIN-REGEX") {
+		if !matcher.IsCrossKilled(r, "DOMAIN-REGEX") ||
+			(!removals.IsCrossKilled(r, "DOMAIN-REGEX") && !matcher.coversRegex(r)) {
 			res.DomRules["DOMAIN-REGEX"] = append(res.DomRules["DOMAIN-REGEX"], r)
 		}
 	}
