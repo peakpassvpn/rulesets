@@ -37,7 +37,7 @@ func Parse(line, format string) *Rule {
 	}
 
 	for _, commentMark := range []string{" #", "\t#", " //", "\t//"} {
-		if idx := strings.Index(line, commentMark); idx != -1 {
+		if idx := ruleCommentIndex(line, commentMark); idx != -1 {
 			line = strings.TrimSpace(line[:idx])
 		}
 	}
@@ -163,7 +163,11 @@ func ParseClash(line string) *Rule {
 	if strings.HasPrefix(line, "- ") {
 		line = strings.TrimSpace(line[2:])
 	}
-	line = strings.Trim(line, "'\"\t ")
+	if scalar, ok := quotedClashScalar(line); ok {
+		line = scalar
+	} else {
+		line = strings.Trim(line, "'\"\t ")
+	}
 
 	if line == "payload:" || line == "" {
 		return nil
