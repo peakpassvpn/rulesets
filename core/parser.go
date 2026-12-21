@@ -440,7 +440,7 @@ func ParseWhite(line string) *Rule {
 				regexPattern := "^(.+\\.)?" + strings.ReplaceAll(strings.ReplaceAll(clean, ".", "\\."), "*", ".*") + "$"
 				return &Rule{"DOMAIN-REGEX", regexPattern}
 			} else if adblockDomainRegex.MatchString(clean) {
-				return &Rule{"DOMAIN-SUFFIX", clean}
+				return &Rule{"DOMAIN-SUFFIX", strings.ToLower(clean)}
 			}
 		}
 	}
@@ -451,7 +451,7 @@ func ParseWhite(line string) *Rule {
 				regexPattern := "^" + strings.ReplaceAll(strings.ReplaceAll(clean, ".", "\\."), "*", ".*") + "$"
 				return &Rule{"DOMAIN-REGEX", regexPattern}
 			} else if adblockDomainRegex.MatchString(clean) {
-				return &Rule{"DOMAIN", clean}
+				return &Rule{"DOMAIN", strings.ToLower(clean)}
 			}
 		}
 	}
