@@ -308,6 +308,7 @@ func normalizeClashWildcard(domain string, expectedType string) *Rule {
 	return nil
 }
 
+var posixClass = regexp.MustCompile(`^\[:\^?[a-z]+:\]`)
 var repeatRange = regexp.MustCompile(`^\{[0-9]+,[0-9]*\}`)
 
 // The first field delimiter can follow a repeat count, character class or
@@ -319,7 +320,22 @@ func urlRegexValue(value string) string {
 		case '\\':
 			i++
 		case '[':
+			if inClass {
+				// The closing bracket of [:alpha:] belongs to the named
+				// class, not the enclosing character class.
+				if name := posixClass.FindString(value[i:]); name != "" {
+					i += len(name) - 1
+				}
+				continue
+			}
 			inClass = true
+			// A leading ] (also after ^) is a literal class member.
+			if i+1 < len(value) && value[i+1] == '^' {
+				i++
+			}
+			if i+1 < len(value) && value[i+1] == ']' {
+				i++
+			}
 		case ']':
 			inClass = false
 		case '{':

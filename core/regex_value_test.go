@@ -2,6 +2,7 @@ package core
 
 import (
 	"os"
+	"regexp"
 	"strings"
 	"testing"
 )
@@ -49,6 +50,26 @@ func TestURLRegexPolicyBoundary(t *testing.T) {
 		got := Parse("url-regex, "+pattern+", Preview Group", "surge")
 		if got == nil || got.Value != pattern {
 			t.Errorf("pattern %q: got %v", pattern, got)
+		}
+	}
+}
+
+func TestURLRegexWithBracketInsideClass(t *testing.T) {
+	for _, pattern := range []string{
+		`^https://example/[[:alpha:],]+$`,
+		`^https://example/[^[:digit:],]+$`,
+		`^https://example/[],a]+$`,
+		`^https://example/[^],]+$`,
+		`^https://example/[[]x`,
+	} {
+		if _, err := regexp.Compile(pattern); err != nil {
+			t.Fatalf("invalid test pattern %q: %v", pattern, err)
+		}
+		for _, suffix := range []string{"", ",DIRECT"} {
+			got := Parse("URL-REGEX,"+pattern+suffix, "surge")
+			if got == nil || got.Value != pattern {
+				t.Errorf("pattern %q with suffix %q: got %v", pattern, suffix, got)
+			}
 		}
 	}
 }
