@@ -308,6 +308,49 @@ func normalizeClashWildcard(domain string, expectedType string) *Rule {
 	return nil
 }
 
+var posixClass = regexp.MustCompile(`^\[:\^?[a-z]+:\]`)
+var repeatRange = regexp.MustCompile(`^\{[0-9]+,[0-9]*\}`)
+
+// The first field delimiter can follow a repeat count, character class or
+// escaped comma. Keep those commas in the pattern, not in the policy field.
+func urlRegexValue(value string) string {
+	inClass := false
+	for i := 0; i < len(value); i++ {
+		switch value[i] {
+		case '\\':
+			i++
+		case '[':
+			if inClass {
+				// The closing bracket of [:alpha:] belongs to the named
+				// class, not the enclosing character class.
+				if name := posixClass.FindString(value[i:]); name != "" {
+					i += len(name) - 1
+				}
+				continue
+			}
+			inClass = true
+			// A leading ] (also after ^) is a literal class member.
+			if i+1 < len(value) && value[i+1] == '^' {
+				i++
+			}
+			if i+1 < len(value) && value[i+1] == ']' {
+				i++
+			}
+		case ']':
+			inClass = false
+		case '{':
+			if repeat := repeatRange.FindString(value[i:]); repeat != "" {
+				i += len(repeat) - 1
+			}
+		case ',':
+			if !inClass {
+				return strings.Trim(value[:i], "'\"\t ")
+			}
+		}
+	}
+	return value
+}
+
 func parseStandardClash(line string) *Rule {
 	if !strings.Contains(line, ",") {
 		return nil
@@ -316,9 +359,6 @@ func parseStandardClash(line string) *Rule {
 	t := strings.ToUpper(strings.TrimSpace(line[:idx]))
 	v := strings.TrimSpace(line[idx+1:])
 	v = strings.Trim(v, "'\"\t ")
-
-	parts := strings.Split(v, ",")
-	cleanV := strings.TrimSpace(parts[0])
 
 	switch t {
 	case "HOST":
@@ -344,6 +384,11 @@ func parseStandardClash(line string) *Rule {
 	}
 
 	if valid[t] {
+		if t == "URL-REGEX" {
+			return &Rule{Type: t, Value: urlRegexValue(v)}
+		}
+		cleanV, _, _ := strings.Cut(v, ",")
+		cleanV = strings.TrimSpace(cleanV)
 		if t == "DOMAIN-REGEX" {
 			cleanV = v
 			if lastComma := strings.LastIndex(cleanV, ","); lastComma != -1 && lastComma > 0 {
@@ -498,7 +543,7 @@ func ParseAppleClients(line string) *Rule {
 	}
 
 	parts := strings.SplitN(line, ",", 3)
-	if len(parts) >= 2 {
+	if len(parts) >= 2 && !strings.EqualFold(strings.TrimSpace(parts[0]), "URL-REGEX") {
 		line = strings.TrimSpace(parts[0]) + "," + strings.TrimSpace(parts[1])
 	}
 	return parseStandardClash(line)
