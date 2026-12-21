@@ -2,6 +2,7 @@ package core
 
 import (
 	"fmt"
+	"net/http"
 	"os"
 	"strings"
 
@@ -14,9 +15,9 @@ type Config struct {
 }
 
 type GlobalConfig struct {
-	EnableGhProxy bool    `yaml:"enable_gh_proxy"`
-	GhProxy       string  `yaml:"gh_proxy"`
-	SplitCNIP     bool    `yaml:"split_cnip"`
+	EnableGhProxy bool   `yaml:"enable_gh_proxy"`
+	GhProxy       string `yaml:"gh_proxy"`
+	SplitCNIP     bool   `yaml:"split_cnip"`
 
 	Singbox      SingboxOutput `yaml:"singbox"`
 	Mihomo       MihomoOutput  `yaml:"mihomo"`
@@ -218,12 +219,21 @@ func (cfg *Config) Validate() error {
 			return fmt.Errorf("❌ [%s] white_behavior 必须是 'remove' 或 'extract_only'", name)
 		}
 
-		for j, up := range cat.Upstreams {
-			if strings.TrimSpace(up.URL) == "" {
-				return fmt.Errorf("❌ [%s] 索引为 %d 的上游缺失 url", name, j+1)
-			}
-			if up.Parser != "" && !validParsers[up.Parser] {
-				return fmt.Errorf("❌ [%s] 索引为 %d 的上游 parser 无效: %s", name, j+1, up.Parser)
+		for _, sources := range []struct {
+			field string
+			items []Upstream
+		}{
+			{"upstreams", cat.Upstreams},
+			{"remove_urls", cat.RemoveURLs},
+		} {
+			for j, up := range sources.items {
+				req, err := http.NewRequest(http.MethodGet, up.URL, nil)
+				if err != nil || req.URL.Hostname() == "" || (req.URL.Scheme != "http" && req.URL.Scheme != "https") {
+					return fmt.Errorf("❌ [%s] %s[%d] 需要有效的 HTTP 或 HTTPS 地址", name, sources.field, j+1)
+				}
+				if up.Parser != "" && !validParsers[up.Parser] {
+					return fmt.Errorf("❌ [%s] %s[%d] parser 无效: %s", name, sources.field, j+1, up.Parser)
+				}
 			}
 		}
 	}

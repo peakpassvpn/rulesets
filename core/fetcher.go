@@ -82,9 +82,13 @@ func FetchAll(cfg *Config) error {
 }
 
 func downloadWithRetry(client *http.Client, url, dest string, retries int) bool {
+	request, err := http.NewRequest(http.MethodGet, url, nil)
+	if err != nil {
+		return false
+	}
 	for i := 0; i < retries; i++ {
 		success := func() bool {
-			req, _ := http.NewRequest("GET", url, nil)
+			req := request.Clone(request.Context())
 			req.Header.Set("User-Agent", "Mozilla/5.0")
 			if token := os.Getenv("GITHUB_TOKEN"); token != "" {
 				req.Header.Set("Authorization", "token "+token)
