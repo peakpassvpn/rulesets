@@ -30,6 +30,7 @@ host-suffix,adgoogle.net,alphabet
 host-suffix,admeld.com,alphabet
 host-suffix,admob-cn.com,alphabet
 host-suffix,admob.com,alphabet
+host-suffix,adsbygoogle.com,alphabet
 host-suffix,adsense.com,alphabet
 host-suffix,adsensecustomsearchads.com,alphabet
 host-suffix,adsenseformobileapps.com,alphabet
@@ -38,6 +39,7 @@ host-suffix,advertiserscommunity.com,alphabet
 host-suffix,adwords-community.com,alphabet
 host-suffix,adwords.com,alphabet
 host-suffix,adwordsexpress.com,alphabet
+host-suffix,ai.dev,alphabet
 host-suffix,ai.studio,alphabet
 host-suffix,android,alphabet
 host-suffix,android.com,alphabet
@@ -196,6 +198,7 @@ host-suffix,docs.new,alphabet
 host-suffix,doubleclick-cn.net,alphabet
 host-suffix,doubleclick.cn,alphabet
 host-suffix,doubleclick.com,alphabet
+host-suffix,doubleclick.ne.jp,alphabet
 host-suffix,doubleclick.net,alphabet
 host-suffix,episodic.com,alphabet
 host-suffix,fastlane.ci,alphabet
@@ -215,6 +218,7 @@ host-suffix,foofle.com,alphabet
 host-suffix,froogle.com,alphabet
 host-suffix,fuchsia.dev,alphabet
 host-suffix,g-tun.com,alphabet
+host-suffix,g.ai,alphabet
 host-suffix,g.cn,alphabet
 host-suffix,g.co,alphabet
 host-suffix,g.dev,alphabet
@@ -222,6 +226,7 @@ host-suffix,g.page,alphabet
 host-suffix,gateway.dev,alphabet
 host-suffix,gbiz,alphabet
 host-suffix,gcr.io,alphabet
+host-suffix,gemma.ai,alphabet
 host-suffix,gerritcodereview.com,alphabet
 host-suffix,get.app,alphabet
 host-suffix,get.dev,alphabet
@@ -264,6 +269,7 @@ host-suffix,google-analytics.com,alphabet
 host-suffix,google-syndication.com,alphabet
 host-suffix,google.ad,alphabet
 host-suffix,google.ae,alphabet
+host-suffix,google.ai,alphabet
 host-suffix,google.al,alphabet
 host-suffix,google.am,alphabet
 host-suffix,google.as,alphabet
@@ -486,6 +492,7 @@ host-suffix,googleearth.com,alphabet
 host-suffix,googlefiber.com,alphabet
 host-suffix,googlefiber.net,alphabet
 host-suffix,googlefinland.com,alphabet
+host-suffix,googlegroups.com,alphabet
 host-suffix,googlemail.com,alphabet
 host-suffix,googlemaps.com,alphabet
 host-suffix,googleoptimize-cn.com,alphabet
@@ -689,6 +696,7 @@ host-suffix,xn--qcka1pmc,alphabet
 host-suffix,xplr.co,alphabet
 host-suffix,youtu.be,alphabet
 host-suffix,youtube,alphabet
+host-suffix,youtube-3rd-party.com,alphabet
 host-suffix,youtube-nocookie.com,alphabet
 host-suffix,youtube.ae,alphabet
 host-suffix,youtube.al,alphabet
@@ -713,11 +721,16 @@ host-suffix,youtube.co.hu,alphabet
 host-suffix,youtube.co.id,alphabet
 host-suffix,youtube.co.il,alphabet
 host-suffix,youtube.co.in,alphabet
+host-suffix,youtube.co.it,alphabet
 host-suffix,youtube.co.jp,alphabet
 host-suffix,youtube.co.ke,alphabet
 host-suffix,youtube.co.kr,alphabet
 host-suffix,youtube.co.ma,alphabet
+host-suffix,youtube.co.me,alphabet
+host-suffix,youtube.co.ni,alphabet
+host-suffix,youtube.co.nl,alphabet
 host-suffix,youtube.co.nz,alphabet
+host-suffix,youtube.co.rs,alphabet
 host-suffix,youtube.co.th,alphabet
 host-suffix,youtube.co.tz,alphabet
 host-suffix,youtube.co.ug,alphabet
@@ -735,6 +748,7 @@ host-suffix,youtube.com.bo,alphabet
 host-suffix,youtube.com.br,alphabet
 host-suffix,youtube.com.by,alphabet
 host-suffix,youtube.com.co,alphabet
+host-suffix,youtube.com.cy,alphabet
 host-suffix,youtube.com.do,alphabet
 host-suffix,youtube.com.ec,alphabet
 host-suffix,youtube.com.ee,alphabet
@@ -748,6 +762,7 @@ host-suffix,youtube.com.hn,alphabet
 host-suffix,youtube.com.hr,alphabet
 host-suffix,youtube.com.jm,alphabet
 host-suffix,youtube.com.jo,alphabet
+host-suffix,youtube.com.kh,alphabet
 host-suffix,youtube.com.kw,alphabet
 host-suffix,youtube.com.lb,alphabet
 host-suffix,youtube.com.lv,alphabet
@@ -780,6 +795,7 @@ host-suffix,youtube.cr,alphabet
 host-suffix,youtube.cz,alphabet
 host-suffix,youtube.de,alphabet
 host-suffix,youtube.dk,alphabet
+host-suffix,youtube.ec,alphabet
 host-suffix,youtube.ee,alphabet
 host-suffix,youtube.es,alphabet
 host-suffix,youtube.fi,alphabet
@@ -788,8 +804,10 @@ host-suffix,youtube.ge,alphabet
 host-suffix,youtube.gr,alphabet
 host-suffix,youtube.gt,alphabet
 host-suffix,youtube.hk,alphabet
+host-suffix,youtube.hn,alphabet
 host-suffix,youtube.hr,alphabet
 host-suffix,youtube.hu,alphabet
+host-suffix,youtube.id,alphabet
 host-suffix,youtube.ie,alphabet
 host-suffix,youtube.in,alphabet
 host-suffix,youtube.iq,alphabet
@@ -800,6 +818,7 @@ host-suffix,youtube.jp,alphabet
 host-suffix,youtube.kr,alphabet
 host-suffix,youtube.kz,alphabet
 host-suffix,youtube.la,alphabet
+host-suffix,youtube.li,alphabet
 host-suffix,youtube.lk,alphabet
 host-suffix,youtube.lt,alphabet
 host-suffix,youtube.lu,alphabet
@@ -841,6 +860,7 @@ host-suffix,youtube.ua,alphabet
 host-suffix,youtube.ug,alphabet
 host-suffix,youtube.uy,alphabet
 host-suffix,youtube.vn,alphabet
+host-suffix,youtubebrandcast.com,alphabet
 host-suffix,youtubeeducation.com,alphabet
 host-suffix,youtubefanfest.com,alphabet
 host-suffix,youtubegaming.com,alphabet
@@ -852,6 +872,8 @@ host-suffix,youtubego.id,alphabet
 host-suffix,youtubego.in,alphabet
 host-suffix,youtubekids.com,alphabet
 host-suffix,youtubemobilesupport.com,alphabet
+host-suffix,youtubemusic.com,alphabet
+host-suffix,youtubetv.com,alphabet
 host-suffix,yt.be,alphabet
 host-suffix,ytimg.com,alphabet
 host-suffix,zukunftswerkstatt.de,alphabet

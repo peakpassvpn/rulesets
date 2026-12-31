@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -38,6 +39,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
@@ -196,6 +198,7 @@ DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,episodic.com
 DOMAIN-SUFFIX,fastlane.ci
@@ -215,6 +218,7 @@ DOMAIN-SUFFIX,foofle.com
 DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev
@@ -222,6 +226,7 @@ DOMAIN-SUFFIX,g.page
 DOMAIN-SUFFIX,gateway.dev
 DOMAIN-SUFFIX,gbiz
 DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,gerritcodereview.com
 DOMAIN-SUFFIX,get.app
 DOMAIN-SUFFIX,get.dev
@@ -264,6 +269,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
@@ -486,6 +492,7 @@ DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com
@@ -689,6 +696,7 @@ DOMAIN-SUFFIX,xn--qcka1pmc
 DOMAIN-SUFFIX,xplr.co
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al
@@ -713,11 +721,16 @@ DOMAIN-SUFFIX,youtube.co.hu
 DOMAIN-SUFFIX,youtube.co.id
 DOMAIN-SUFFIX,youtube.co.il
 DOMAIN-SUFFIX,youtube.co.in
+DOMAIN-SUFFIX,youtube.co.it
 DOMAIN-SUFFIX,youtube.co.jp
 DOMAIN-SUFFIX,youtube.co.ke
 DOMAIN-SUFFIX,youtube.co.kr
 DOMAIN-SUFFIX,youtube.co.ma
+DOMAIN-SUFFIX,youtube.co.me
+DOMAIN-SUFFIX,youtube.co.ni
+DOMAIN-SUFFIX,youtube.co.nl
 DOMAIN-SUFFIX,youtube.co.nz
+DOMAIN-SUFFIX,youtube.co.rs
 DOMAIN-SUFFIX,youtube.co.th
 DOMAIN-SUFFIX,youtube.co.tz
 DOMAIN-SUFFIX,youtube.co.ug
@@ -735,6 +748,7 @@ DOMAIN-SUFFIX,youtube.com.bo
 DOMAIN-SUFFIX,youtube.com.br
 DOMAIN-SUFFIX,youtube.com.by
 DOMAIN-SUFFIX,youtube.com.co
+DOMAIN-SUFFIX,youtube.com.cy
 DOMAIN-SUFFIX,youtube.com.do
 DOMAIN-SUFFIX,youtube.com.ec
 DOMAIN-SUFFIX,youtube.com.ee
@@ -748,6 +762,7 @@ DOMAIN-SUFFIX,youtube.com.hn
 DOMAIN-SUFFIX,youtube.com.hr
 DOMAIN-SUFFIX,youtube.com.jm
 DOMAIN-SUFFIX,youtube.com.jo
+DOMAIN-SUFFIX,youtube.com.kh
 DOMAIN-SUFFIX,youtube.com.kw
 DOMAIN-SUFFIX,youtube.com.lb
 DOMAIN-SUFFIX,youtube.com.lv
@@ -780,6 +795,7 @@ DOMAIN-SUFFIX,youtube.cr
 DOMAIN-SUFFIX,youtube.cz
 DOMAIN-SUFFIX,youtube.de
 DOMAIN-SUFFIX,youtube.dk
+DOMAIN-SUFFIX,youtube.ec
 DOMAIN-SUFFIX,youtube.ee
 DOMAIN-SUFFIX,youtube.es
 DOMAIN-SUFFIX,youtube.fi
@@ -788,8 +804,10 @@ DOMAIN-SUFFIX,youtube.ge
 DOMAIN-SUFFIX,youtube.gr
 DOMAIN-SUFFIX,youtube.gt
 DOMAIN-SUFFIX,youtube.hk
+DOMAIN-SUFFIX,youtube.hn
 DOMAIN-SUFFIX,youtube.hr
 DOMAIN-SUFFIX,youtube.hu
+DOMAIN-SUFFIX,youtube.id
 DOMAIN-SUFFIX,youtube.ie
 DOMAIN-SUFFIX,youtube.in
 DOMAIN-SUFFIX,youtube.iq
@@ -800,6 +818,7 @@ DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,youtube.kr
 DOMAIN-SUFFIX,youtube.kz
 DOMAIN-SUFFIX,youtube.la
+DOMAIN-SUFFIX,youtube.li
 DOMAIN-SUFFIX,youtube.lk
 DOMAIN-SUFFIX,youtube.lt
 DOMAIN-SUFFIX,youtube.lu
@@ -841,6 +860,7 @@ DOMAIN-SUFFIX,youtube.ua
 DOMAIN-SUFFIX,youtube.ug
 DOMAIN-SUFFIX,youtube.uy
 DOMAIN-SUFFIX,youtube.vn
+DOMAIN-SUFFIX,youtubebrandcast.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,youtubegaming.com
@@ -852,6 +872,8 @@ DOMAIN-SUFFIX,youtubego.id
 DOMAIN-SUFFIX,youtubego.in
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,zukunftswerkstatt.de

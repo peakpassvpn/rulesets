@@ -224,7 +224,9 @@ host-suffix,cache4ever.com,bytedance
 host-suffix,cache666.com,bytedance
 host-suffix,capcut.cn,bytedance
 host-suffix,capcut.com,bytedance
+host-suffix,capcutapi.com,bytedance
 host-suffix,capcutcdn-us.com,bytedance
+host-suffix,capcutstatic.com,bytedance
 host-suffix,cdnbuild.com,bytedance
 host-suffix,cdnbuild.net,bytedance
 host-suffix,cdndns1.com,bytedance
@@ -274,6 +276,7 @@ host-suffix,dongchedi.com,bytedance
 host-suffix,dongchediapp.com,bytedance
 host-suffix,doubao-dev.com,bytedance
 host-suffix,doubao.com,bytedance
+host-suffix,doubao.link,bytedance
 host-suffix,doubaoapps.com,bytedance
 host-suffix,doubaocdn.com,bytedance
 host-suffix,doubo03.com,bytedance

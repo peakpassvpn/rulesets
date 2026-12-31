@@ -1,3 +1,4 @@
+host-suffix,azurecr.cn,category-container
 host-suffix,azurecr.io,category-container
 host-suffix,docker.io,category-container
 host-suffix,ecr.aws,category-container

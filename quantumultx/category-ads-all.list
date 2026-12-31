@@ -8,6 +8,7 @@ host,adblogger.vk.com,category-ads-all
 host,adblogger.vk.ru,category-ads-all
 host,adeventtracker.spotify.com,category-ads-all
 host,adfstat.yandex.ru,category-ads-all
+host,ads-api.twitter.com,category-ads-all
 host,ads-gate.wildberries.ru,category-ads-all
 host,ads-img.mozilla.org,category-ads-all
 host,ads-integration.rustore.ru,category-ads-all
@@ -78,6 +79,7 @@ host,clck.yandex.com,category-ads-all
 host,clck.yandex.net,category-ads-all
 host,clck.yango.com,category-ads-all
 host,click.rustore.ru,category-ads-all
+host,disney.my.sentry.io,category-ads-all
 host,error-tracking.megamarket.tech,category-ads-all
 host,google-analytics-suite.ozon.ru,category-ads-all
 host,informer.yandex.ru,category-ads-all
@@ -97,6 +99,12 @@ host,mc.yango.com,category-ads-all
 host,metrics.21-school.ru,category-ads-all
 host,metrika.kontur.ru,category-ads-all
 host,new-adv.ozon.ru,category-ads-all
+host,o207216.ingest.sentry.io,category-ads-all
+host,o207216.ingest.us.sentry.io,category-ads-all
+host,o30969.ingest.us.sentry.io,category-ads-all
+host,o33249.ingest.sentry.io,category-ads-all
+host,o33249.ingest.us.sentry.io,category-ads-all
+host,o4504926511693824.ingest.sentry.io,category-ads-all
 host,openai.qualtrics.com,category-ads-all
 host,p3-ad-sign.byteimg.com,category-ads-all
 host,p6-ad-sign.byteimg.com,category-ads-all
@@ -156,7 +164,6 @@ host,xray.mail.ru,category-ads-all
 host-suffix,1rx.io,category-ads-all
 host-suffix,2mdn-cn.net,category-ads-all
 host-suffix,2mdn.net,category-ads-all
-host-suffix,51.la,category-ads-all
 host-suffix,51y5.net,category-ads-all
 host-suffix,7box.vip,category-ads-all
 host-suffix,a.adtng.com,category-ads-all
@@ -167,6 +174,8 @@ host-suffix,a.youdao.com,category-ads-all
 host-suffix,aaid.umeng.com,category-ads-all
 host-suffix,aaxads.com,category-ads-all
 host-suffix,acjs.aliyun.com,category-ads-all
+host-suffix,ad-cdn.qingting.fm,category-ads-all
+host-suffix,ad-cdn.qtfm.cn,category-ads-all
 host-suffix,ad-delivery.net,category-ads-all
 host-suffix,ad-srv.net,category-ads-all
 host-suffix,ad.12306.cn,category-ads-all
@@ -182,7 +191,9 @@ host-suffix,ad.m.iqiyi.com,category-ads-all
 host-suffix,ad.mail.ru,category-ads-all
 host-suffix,ad.mi.com,category-ads-all
 host-suffix,ad.mobile.youku.com,category-ads-all
+host-suffix,ad.qingting.fm,category-ads-all
 host-suffix,ad.qq.com,category-ads-all
+host-suffix,ad.qtfm.cn,category-ads-all
 host-suffix,ad.qun.qq.com,category-ads-all
 host-suffix,ad.sina.com.cn,category-ads-all
 host-suffix,ad.tencentmusic.com,category-ads-all
@@ -229,6 +240,8 @@ host-suffix,adjust.io,category-ads-all
 host-suffix,adjust.net.in,category-ads-all
 host-suffix,adjust.world,category-ads-all
 host-suffix,adkwai.com,category-ads-all
+host-suffix,adlaunch.qingting.fm,category-ads-all
+host-suffix,adlaunch.qtfm.cn,category-ads-all
 host-suffix,admetrica.ru,category-ads-all
 host-suffix,admob-cn.com,category-ads-all
 host-suffix,admob.com,category-ads-all
@@ -239,8 +252,13 @@ host-suffix,adnet.sohu.com,category-ads-all
 host-suffix,adnxs.com,category-ads-all
 host-suffix,adping.qq.com,category-ads-all
 host-suffix,adpm.app.qq.com,category-ads-all
+host-suffix,ads-api-o.api.leiniao.com,category-ads-all
+host-suffix,ads-api-t.my7v.com,category-ads-all
 host-suffix,ads-api.duolingo.com,category-ads-all
+host-suffix,ads-api.tiktok.com,category-ads-all
+host-suffix,ads-o.res.leiniao.com,category-ads-all
 host-suffix,ads-pixiv.net,category-ads-all
+host-suffix,ads-sg.tiktok.com,category-ads-all
 host-suffix,ads-twitter.com,category-ads-all
 host-suffix,ads-union.jd.com,category-ads-all
 host-suffix,ads-uo.api.leiniao.com,category-ads-all
@@ -253,6 +271,7 @@ host-suffix,ads.sber.ru,category-ads-all
 host-suffix,ads.service.kugou.com,category-ads-all
 host-suffix,ads.sina.com,category-ads-all
 host-suffix,ads.sohu.com,category-ads-all
+host-suffix,ads.tiktok.com,category-ads-all
 host-suffix,ads.trafficjunky.net,category-ads-all
 host-suffix,ads.uc.cn,category-ads-all
 host-suffix,ads.union.jd.com,category-ads-all
@@ -264,6 +283,7 @@ host-suffix,ads.yandex,category-ads-all
 host-suffix,ads.yandex.ru,category-ads-all
 host-suffix,ads.youtube.com,category-ads-all
 host-suffix,adsadvisor.io,category-ads-all
+host-suffix,adsbygoogle.com,category-ads-all
 host-suffix,adscdn.baidu.com,category-ads-all
 host-suffix,adsclick.qq.com,category-ads-all
 host-suffix,adse.wsa.ximalaya.com,category-ads-all
@@ -332,7 +352,6 @@ host-suffix,analytics-data.io,category-ads-all
 host-suffix,analytics.163.com,category-ads-all
 host-suffix,analytics.cloud.unity3d.com,category-ads-all
 host-suffix,analytics.facebook.com,category-ads-all
-host-suffix,analytics.tiktok.com,category-ads-all
 host-suffix,analytics.umetrip.com,category-ads-all
 host-suffix,analytics.vk.com,category-ads-all
 host-suffix,analytics.vpc.duolingo.com,category-ads-all
@@ -356,7 +375,6 @@ host-suffix,appmetrica.yandex.com,category-ads-all
 host-suffix,appmetrica.yandex.net,category-ads-all
 host-suffix,appmetrica.yandex.ru,category-ads-all
 host-suffix,appmetrica.yango.com,category-ads-all
-host-suffix,appsflyersdk.com,category-ads-all
 host-suffix,apptracer.ru,category-ads-all
 host-suffix,ar.umeng.com,category-ads-all
 host-suffix,ark.letv.com,category-ads-all
@@ -442,12 +460,10 @@ host-suffix,cupid.iqiyi.com,category-ads-all
 host-suffix,cxhub.ru,category-ads-all
 host-suffix,da.hunantv.com,category-ads-all
 host-suffix,da.mgtv.com,category-ads-all
-host-suffix,data.flurry.com,category-ads-all
 host-suffix,data.mistat.india.xiaomi.com,category-ads-all
 host-suffix,data.mistat.intl.xiaomi.com,category-ads-all
 host-suffix,data.mistat.rus.xiaomi.com,category-ads-all
 host-suffix,data.mistat.xiaomi.com,category-ads-all
-host-suffix,datayi.cn,category-ads-all
 host-suffix,dc.letv.com,category-ads-all
 host-suffix,decide.mixpanel.com,category-ads-all
 host-suffix,demdex.net,category-ads-all
@@ -455,6 +471,7 @@ host-suffix,dig.bdurl.net,category-ads-all
 host-suffix,doubleclick-cn.net,category-ads-all
 host-suffix,doubleclick.cn,category-ads-all
 host-suffix,doubleclick.com,category-ads-all
+host-suffix,doubleclick.ne.jp,category-ads-all
 host-suffix,doubleclick.net,category-ads-all
 host-suffix,drmcmm.baidu.com,category-ads-all
 host-suffix,dt.dbankcloud.ru,category-ads-all
@@ -500,10 +517,7 @@ host-suffix,g3.letv.com,category-ads-all
 host-suffix,gdt.qq.com,category-ads-all
 host-suffix,gdtimg.com,category-ads-all
 host-suffix,gemini.yahoo.com,category-ads-all
-host-suffix,getsentry.com,category-ads-all
 host-suffix,gia.jd.com,category-ads-all
-host-suffix,gio.ren,category-ads-all
-host-suffix,giocdn.com,category-ads-all
 host-suffix,gmossp-sp.jp,category-ads-all
 host-suffix,go2.global,category-ads-all
 host-suffix,google-analytics-cn.com,category-ads-all
@@ -530,9 +544,6 @@ host-suffix,googlevads-cn.com,category-ads-all
 host-suffix,gozendata.com,category-ads-all
 host-suffix,graph-fallback.instagram.com,category-ads-all
 host-suffix,graph.instagram.com,category-ads-all
-host-suffix,growin.cn,category-ads-all
-host-suffix,growingio.cn,category-ads-all
-host-suffix,growingio.com,category-ads-all
 host-suffix,gs.amplitude.com,category-ads-all
 host-suffix,gs.eu.amplitude.com,category-ads-all
 host-suffix,guanggaoad.youku.com,category-ads-all
@@ -579,6 +590,7 @@ host-suffix,ipinyou.com,category-ads-all
 host-suffix,ipinyou.com.cn,category-ads-all
 host-suffix,ironbeast.io,category-ads-all
 host-suffix,isdspeed.qq.com,category-ads-all
+host-suffix,isms-o.api.my7v.com,category-ads-all
 host-suffix,iwanad.baidu.com,category-ads-all
 host-suffix,ja.gamersky.com,category-ads-all
 host-suffix,ja1.gamersky.com,category-ads-all
@@ -765,16 +777,9 @@ host-suffix,sbeacon.sina.com.cn,category-ads-all
 host-suffix,sbermarketing.ru,category-ads-all
 host-suffix,sclick.baidu.com,category-ads-all
 host-suffix,sdkclick.mobile.sina.cn,category-ads-all
-host-suffix,segment.com,category-ads-all
-host-suffix,segment.io,category-ads-all
-host-suffix,segmenthub.com,category-ads-all
-host-suffix,segmentify.com,category-ads-all
 host-suffix,sensors.umetrip.com.cn,category-ads-all
-host-suffix,sentry-cdn.com,category-ads-all
 host-suffix,sentry.d.mi.com,category-ads-all
 host-suffix,sentry.d.xiaomi.net,category-ads-all
-host-suffix,sentry.dev,category-ads-all
-host-suffix,sentry.io,category-ads-all
 host-suffix,sentry.music.163.com,category-ads-all
 host-suffix,serving-sys.com,category-ads-all
 host-suffix,sf3-ttcdn-tos.pstatp.com,category-ads-all
@@ -799,7 +804,6 @@ host-suffix,ssp.api.tappx.com,category-ads-all
 host-suffix,stat.m.jd.com,category-ads-all
 host-suffix,stat.y.qq.com,category-ads-all
 host-suffix,stat.youku.com,category-ads-all
-host-suffix,static.hotjar.com,category-ads-all
 host-suffix,static.javhd.com,category-ads-all
 host-suffix,static.sensorsdata.cn,category-ads-all
 host-suffix,statis.api.3g.youku.com,category-ads-all
@@ -818,6 +822,7 @@ host-suffix,tce.alicdn.com,category-ads-all
 host-suffix,tcss.qq.com,category-ads-all
 host-suffix,tdsdk.cpatrk.net,category-ads-all
 host-suffix,telecome.cn,category-ads-all
+host-suffix,tencentads.com,category-ads-all
 host-suffix,testads.api.my7v.com,category-ads-all
 host-suffix,theta.sogoucdn.com,category-ads-all
 host-suffix,tjqonline.cn,category-ads-all

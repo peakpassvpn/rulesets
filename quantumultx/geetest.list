@@ -1,2 +1,4 @@
 host,geetest.datasink.sensorsdata.cn,geetest
 host-suffix,geetest.com,geetest
+host-suffix,geevisit.com,geetest
+host-suffix,gsensebot.com,geetest

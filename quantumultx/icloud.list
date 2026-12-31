@@ -1,4 +1,3 @@
-host,www-cdn.icloud.com.akadns.net,icloud
 host-suffix,apple-icloud.cn,icloud
 host-suffix,appleicloud.cn,icloud
 host-suffix,applemx-icloud.com,icloud
@@ -9,7 +8,9 @@ host-suffix,icloud-isupport.com,icloud
 host-suffix,icloud-sandbox.com,icloud
 host-suffix,icloud.ch,icloud
 host-suffix,icloud.com,icloud
+host-suffix,icloud.com.akadns.net,icloud
 host-suffix,icloud.com.cn,icloud
+host-suffix,icloud.com.edgekey.net,icloud
 host-suffix,icloud.de,icloud
 host-suffix,icloud.ee,icloud
 host-suffix,icloud.fi,icloud

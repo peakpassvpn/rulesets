@@ -1,5 +1,7 @@
 payload:
   - 'DOMAIN,browser-intake-datadoghq.com'
+  - 'DOMAIN,o207216.ingest.sentry.io'
+  - 'DOMAIN,o207216.ingest.us.sentry.io'
   - 'DOMAIN,o33249.ingest.sentry.io'
   - 'DOMAIN,o33249.ingest.us.sentry.io'
   - 'DOMAIN,openai.qualtrics.com'
@@ -21,6 +23,9 @@ payload:
   - 'DOMAIN-SUFFIX,openai.com'
   - 'DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net'
   - 'DOMAIN-SUFFIX,openai.org'
+  - 'DOMAIN-SUFFIX,openaifoundation.org'
+  - 'DOMAIN-SUFFIX,openaimerge.com'
+  - 'DOMAIN-SUFFIX,searchgpt.com'
   - 'DOMAIN-SUFFIX,sora.com'
   - 'DOMAIN-SUFFIX,turn.livekit.cloud'
   - 'DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$'

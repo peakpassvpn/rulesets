@@ -75,6 +75,7 @@ host-suffix,ptt.cc,category-forums
 host-suffix,ptt2.cc,category-forums
 host-suffix,ptt3.cc,category-forums
 host-suffix,qr.ae,category-forums
+host-suffix,questionablequesting.com,category-forums
 host-suffix,quora.com,category-forums
 host-suffix,quoracdn.net,category-forums
 host-suffix,redd.it,category-forums
@@ -89,6 +90,7 @@ host-suffix,redditmedia.com,category-forums
 host-suffix,redditspace.com,category-forums
 host-suffix,redditstatic.com,category-forums
 host-suffix,redditstatus.com,category-forums
+host-suffix,reddituploads.com,category-forums
 host-suffix,rutracker.cc,category-forums
 host-suffix,rutracker.cr,category-forums
 host-suffix,rutracker.me,category-forums
@@ -101,7 +103,10 @@ host-suffix,safechat.com,category-forums
 host-suffix,sis001.com,category-forums
 host-suffix,soyjak.party,category-forums
 host-suffix,soyjak.st,category-forums
+host-suffix,spacebattles.com,category-forums
+host-suffix,v2ex.co,category-forums
 host-suffix,v2ex.com,category-forums
+host-suffix,v2ex.pro,category-forums
 host-suffix,xda-cdn.com,category-forums
 host-suffix,xda-developers.com,category-forums
 host-suffix,xdaforums.com,category-forums

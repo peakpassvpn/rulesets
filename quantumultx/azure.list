@@ -74,6 +74,7 @@ host-suffix,azurecosmosdb.info,azure
 host-suffix,azurecosmosdb.net,azure
 host-suffix,azurecr-test.cn,azure
 host-suffix,azurecr.cn,azure
+host-suffix,azurecr.io,azure
 host-suffix,azuredatabricks.net,azure
 host-suffix,azuredevopslaunch.com,azure
 host-suffix,azuredigitaltwin.com,azure
@@ -116,6 +117,7 @@ host-suffix,cosmosdb.net,azure
 host-suffix,devopsms.com,azure
 host-suffix,gotcosmos.com,azure
 host-suffix,hdinsightservices.cn,azure
+host-suffix,int-azure-api.net,azure
 host-suffix,management-azure-devices-int.net,azure
 host-suffix,management-azure-devices-provisioning.cn,azure
 host-suffix,management-azure-devices.cn,azure

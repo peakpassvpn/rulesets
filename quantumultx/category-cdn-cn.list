@@ -4,6 +4,9 @@ host-suffix,acadn.cn,category-cdn-cn
 host-suffix,acadn.com,category-cdn-cn
 host-suffix,aicdn.com,category-cdn-cn
 host-suffix,aocde.com,category-cdn-cn
+host-suffix,baishan.com,category-cdn-cn
+host-suffix,baishancdnx.cn,category-cdn-cn
+host-suffix,baishancloud.com,category-cdn-cn
 host-suffix,bbbcdns.com,category-cdn-cn
 host-suffix,bootcdn.cn,category-cdn-cn
 host-suffix,bootcdn.net,category-cdn-cn
@@ -71,12 +74,14 @@ host-suffix,qnssl.com,category-cdn-cn
 host-suffix,qtlcdn.cn,category-cdn-cn
 host-suffix,qtlcdn.com,category-cdn-cn
 host-suffix,qtlcdn.net,category-cdn-cn
+host-suffix,saxyit.com,category-cdn-cn
 host-suffix,speedws.info,category-cdn-cn
 host-suffix,speedws.org,category-cdn-cn
 host-suffix,staticfile.net,category-cdn-cn
 host-suffix,staticfile.org,category-cdn-cn
 host-suffix,tlgslb.cn,category-cdn-cn
 host-suffix,tlgslb.com,category-cdn-cn
+host-suffix,trpcdn.com,category-cdn-cn
 host-suffix,trpcdn.net,category-cdn-cn
 host-suffix,upai.com,category-cdn-cn
 host-suffix,upaiyun.com,category-cdn-cn
@@ -91,3 +96,4 @@ host-suffix,wsglb.com,category-cdn-cn
 host-suffix,wsglb.net,category-cdn-cn
 host-suffix,wswebcdn.com,category-cdn-cn
 host-suffix,wswebpic.com,category-cdn-cn
+host-suffix,yundun.com,category-cdn-cn

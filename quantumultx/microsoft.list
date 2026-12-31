@@ -1,3 +1,4 @@
+host,aurora-customization-usw2.lithium.com,microsoft
 host,github-api.arkoselabs.com,microsoft
 host,github-cloud.s3.amazonaws.com,microsoft
 host,github-production-release-asset-2e65be.s3.amazonaws.com,microsoft
@@ -103,6 +104,7 @@ host-suffix,azurecosmosdb.info,microsoft
 host-suffix,azurecosmosdb.net,microsoft
 host-suffix,azurecr-test.cn,microsoft
 host-suffix,azurecr.cn,microsoft
+host-suffix,azurecr.io,microsoft
 host-suffix,azuredatabricks.net,microsoft
 host-suffix,azuredevopslaunch.com,microsoft
 host-suffix,azuredigitaltwin.com,microsoft
@@ -252,6 +254,7 @@ host-suffix,ie9.com,microsoft
 host-suffix,imaginecup.pl,microsoft
 host-suffix,ingads.com,microsoft
 host-suffix,insiderdevtour.com,microsoft
+host-suffix,int-azure-api.net,microsoft
 host-suffix,internetexplorer.co,microsoft
 host-suffix,internetexplorer.com,microsoft
 host-suffix,intunewiki.com,microsoft
@@ -600,6 +603,7 @@ host-suffix,wbd.ms,microsoft
 host-suffix,what-fan.net,microsoft
 host-suffix,windows,microsoft
 host-suffix,windows-int.net,microsoft
+host-suffix,windows-ppe.net,microsoft
 host-suffix,windows.com,microsoft
 host-suffix,windows.net,microsoft
 host-suffix,windows.nl,microsoft

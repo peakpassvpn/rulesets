@@ -1,8 +1,11 @@
 host,end-api.shallow.ink,category-games-cn
 host,end.shallow.ink,category-games-cn
+host-suffix,123u.com,category-games-cn
 host-suffix,17173.com,category-games-cn
 host-suffix,17173cdn.com,category-games-cn
 host-suffix,17roco.com,category-games-cn
+host-suffix,1y.com,category-games-cn
+host-suffix,1ycdn.com,category-games-cn
 host-suffix,3304399.com,category-games-cn
 host-suffix,3304399.net,category-games-cn
 host-suffix,37.com,category-games-cn
@@ -45,6 +48,7 @@ host-suffix,66rpg.com,category-games-cn
 host-suffix,71acg.com,category-games-cn
 host-suffix,71acg.net,category-games-cn
 host-suffix,7k7k.com,category-games-cn
+host-suffix,7road.com,category-games-cn
 host-suffix,9game.cn,category-games-cn
 host-suffix,9xgame.com,category-games-cn
 host-suffix,abdf002.com,category-games-cn
@@ -54,6 +58,8 @@ host-suffix,aligames.com,category-games-cn
 host-suffix,anticheatexpert.com,category-games-cn
 host-suffix,appeeres.com,category-games-cn
 host-suffix,arcaea.cn,category-games-cn
+host-suffix,arknights.com,category-games-cn
+host-suffix,arknights.com.cn,category-games-cn
 host-suffix,astral-vector.com,category-games-cn
 host-suffix,battlecare.net,category-games-cn
 host-suffix,bcfmglobal.com,category-games-cn
@@ -73,6 +79,7 @@ host-suffix,cbjq.com,category-games-cn
 host-suffix,cdncl.net,category-games-cn
 host-suffix,cgyouxi.com,category-games-cn
 host-suffix,changyou.com,category-games-cn
+host-suffix,chunithm.wahlap.com,category-games-cn
 host-suffix,codm.com,category-games-cn
 host-suffix,cowlevel.net,category-games-cn
 host-suffix,cy.com,category-games-cn
@@ -114,16 +121,26 @@ host-suffix,heavenlywind.cc,category-games-cn
 host-suffix,hero.com,category-games-cn
 host-suffix,heroesports.com,category-games-cn
 host-suffix,herogame.com,category-games-cn
+host-suffix,hgto.cc,category-games-cn
 host-suffix,hkgcloudcs.com,category-games-cn
+host-suffix,huanle.com,category-games-cn
+host-suffix,hycdn.cn,category-games-cn
+host-suffix,hycdn.com,category-games-cn
+host-suffix,hyhudong.com,category-games-cn
+host-suffix,hypergryph.cn,category-games-cn
+host-suffix,hypergryph.com,category-games-cn
+host-suffix,hypergryph.com.cn,category-games-cn
+host-suffix,hypergryph.net,category-games-cn
 host-suffix,i3839.com,category-games-cn
 host-suffix,ihappystudio.cn,category-games-cn
 host-suffix,ihappystudio.com,category-games-cn
 host-suffix,ihykb.com,category-games-cn
 host-suffix,img4399.com,category-games-cn
-host-suffix,in.th,category-games-cn
 host-suffix,jiaoyimao.cn,category-games-cn
 host-suffix,jiaoyimao.com,category-games-cn
 host-suffix,juequling.com,category-games-cn
+host-suffix,juwan.com,category-games-cn
+host-suffix,ku25.com,category-games-cn
 host-suffix,kurobbs.com,category-games-cn
 host-suffix,kurogame.com,category-games-cn
 host-suffix,kurogame.xyz,category-games-cn
@@ -134,8 +151,10 @@ host-suffix,langrenclub.com,category-games-cn
 host-suffix,laohu.com,category-games-cn
 host-suffix,ledu.com,category-games-cn
 host-suffix,leyuansu.com,category-games-cn
+host-suffix,lezi.com,category-games-cn
 host-suffix,lingxigames.com,category-games-cn
 host-suffix,longtugame.com,category-games-cn
+host-suffix,lovengame.com,category-games-cn
 host-suffix,ludosuperstar.cn,category-games-cn
 host-suffix,ludoworld.net,category-games-cn
 host-suffix,mahjongai.net,category-games-cn
@@ -143,7 +162,9 @@ host-suffix,mahjongcup.cn,category-games-cn
 host-suffix,mahjongcup.com,category-games-cn
 host-suffix,mahjongcup.net,category-games-cn
 host-suffix,mail4399.com,category-games-cn
+host-suffix,maimai.wahlap.com,category-games-cn
 host-suffix,maindown4399.com,category-games-cn
+host-suffix,manjuu.com,category-games-cn
 host-suffix,me4399.com,category-games-cn
 host-suffix,metalrevolution.com,category-games-cn
 host-suffix,mhystatic.com,category-games-cn
@@ -169,6 +190,7 @@ host-suffix,nextworkshop.net,category-games-cn
 host-suffix,nikkigames.cn,category-games-cn
 host-suffix,nikkigames.com.cn,category-games-cn
 host-suffix,nzsiteres.com,category-games-cn
+host-suffix,octavedge.com,category-games-cn
 host-suffix,papegames.cn,category-games-cn
 host-suffix,papegames.com,category-games-cn
 host-suffix,phira.cn,category-games-cn
@@ -187,6 +209,8 @@ host-suffix,roblox.cn,category-games-cn
 host-suffix,roblox.qq.com,category-games-cn
 host-suffix,robloxdev.cn,category-games-cn
 host-suffix,roco.qq.com,category-games-cn
+host-suffix,ruyi.cn,category-games-cn
+host-suffix,sanguosha.cn,category-games-cn
 host-suffix,sanguosha.com,category-games-cn
 host-suffix,sccreator.cn,category-games-cn
 host-suffix,sccreators.cn,category-games-cn
@@ -199,6 +223,8 @@ host-suffix,seasungames.com,category-games-cn
 host-suffix,seasunwbl.com,category-games-cn
 host-suffix,shengqugames.com,category-games-cn
 host-suffix,shyxhy.com,category-games-cn
+host-suffix,skland.com,category-games-cn
+host-suffix,skland.net,category-games-cn
 host-suffix,skydweller.cn,category-games-cn
 host-suffix,sl916.com,category-games-cn
 host-suffix,supercellcommunity.cn,category-games-cn
@@ -218,6 +244,7 @@ host-suffix,testplus.cn,category-games-cn
 host-suffix,texasholdemcup.cn,category-games-cn
 host-suffix,texasholdemcup.com,category-games-cn
 host-suffix,texasholdemcup.net,category-games-cn
+host-suffix,tgk-wcaime.wahlap.com,category-games-cn
 host-suffix,tgpro.top,category-games-cn
 host-suffix,tgprocs.net,category-games-cn
 host-suffix,themisweeps.com,category-games-cn
@@ -233,6 +260,8 @@ host-suffix,vrzwk.cn,category-games-cn
 host-suffix,vrzwk.com,category-games-cn
 host-suffix,vrzwk.net,category-games-cn
 host-suffix,vrzwk.top,category-games-cn
+host-suffix,wahlap.net,category-games-cn
+host-suffix,wan.com,category-games-cn
 host-suffix,wanmei.com,category-games-cn
 host-suffix,wanwan4399.com,category-games-cn
 host-suffix,wcbygame.com,category-games-cn
@@ -263,6 +292,7 @@ host-suffix,yeyoucdn.com,category-games-cn
 host-suffix,ygduoyi.com,category-games-cn
 host-suffix,yingxiong.com,category-games-cn
 host-suffix,yjwujian.cn,category-games-cn
+host-suffix,yokagames.com,category-games-cn
 host-suffix,yokaverse.com,category-games-cn
 host-suffix,youba.com,category-games-cn
 host-suffix,yuanshen.com,category-games-cn
@@ -278,4 +308,6 @@ host-suffix,zcjbgame.com,category-games-cn
 host-suffix,zhuoyou.com,category-games-cn
 host-suffix,zhuoyuegame.com,category-games-cn
 host-suffix,zjshulong.com,category-games-cn
+host-suffix,zt-g.com,category-games-cn
+host-suffix,ztgame.com,category-games-cn
 host-suffix,zx.com,category-games-cn

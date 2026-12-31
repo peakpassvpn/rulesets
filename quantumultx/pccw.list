@@ -4,6 +4,7 @@ host,dfp6rglgjqszk.cloudfront.net,pccw
 host-suffix,1010.com.hk,pccw
 host-suffix,esmarthealth.com,pccw
 host-suffix,hkcsl.com,pccw
+host-suffix,hkt,pccw
 host-suffix,hkt-enterprise.com,pccw
 host-suffix,hkt-eye.com,pccw
 host-suffix,hkt.com,pccw
@@ -18,6 +19,7 @@ host-suffix,now.com,pccw
 host-suffix,now.com.hk,pccw
 host-suffix,nowe.com,pccw
 host-suffix,nowe.hk,pccw
+host-suffix,pccw,pccw
 host-suffix,pccw.com,pccw
 host-suffix,pccwglobal.com,pccw
 host-suffix,pccwsolutions.com,pccw

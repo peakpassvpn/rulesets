@@ -11,6 +11,7 @@ host-suffix,css.aero,category-flight-simulator
 host-suffix,digitalcombatsimulator.com,category-flight-simulator
 host-suffix,fenixsim.com,category-flight-simulator
 host-suffix,flight1.com,category-flight-simulator
+host-suffix,flightfactor.aero,category-flight-simulator
 host-suffix,flightsim.to,category-flight-simulator
 host-suffix,flightsimlabs.com,category-flight-simulator
 host-suffix,flightsimulator.com,category-flight-simulator
@@ -75,5 +76,6 @@ host-suffix,vatwa.net,category-flight-simulator
 host-suffix,virtualisoftware.com,category-flight-simulator
 host-suffix,x-plane.com,category-flight-simulator
 host-suffix,x-plane.org,category-flight-simulator
+host-suffix,x-updater.com,category-flight-simulator
 host-suffix,xenviro.net,category-flight-simulator
 host-suffix,xpilot-project.org,category-flight-simulator

@@ -1,3 +1,5 @@
+host,http-intake.logs.us5.datadoghq.com,anthropic
+host,o1158394.ingest.us.sentry.io,anthropic
 host,servd-anthropic-website.b-cdn.net,anthropic
 host-suffix,ant.dev,anthropic
 host-suffix,anthropic.com,anthropic

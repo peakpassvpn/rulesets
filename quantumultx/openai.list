@@ -1,4 +1,6 @@
 host,browser-intake-datadoghq.com,openai
+host,o207216.ingest.sentry.io,openai
+host,o207216.ingest.us.sentry.io,openai
 host,o33249.ingest.sentry.io,openai
 host,o33249.ingest.us.sentry.io,openai
 host,openai.qualtrics.com,openai
@@ -20,5 +22,8 @@ host-suffix,oaiusercontent.com,openai
 host-suffix,openai.com,openai
 host-suffix,openai.com.cdn.cloudflare.net,openai
 host-suffix,openai.org,openai
+host-suffix,openaifoundation.org,openai
+host-suffix,openaimerge.com,openai
+host-suffix,searchgpt.com,openai
 host-suffix,sora.com,openai
 host-suffix,turn.livekit.cloud,openai

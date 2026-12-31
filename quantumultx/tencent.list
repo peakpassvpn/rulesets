@@ -169,7 +169,6 @@ host-suffix,ihappystudio.cn,tencent
 host-suffix,ihappystudio.com,tencent
 host-suffix,imqq.com,tencent
 host-suffix,imweb.io,tencent
-host-suffix,in.th,tencent
 host-suffix,intltencentcos.com,tencent
 host-suffix,iot-tencent.com,tencent
 host-suffix,isd.com,tencent
@@ -196,6 +195,7 @@ host-suffix,kugouvoice.com,tencent
 host-suffix,kugouyouth.com,tencent
 host-suffix,kuwo.cn,tencent
 host-suffix,labycore.cn,tencent
+host-suffix,levelinfinite.com,tencent
 host-suffix,lrts.me,tencent
 host-suffix,ludosuperstar.cn,tencent
 host-suffix,ludoworld.net,tencent
@@ -222,6 +222,7 @@ host-suffix,myqcloud.com,tencent
 host-suffix,nagcloudcs.com,tencent
 host-suffix,nextstudios.com,tencent
 host-suffix,nextworkshop.net,tencent
+host-suffix,nikke-en.com,tencent
 host-suffix,onexmail.com,tencent
 host-suffix,openapp.run,tencent
 host-suffix,openmidas.com,tencent
@@ -268,6 +269,7 @@ host-suffix,qeodns.net,tencent
 host-suffix,qidian.com,tencent
 host-suffix,qlivecdn.com,tencent
 host-suffix,qlogo.cn,tencent
+host-suffix,qmail.com,tencent
 host-suffix,qpic.cn,tencent
 host-suffix,qq.cn.com,tencent
 host-suffix,qq.com,tencent
@@ -290,6 +292,7 @@ host-suffix,roblox.cn,tencent
 host-suffix,robloxdev.cn,tencent
 host-suffix,rongshuxia.com,tencent
 host-suffix,rtx.com.cn,tencent
+host-suffix,rtxapp.com,tencent
 host-suffix,rumt-sg.com,tencent
 host-suffix,rumt-us.com,tencent
 host-suffix,rumt-zh.com,tencent
@@ -413,6 +416,7 @@ host-suffix,tencent.com.hk,tencent
 host-suffix,tencent.design,tencent
 host-suffix,tencent.net,tencent
 host-suffix,tencent.net.cn,tencent
+host-suffix,tencentads.com,tencent
 host-suffix,tencentapps.com,tencent
 host-suffix,tencentbyod.com,tencent
 host-suffix,tencentcdb.cn,tencent
@@ -426,6 +430,7 @@ host-suffix,tencentcloud.com,tencent
 host-suffix,tencentcloudapi.com,tencent
 host-suffix,tencentcloudclub.com,tencent
 host-suffix,tencentcloudcr.com,tencent
+host-suffix,tencentcloudmaas.com,tencent
 host-suffix,tencentcloudmarket.com,tencent
 host-suffix,tencentcloudns.com,tencent
 host-suffix,tencentcloudsec.com,tencent
@@ -442,13 +447,18 @@ host-suffix,tencentdigitalassistant.com,tencent
 host-suffix,tencentdms.com,tencent
 host-suffix,tencenteiam.com,tencent
 host-suffix,tencentelasticsearch.com,tencent
+host-suffix,tencentgames.com,tencent
 host-suffix,tencentid.com,tencent
 host-suffix,tencentidentity.com,tencent
+host-suffix,tencentmaas.com,tencent
+host-suffix,tencentmeeting.cn,tencent
+host-suffix,tencentmeeting.com,tencent
 host-suffix,tencentmiying.com,tencent
 host-suffix,tencentmusic.com,tencent
 host-suffix,tencentproxy.com,tencent
 host-suffix,tencentrio.com,tencent
 host-suffix,tencentstart.com,tencent
+host-suffix,tencentsuite.com,tencent
 host-suffix,tencenttid.com,tencent
 host-suffix,tencentwemeet.club,tencent
 host-suffix,tencentwepark.com,tencent
@@ -525,6 +535,7 @@ host-suffix,wxcloudrun.com,tencent
 host-suffix,wxgateway.com,tencent
 host-suffix,wxlivecdn.com,tencent
 host-suffix,wxmpurl.cn,tencent
+host-suffix,wxworklive.com,tencent
 host-suffix,xiangrikuijianzhan.com,tencent
 host-suffix,xiangrikuisite.com,tencent
 host-suffix,ximalaya.com,tencent

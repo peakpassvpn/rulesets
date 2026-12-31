@@ -8,6 +8,7 @@ host,adblogger.vk.com,category-ads
 host,adblogger.vk.ru,category-ads
 host,adeventtracker.spotify.com,category-ads
 host,adfstat.yandex.ru,category-ads
+host,ads-api.twitter.com,category-ads
 host,ads-gate.wildberries.ru,category-ads
 host,ads-img.mozilla.org,category-ads
 host,ads-integration.rustore.ru,category-ads
@@ -98,6 +99,9 @@ host,mc.yango.com,category-ads
 host,metrics.21-school.ru,category-ads
 host,metrika.kontur.ru,category-ads
 host,new-adv.ozon.ru,category-ads
+host,o207216.ingest.sentry.io,category-ads
+host,o207216.ingest.us.sentry.io,category-ads
+host,o30969.ingest.us.sentry.io,category-ads
 host,o33249.ingest.sentry.io,category-ads
 host,o33249.ingest.us.sentry.io,category-ads
 host,o4504926511693824.ingest.sentry.io,category-ads
@@ -159,7 +163,6 @@ host,xapi.ozonru.me,category-ads
 host,xray.mail.ru,category-ads
 host-suffix,2mdn-cn.net,category-ads
 host-suffix,2mdn.net,category-ads
-host-suffix,51.la,category-ads
 host-suffix,51y5.net,category-ads
 host-suffix,a.adtng.com,category-ads
 host-suffix,a.alimama.cn,category-ads
@@ -169,6 +172,8 @@ host-suffix,a.youdao.com,category-ads
 host-suffix,aaid.umeng.com,category-ads
 host-suffix,aaxads.com,category-ads
 host-suffix,acjs.aliyun.com,category-ads
+host-suffix,ad-cdn.qingting.fm,category-ads
+host-suffix,ad-cdn.qtfm.cn,category-ads
 host-suffix,ad-srv.net,category-ads
 host-suffix,ad.12306.cn,category-ads
 host-suffix,ad.api.3g.youku.com,category-ads
@@ -183,7 +188,9 @@ host-suffix,ad.m.iqiyi.com,category-ads
 host-suffix,ad.mail.ru,category-ads
 host-suffix,ad.mi.com,category-ads
 host-suffix,ad.mobile.youku.com,category-ads
+host-suffix,ad.qingting.fm,category-ads
 host-suffix,ad.qq.com,category-ads
+host-suffix,ad.qtfm.cn,category-ads
 host-suffix,ad.qun.qq.com,category-ads
 host-suffix,ad.sina.com.cn,category-ads
 host-suffix,ad.tencentmusic.com,category-ads
@@ -221,6 +228,8 @@ host-suffix,adimg.uve.weibo.com,category-ads
 host-suffix,adivery.com,category-ads
 host-suffix,adivery.ir,category-ads
 host-suffix,adkwai.com,category-ads
+host-suffix,adlaunch.qingting.fm,category-ads
+host-suffix,adlaunch.qtfm.cn,category-ads
 host-suffix,admetrica.ru,category-ads
 host-suffix,admob-cn.com,category-ads
 host-suffix,admob.com,category-ads
@@ -230,8 +239,13 @@ host-suffix,adnet.qq.com,category-ads
 host-suffix,adnet.sohu.com,category-ads
 host-suffix,adping.qq.com,category-ads
 host-suffix,adpm.app.qq.com,category-ads
+host-suffix,ads-api-o.api.leiniao.com,category-ads
+host-suffix,ads-api-t.my7v.com,category-ads
 host-suffix,ads-api.duolingo.com,category-ads
+host-suffix,ads-api.tiktok.com,category-ads
+host-suffix,ads-o.res.leiniao.com,category-ads
 host-suffix,ads-pixiv.net,category-ads
+host-suffix,ads-sg.tiktok.com,category-ads
 host-suffix,ads-twitter.com,category-ads
 host-suffix,ads-union.jd.com,category-ads
 host-suffix,ads-uo.api.leiniao.com,category-ads
@@ -244,6 +258,7 @@ host-suffix,ads.sber.ru,category-ads
 host-suffix,ads.service.kugou.com,category-ads
 host-suffix,ads.sina.com,category-ads
 host-suffix,ads.sohu.com,category-ads
+host-suffix,ads.tiktok.com,category-ads
 host-suffix,ads.trafficjunky.net,category-ads
 host-suffix,ads.uc.cn,category-ads
 host-suffix,ads.union.jd.com,category-ads
@@ -255,6 +270,7 @@ host-suffix,ads.yandex,category-ads
 host-suffix,ads.yandex.ru,category-ads
 host-suffix,ads.youtube.com,category-ads
 host-suffix,adsadvisor.io,category-ads
+host-suffix,adsbygoogle.com,category-ads
 host-suffix,adscdn.baidu.com,category-ads
 host-suffix,adsclick.qq.com,category-ads
 host-suffix,adse.wsa.ximalaya.com,category-ads
@@ -321,7 +337,6 @@ host-suffix,analytics-data.io,category-ads
 host-suffix,analytics.163.com,category-ads
 host-suffix,analytics.cloud.unity3d.com,category-ads
 host-suffix,analytics.facebook.com,category-ads
-host-suffix,analytics.tiktok.com,category-ads
 host-suffix,analytics.umetrip.com,category-ads
 host-suffix,analytics.vk.com,category-ads
 host-suffix,analytics.vpc.duolingo.com,category-ads
@@ -345,7 +360,6 @@ host-suffix,appmetrica.yandex.com,category-ads
 host-suffix,appmetrica.yandex.net,category-ads
 host-suffix,appmetrica.yandex.ru,category-ads
 host-suffix,appmetrica.yango.com,category-ads
-host-suffix,appsflyersdk.com,category-ads
 host-suffix,apptracer.ru,category-ads
 host-suffix,ar.umeng.com,category-ads
 host-suffix,ark.letv.com,category-ads
@@ -425,7 +439,6 @@ host-suffix,cupid.iqiyi.com,category-ads
 host-suffix,cxhub.ru,category-ads
 host-suffix,da.hunantv.com,category-ads
 host-suffix,da.mgtv.com,category-ads
-host-suffix,data.flurry.com,category-ads
 host-suffix,data.mistat.india.xiaomi.com,category-ads
 host-suffix,data.mistat.intl.xiaomi.com,category-ads
 host-suffix,data.mistat.rus.xiaomi.com,category-ads
@@ -437,6 +450,7 @@ host-suffix,dig.bdurl.net,category-ads
 host-suffix,doubleclick-cn.net,category-ads
 host-suffix,doubleclick.cn,category-ads
 host-suffix,doubleclick.com,category-ads
+host-suffix,doubleclick.ne.jp,category-ads
 host-suffix,doubleclick.net,category-ads
 host-suffix,drmcmm.baidu.com,category-ads
 host-suffix,dt.dbankcloud.ru,category-ads
@@ -554,6 +568,7 @@ host-suffix,ipinyou.com,category-ads
 host-suffix,ipinyou.com.cn,category-ads
 host-suffix,ironbeast.io,category-ads
 host-suffix,isdspeed.qq.com,category-ads
+host-suffix,isms-o.api.my7v.com,category-ads
 host-suffix,iwanad.baidu.com,category-ads
 host-suffix,ja.gamersky.com,category-ads
 host-suffix,ja1.gamersky.com,category-ads
@@ -749,7 +764,6 @@ host-suffix,ssp.api.tappx.com,category-ads
 host-suffix,stat.m.jd.com,category-ads
 host-suffix,stat.y.qq.com,category-ads
 host-suffix,stat.youku.com,category-ads
-host-suffix,static.hotjar.com,category-ads
 host-suffix,static.javhd.com,category-ads
 host-suffix,static.sensorsdata.cn,category-ads
 host-suffix,statis.api.3g.youku.com,category-ads
@@ -764,6 +778,7 @@ host-suffix,tce.alicdn.com,category-ads
 host-suffix,tcss.qq.com,category-ads
 host-suffix,tdsdk.cpatrk.net,category-ads
 host-suffix,telecome.cn,category-ads
+host-suffix,tencentads.com,category-ads
 host-suffix,testads.api.my7v.com,category-ads
 host-suffix,theta.sogoucdn.com,category-ads
 host-suffix,tjqonline.cn,category-ads

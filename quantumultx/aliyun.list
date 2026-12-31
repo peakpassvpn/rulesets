@@ -2,6 +2,7 @@ host-suffix,adash.man.aliyuncs.com,aliyun
 host-suffix,alibabadns.com,aliyun
 host-suffix,alicdn.com,aliyun
 host-suffix,alicloudapi.com,aliyun
+host-suffix,alicloudccp.com,aliyun
 host-suffix,alidayu.com,aliyun
 host-suffix,alidns.com,aliyun
 host-suffix,aligfwaf.com,aliyun
@@ -18,11 +19,13 @@ host-suffix,aliyunpds.com,aliyun
 host-suffix,ap-southeast-1.aliyuncs.com,aliyun
 host-suffix,cdngslb.com,aliyun
 host-suffix,cn-beijing.aliyuncs.com,aliyun
+host-suffix,cn-beijing.maas.aliyuncs.com,aliyun
 host-suffix,cn-chengdu.aliyuncs.com,aliyun
 host-suffix,cn-guangzhou.aliyuncs.com,aliyun
 host-suffix,cn-hangzhou.aliyuncs.com,aliyun
 host-suffix,cn-hongkong.aliyuncs.com,aliyun
 host-suffix,cn-shanghai.aliyuncs.com,aliyun
+host-suffix,dashscope.aliyuncs.com,aliyun
 host-suffix,fcapp.run,aliyun
 host-suffix,hichina.com,aliyun
 host-suffix,hotfix-api.aliyuncs.com,aliyun
@@ -72,6 +75,7 @@ host-suffix,oss-cn-shanghai.aliyuncs.com,aliyun
 host-suffix,oss-cn-shenzhen.aliyuncs.com,aliyun
 host-suffix,oss-cn-wulanchabu.aliyuncs.com,aliyun
 host-suffix,oss-cn-zhangjiakou.aliyuncs.com,aliyun
+host-suffix,oss-enet.aliyuncs.com,aliyun
 host-suffix,oss-eu-central-1.aliyuncs.com,aliyun
 host-suffix,oss-eu-west-1.aliyuncs.com,aliyun
 host-suffix,oss-me-east-1.aliyuncs.com,aliyun

@@ -1,4 +1,5 @@
 host-suffix,91.com,baidu
+host-suffix,aipage.cn,baidu
 host-suffix,aipage.com,baidu
 host-suffix,antpcdn.com,baidu
 host-suffix,apollo.auto,baidu
@@ -15,6 +16,7 @@ host-suffix,baidubcr.com,baidu
 host-suffix,baiducontent.com,baidu
 host-suffix,baidupcs.com,baidu
 host-suffix,baidustatic.com,baidu
+host-suffix,baiduyijian.com,baidu
 host-suffix,baiduyuncdn.cn,baidu
 host-suffix,baiduyuncdn.com,baidu
 host-suffix,baiduyuncdn.net,baidu
@@ -24,6 +26,7 @@ host-suffix,bce-cdn.cn,baidu
 host-suffix,bce-cdn.com,baidu
 host-suffix,bce-cdn.net,baidu
 host-suffix,bcebos.com,baidu
+host-suffix,bcehost.com,baidu
 host-suffix,bcelive.com,baidu
 host-suffix,bdcloudapi.com,baidu
 host-suffix,bdimg.com,baidu
@@ -37,6 +40,7 @@ host-suffix,bdydns.com,baidu
 host-suffix,bdydns.net,baidu
 host-suffix,chuanke.com,baidu
 host-suffix,combofin.com,baidu
+host-suffix,cysuo.com,baidu
 host-suffix,dlnel.com,baidu
 host-suffix,dlnel.org,baidu
 host-suffix,duapp.com,baidu

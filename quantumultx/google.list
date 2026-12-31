@@ -29,6 +29,7 @@ host-suffix,adgoogle.net,google
 host-suffix,admeld.com,google
 host-suffix,admob-cn.com,google
 host-suffix,admob.com,google
+host-suffix,adsbygoogle.com,google
 host-suffix,adsense.com,google
 host-suffix,adsensecustomsearchads.com,google
 host-suffix,adsenseformobileapps.com,google
@@ -37,6 +38,7 @@ host-suffix,advertiserscommunity.com,google
 host-suffix,adwords-community.com,google
 host-suffix,adwords.com,google
 host-suffix,adwordsexpress.com,google
+host-suffix,ai.dev,google
 host-suffix,ai.studio,google
 host-suffix,android,google
 host-suffix,android.com,google
@@ -193,6 +195,7 @@ host-suffix,docs.new,google
 host-suffix,doubleclick-cn.net,google
 host-suffix,doubleclick.cn,google
 host-suffix,doubleclick.com,google
+host-suffix,doubleclick.ne.jp,google
 host-suffix,doubleclick.net,google
 host-suffix,episodic.com,google
 host-suffix,fastlane.ci,google
@@ -212,6 +215,7 @@ host-suffix,foofle.com,google
 host-suffix,froogle.com,google
 host-suffix,fuchsia.dev,google
 host-suffix,g-tun.com,google
+host-suffix,g.ai,google
 host-suffix,g.cn,google
 host-suffix,g.co,google
 host-suffix,g.dev,google
@@ -219,6 +223,7 @@ host-suffix,g.page,google
 host-suffix,gateway.dev,google
 host-suffix,gbiz,google
 host-suffix,gcr.io,google
+host-suffix,gemma.ai,google
 host-suffix,gerritcodereview.com,google
 host-suffix,get.app,google
 host-suffix,get.dev,google
@@ -260,6 +265,7 @@ host-suffix,google-analytics.com,google
 host-suffix,google-syndication.com,google
 host-suffix,google.ad,google
 host-suffix,google.ae,google
+host-suffix,google.ai,google
 host-suffix,google.al,google
 host-suffix,google.am,google
 host-suffix,google.as,google
@@ -482,6 +488,7 @@ host-suffix,googleearth.com,google
 host-suffix,googlefiber.com,google
 host-suffix,googlefiber.net,google
 host-suffix,googlefinland.com,google
+host-suffix,googlegroups.com,google
 host-suffix,googlemail.com,google
 host-suffix,googlemaps.com,google
 host-suffix,googleoptimize-cn.com,google
@@ -679,6 +686,7 @@ host-suffix,xn--qcka1pmc,google
 host-suffix,xplr.co,google
 host-suffix,youtu.be,google
 host-suffix,youtube,google
+host-suffix,youtube-3rd-party.com,google
 host-suffix,youtube-nocookie.com,google
 host-suffix,youtube.ae,google
 host-suffix,youtube.al,google
@@ -703,11 +711,16 @@ host-suffix,youtube.co.hu,google
 host-suffix,youtube.co.id,google
 host-suffix,youtube.co.il,google
 host-suffix,youtube.co.in,google
+host-suffix,youtube.co.it,google
 host-suffix,youtube.co.jp,google
 host-suffix,youtube.co.ke,google
 host-suffix,youtube.co.kr,google
 host-suffix,youtube.co.ma,google
+host-suffix,youtube.co.me,google
+host-suffix,youtube.co.ni,google
+host-suffix,youtube.co.nl,google
 host-suffix,youtube.co.nz,google
+host-suffix,youtube.co.rs,google
 host-suffix,youtube.co.th,google
 host-suffix,youtube.co.tz,google
 host-suffix,youtube.co.ug,google
@@ -725,6 +738,7 @@ host-suffix,youtube.com.bo,google
 host-suffix,youtube.com.br,google
 host-suffix,youtube.com.by,google
 host-suffix,youtube.com.co,google
+host-suffix,youtube.com.cy,google
 host-suffix,youtube.com.do,google
 host-suffix,youtube.com.ec,google
 host-suffix,youtube.com.ee,google
@@ -738,6 +752,7 @@ host-suffix,youtube.com.hn,google
 host-suffix,youtube.com.hr,google
 host-suffix,youtube.com.jm,google
 host-suffix,youtube.com.jo,google
+host-suffix,youtube.com.kh,google
 host-suffix,youtube.com.kw,google
 host-suffix,youtube.com.lb,google
 host-suffix,youtube.com.lv,google
@@ -770,6 +785,7 @@ host-suffix,youtube.cr,google
 host-suffix,youtube.cz,google
 host-suffix,youtube.de,google
 host-suffix,youtube.dk,google
+host-suffix,youtube.ec,google
 host-suffix,youtube.ee,google
 host-suffix,youtube.es,google
 host-suffix,youtube.fi,google
@@ -778,8 +794,10 @@ host-suffix,youtube.ge,google
 host-suffix,youtube.gr,google
 host-suffix,youtube.gt,google
 host-suffix,youtube.hk,google
+host-suffix,youtube.hn,google
 host-suffix,youtube.hr,google
 host-suffix,youtube.hu,google
+host-suffix,youtube.id,google
 host-suffix,youtube.ie,google
 host-suffix,youtube.in,google
 host-suffix,youtube.iq,google
@@ -790,6 +808,7 @@ host-suffix,youtube.jp,google
 host-suffix,youtube.kr,google
 host-suffix,youtube.kz,google
 host-suffix,youtube.la,google
+host-suffix,youtube.li,google
 host-suffix,youtube.lk,google
 host-suffix,youtube.lt,google
 host-suffix,youtube.lu,google
@@ -831,6 +850,7 @@ host-suffix,youtube.ua,google
 host-suffix,youtube.ug,google
 host-suffix,youtube.uy,google
 host-suffix,youtube.vn,google
+host-suffix,youtubebrandcast.com,google
 host-suffix,youtubeeducation.com,google
 host-suffix,youtubefanfest.com,google
 host-suffix,youtubegaming.com,google
@@ -842,6 +862,8 @@ host-suffix,youtubego.id,google
 host-suffix,youtubego.in,google
 host-suffix,youtubekids.com,google
 host-suffix,youtubemobilesupport.com,google
+host-suffix,youtubemusic.com,google
+host-suffix,youtubetv.com,google
 host-suffix,yt.be,google
 host-suffix,ytimg.com,google
 host-suffix,zukunftswerkstatt.de,google

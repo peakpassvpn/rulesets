@@ -1,5 +1,6 @@
 host-suffix,cctv.cn,cctv
 host-suffix,cctv.com,cctv
+host-suffix,cctv.com.cn,cctv
 host-suffix,cctv4g.com,cctv
 host-suffix,cctvlib.cn,cctv
 host-suffix,cctvlib.com.cn,cctv
@@ -12,6 +13,7 @@ host-suffix,chinaepg.cn,cctv
 host-suffix,chinalive.com,cctv
 host-suffix,chinaott.com,cctv
 host-suffix,citv.net.cn,cctv
+host-suffix,cmgadx.com,cctv
 host-suffix,cnms.net.cn,cctv
 host-suffix,cntv.cn,cctv
 host-suffix,cntv.com.cn,cctv
@@ -37,6 +39,7 @@ host-suffix,xn--fiq53l90et9fpncc7joo6apn8a.cn,cctv
 host-suffix,xn--kprv4ewxfr9cpxcc7joo6apn8a.cn,cctv
 host-suffix,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s,cctv
 host-suffix,yangshipin.cn,cctv
+host-suffix,yspapp.cn,cctv
 host-suffix,zggbdszt.cn,cctv
 host-suffix,zggbdszt.com.cn,cctv
 host-suffix,zggbdszt.net.cn,cctv

@@ -41,6 +41,7 @@ host,osu.ppy.sh,category-games-not-cn
 host,prd-priconne-redive.akamaized.net,category-games-not-cn
 host,prodforza.blob.core.windows.net,category-games-not-cn
 host,pubg1.battleye.com,category-games-not-cn
+host,riotgamespatcher-a.akamaihd.net,category-games-not-cn
 host,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,category-games-not-cn
 host,roblox-poc.global.ssl.fastly.net,category-games-not-cn
 host,robloxcorp.s.llnwi.net,category-games-not-cn
@@ -112,6 +113,7 @@ host-suffix,amiibo.com,category-games-not-cn
 host-suffix,anthemgame.com,category-games-not-cn
 host-suffix,anthemthegame.com,category-games-not-cn
 host-suffix,apexlegends.com,category-games-not-cn
+host-suffix,arcane.com,category-games-not-cn
 host-suffix,arcraiders.com,category-games-not-cn
 host-suffix,arma3.com,category-games-not-cn
 host-suffix,armaplatform.com,category-games-not-cn
@@ -120,6 +122,7 @@ host-suffix,artstationmedia.com,category-games-not-cn
 host-suffix,artstorm.com,category-games-not-cn
 host-suffix,awayoutgame.com,category-games-not-cn
 host-suffix,ayudanintendo.com,category-games-not-cn
+host-suffix,bandletale.com,category-games-not-cn
 host-suffix,battle.net,category-games-not-cn
 host-suffix,battlebreakers.com,category-games-not-cn
 host-suffix,battlefield.com,category-games-not-cn
@@ -150,6 +153,7 @@ host-suffix,blox.com,category-games-not-cn
 host-suffix,bluearchive-cn.com,category-games-not-cn
 host-suffix,bluearchive.jp,category-games-not-cn
 host-suffix,blz-contentstack.com,category-games-not-cn
+host-suffix,blzstatic.com,category-games-not-cn
 host-suffix,bohemia.net,category-games-not-cn
 host-suffix,boombeach.com,category-games-not-cn
 host-suffix,bowsersinsidestory.com,category-games-not-cn
@@ -182,6 +186,7 @@ host-suffix,clashroyaleapp.com,category-games-not-cn
 host-suffix,client-update.queniuqe.com,category-games-not-cn
 host-suffix,cncrivals.com,category-games-not-cn
 host-suffix,commandandconquer.com,category-games-not-cn
+host-suffix,competetft.com,category-games-not-cn
 host-suffix,conquerwithcharacter.com,category-games-not-cn
 host-suffix,convrgencegame.com,category-games-not-cn
 host-suffix,crashbandicoot.com,category-games-not-cn
@@ -195,6 +200,7 @@ host-suffix,cubicodyssey.game,category-games-not-cn
 host-suffix,curseforge.com,category-games-not-cn
 host-suffix,cyberpunk.net,category-games-not-cn
 host-suffix,cygames.co.jp,category-games-not-cn
+host-suffix,cygames.com,category-games-not-cn
 host-suffix,cygames.jp,category-games-not-cn
 host-suffix,daoc.net,category-games-not-cn
 host-suffix,darkageofcamelot.com,category-games-not-cn
@@ -264,6 +270,7 @@ host-suffix,electronicarts.com,category-games-not-cn
 host-suffix,electronicarts.fr,category-games-not-cn
 host-suffix,embark-studios.com,category-games-not-cn
 host-suffix,embark.games,category-games-not-cn
+host-suffix,emea-competitiveops.com,category-games-not-cn
 host-suffix,enlisted.net,category-games-not-cn
 host-suffix,epicgames.com,category-games-not-cn
 host-suffix,epicgames.dev,category-games-not-cn
@@ -276,6 +283,7 @@ host-suffix,fabricmc.net,category-games-not-cn
 host-suffix,faceit-cdn.net,category-games-not-cn
 host-suffix,faceit.com,category-games-not-cn
 host-suffix,fanatical.com,category-games-not-cn
+host-suffix,fce.gg,category-games-not-cn
 host-suffix,ficgs.com,category-games-not-cn
 host-suffix,fifastreet.com,category-games-not-cn
 host-suffix,fifastreet3.com,category-games-not-cn
@@ -331,6 +339,7 @@ host-suffix,hayday.com,category-games-not-cn
 host-suffix,haydaygame.com,category-games-not-cn
 host-suffix,heroesofdragonage.com,category-games-not-cn
 host-suffix,heroesofthestorm.com,category-games-not-cn
+host-suffix,hextechmayhem.com,category-games-not-cn
 host-suffix,highmoonstudios.com,category-games-not-cn
 host-suffix,historyofdota.com,category-games-not-cn
 host-suffix,historyofdota.net,category-games-not-cn
@@ -387,6 +396,9 @@ host-suffix,leaguoflegends.com,category-games-not-cn
 host-suffix,learnwithleague.com,category-games-not-cn
 host-suffix,legendofzelda.cn,category-games-not-cn
 host-suffix,legendofzelda.com.cn,category-games-not-cn
+host-suffix,limbuscompany.global,category-games-not-cn
+host-suffix,limbuscompanyapi.com,category-games-not-cn
+host-suffix,limbuscompanycdn.org,category-games-not-cn
 host-suffix,lol-europe.com,category-games-not-cn
 host-suffix,lolclub.org,category-games-not-cn
 host-suffix,lolespor.com,category-games-not-cn
@@ -542,6 +554,8 @@ host-suffix,playhearthstone.com,category-games-not-cn
 host-suffix,playnintendo.com,category-games-not-cn
 host-suffix,playoverwatch.com,category-games-not-cn
 host-suffix,playparagon.com,category-games-not-cn
+host-suffix,playriftbound.com,category-games-not-cn
+host-suffix,playruneterra.com,category-games-not-cn
 host-suffix,playstation,category-games-not-cn
 host-suffix,playstation.com,category-games-not-cn
 host-suffix,playstation.net,category-games-not-cn
@@ -577,6 +591,7 @@ host-suffix,popcap.com,category-games-not-cn
 host-suffix,priconne-redive.jp,category-games-not-cn
 host-suffix,prismlauncher.org,category-games-not-cn
 host-suffix,projectapex.com,category-games-not-cn
+host-suffix,projectmoon.studio,category-games-not-cn
 host-suffix,protondb.com,category-games-not-cn
 host-suffix,pubg.com,category-games-not-cn
 host-suffix,pvp.net,category-games-not-cn
@@ -599,25 +614,33 @@ host-suffix,rbxcdn.com,category-games-not-cn
 host-suffix,rbxinfra.net,category-games-not-cn
 host-suffix,rbxlabs.com,category-games-not-cn
 host-suffix,rbxtrk.com,category-games-not-cn
+host-suffix,rdatasrv.net,category-games-not-cn
 host-suffix,reachthefinals.com,category-games-not-cn
 host-suffix,realityscan.com,category-games-not-cn
 host-suffix,renovacionxboxlive.com,category-games-not-cn
 host-suffix,resella.jp,category-games-not-cn
 host-suffix,resellablue.com,category-games-not-cn
+host-suffix,rgmerch.io,category-games-not-cn
 host-suffix,rgpub.io,category-games-not-cn
 host-suffix,riot-games.com,category-games-not-cn
+host-suffix,riot-store.co.kr,category-games-not-cn
 host-suffix,riot.com,category-games-not-cn
 host-suffix,riot.net,category-games-not-cn
+host-suffix,riotcdn.com,category-games-not-cn
 host-suffix,riotcdn.net,category-games-not-cn
+host-suffix,riotesports.com,category-games-not-cn
+host-suffix,riotesportsdata.com,category-games-not-cn
 host-suffix,riotforgegames.com,category-games-not-cn
 host-suffix,riotgames.co.kr,category-games-not-cn
 host-suffix,riotgames.com,category-games-not-cn
 host-suffix,riotgames.info,category-games-not-cn
+host-suffix,riotgames.io,category-games-not-cn
 host-suffix,riotgames.jp,category-games-not-cn
 host-suffix,riotgames.net,category-games-not-cn
 host-suffix,riotgames.tv,category-games-not-cn
 host-suffix,riotpin.com,category-games-not-cn
 host-suffix,riotpoints.com,category-games-not-cn
+host-suffix,riotsports.com,category-games-not-cn
 host-suffix,ro-blox.com,category-games-not-cn
 host-suffix,roadblocks.com,category-games-not-cn
 host-suffix,roblocks.com,category-games-not-cn
@@ -671,12 +694,15 @@ host-suffix,simcity-buildit.com,category-games-not-cn
 host-suffix,simcity.com,category-games-not-cn
 host-suffix,skate2.com,category-games-not-cn
 host-suffix,sketchfab.com,category-games-not-cn
+host-suffix,skinswap.com,category-games-not-cn
 host-suffix,skylanders.com,category-games-not-cn
 host-suffix,sledgehammergames.com,category-games-not-cn
 host-suffix,snk-corp.co.jp,category-games-not-cn
 host-suffix,snk-corp.info,category-games-not-cn
+host-suffix,snkesports.com,category-games-not-cn
 host-suffix,snkplaymore.info,category-games-not-cn
 host-suffix,solidstate.com,category-games-not-cn
+host-suffix,songofnunu.com,category-games-not-cn
 host-suffix,sonyentertainmentnetwork.com,category-games-not-cn
 host-suffix,spearhead.kr,category-games-not-cn
 host-suffix,speedhunters.com,category-games-not-cn
@@ -696,6 +722,7 @@ host-suffix,starcraft.com,category-games-not-cn
 host-suffix,starcraft2.com,category-games-not-cn
 host-suffix,starfox.com,category-games-not-cn
 host-suffix,stargazer-games.com,category-games-not-cn
+host-suffix,starrails.com,category-games-not-cn
 host-suffix,starwarsbattlefront.com,category-games-not-cn
 host-suffix,starwarsbattlefront2.com,category-games-not-cn
 host-suffix,starwarsfallenorder.com,category-games-not-cn
@@ -754,10 +781,13 @@ host-suffix,swtor.com,category-games-not-cn
 host-suffix,swtor.net,category-games-not-cn
 host-suffix,take2games.com,category-games-not-cn
 host-suffix,tarkov.com,category-games-not-cn
+host-suffix,teamfighttactics.com,category-games-not-cn
 host-suffix,teamneedforspeed.com,category-games-not-cn
 host-suffix,tellmewhygame.com,category-games-not-cn
+host-suffix,tellstones.com,category-games-not-cn
 host-suffix,thedreadwolfrises.com,category-games-not-cn
 host-suffix,thelegendarystarfy.com,category-games-not-cn
+host-suffix,themageseeker.com,category-games-not-cn
 host-suffix,thesims.com,category-games-not-cn
 host-suffix,thesims3.com,category-games-not-cn
 host-suffix,thesims4.com,category-games-not-cn
@@ -789,6 +819,7 @@ host-suffix,unrealtournament.com,category-games-not-cn
 host-suffix,uo.com,category-games-not-cn
 host-suffix,uoherald.com,category-games-not-cn
 host-suffix,uplay.com,category-games-not-cn
+host-suffix,valorantesports.com,category-games-not-cn
 host-suffix,valve.net,category-games-not-cn
 host-suffix,valvesoftware.com,category-games-not-cn
 host-suffix,vigorgame.com,category-games-not-cn
@@ -815,6 +846,7 @@ host-suffix,wiisports.com,category-games-not-cn
 host-suffix,wiisportsresort.com,category-games-not-cn
 host-suffix,wiiugamepad.com,category-games-not-cn
 host-suffix,wiivc.net,category-games-not-cn
+host-suffix,wildriftesports.com,category-games-not-cn
 host-suffix,wmsjsteam.com,category-games-not-cn
 host-suffix,worldflipper.akamaized.net,category-games-not-cn
 host-suffix,worldflipper.jp,category-games-not-cn

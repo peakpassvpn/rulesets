@@ -1,5 +1,6 @@
 host,nix-community.github.io,nixos
 host-suffix,builtwithnix.org,nixos
+host-suffix,cachix.org,nixos
 host-suffix,mynixos.com,nixos
 host-suffix,nix-community.org,nixos
 host-suffix,nix.dev,nixos

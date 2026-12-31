@@ -3,17 +3,17 @@
   "sources": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "commit": "01add61fbaf719b55673d969615cd328e80f214c",
+      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
       "license": "MIT",
       "url": "https://github.com/v2fly/domain-list-community"
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "939c8f9be0c240c58d7f98ad71f6d288886ae261",
+      "commit": "84ecef74760e3fb28e4a55a54847b0469c161b68",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },
-    "ruleset_count": 1555
+    "ruleset_count": 1573
   },
   "rulesets": [
     {
@@ -7607,6 +7607,39 @@
       }
     },
     {
+      "id": "category-captcha",
+      "upstream_key": "category-captcha",
+      "behavior": "domain",
+      "group": "category",
+      "clients": {
+        "clash": {
+          "path": "mihomo/category-captcha.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/category-captcha.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/category-captcha.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/category-captcha.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/category-captcha.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/category-captcha.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "category-cas",
       "upstream_key": "category-cas",
       "behavior": "domain",
@@ -7700,6 +7733,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/category-cdn-cn.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "category-cn-expat",
+      "upstream_key": "category-cn-expat",
+      "behavior": "domain",
+      "group": "category",
+      "clients": {
+        "clash": {
+          "path": "mihomo/category-cn-expat.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/category-cn-expat.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/category-cn-expat.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/category-cn-expat.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/category-cn-expat.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/category-cn-expat.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -20906,6 +20972,39 @@
       }
     },
     {
+      "id": "goqsystem",
+      "upstream_key": "goqsystem",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/goqsystem.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/goqsystem.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/goqsystem.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/goqsystem.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/goqsystem.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/goqsystem.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "gracg",
       "upstream_key": "gracg",
       "behavior": "domain",
@@ -20933,6 +21032,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/gracg.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "grafanalabs",
+      "upstream_key": "grafanalabs",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/grafanalabs.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/grafanalabs.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/grafanalabs.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/grafanalabs.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/grafanalabs.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/grafanalabs.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -23309,6 +23441,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/huya.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "hypergryph",
+      "upstream_key": "hypergryph",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/hypergryph.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/hypergryph.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/hypergryph.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/hypergryph.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/hypergryph.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/hypergryph.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -26345,6 +26510,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/kindle4rss.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "kingdee",
+      "upstream_key": "kingdee",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/kingdee.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/kingdee.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/kingdee.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/kingdee.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/kingdee.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/kingdee.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -29585,6 +29783,39 @@
       }
     },
     {
+      "id": "mediascope-ru",
+      "upstream_key": "mediascope-ru",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/mediascope-ru.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/mediascope-ru.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/mediascope-ru.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/mediascope-ru.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/mediascope-ru.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/mediascope-ru.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "medium",
       "upstream_key": "medium",
       "behavior": "domain",
@@ -29909,6 +30140,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/meta.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "meta-ai",
+      "upstream_key": "meta-ai",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/meta-ai.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/meta-ai.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/meta-ai.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/meta-ai.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/meta-ai.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/meta-ai.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -31202,6 +31466,39 @@
       }
     },
     {
+      "id": "mrbeast",
+      "upstream_key": "mrbeast",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/mrbeast.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/mrbeast.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/mrbeast.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/mrbeast.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/mrbeast.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/mrbeast.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "msi",
       "upstream_key": "msi",
       "behavior": "domain",
@@ -32450,6 +32747,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/nexusmods.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "nfnews",
+      "upstream_key": "nfnews",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/nfnews.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/nfnews.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/nfnews.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/nfnews.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/nfnews.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/nfnews.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -36383,6 +36713,39 @@
       }
     },
     {
+      "id": "projectmoon",
+      "upstream_key": "projectmoon",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/projectmoon.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/projectmoon.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/projectmoon.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/projectmoon.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/projectmoon.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/projectmoon.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "projectpoi",
       "upstream_key": "projectpoi",
       "behavior": "domain",
@@ -38159,6 +38522,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/roblox.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "roborock",
+      "upstream_key": "roborock",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/roborock.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/roborock.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/roborock.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/roborock.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/roborock.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/roborock.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -40310,6 +40706,39 @@
       }
     },
     {
+      "id": "skyworth",
+      "upstream_key": "skyworth",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/skyworth.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/skyworth.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/skyworth.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/skyworth.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/skyworth.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/skyworth.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "slack",
       "upstream_key": "slack",
       "behavior": "domain",
@@ -42350,6 +42779,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/suning.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "suno",
+      "upstream_key": "suno",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/suno.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/suno.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/suno.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/suno.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/suno.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/suno.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -45062,6 +45524,39 @@
       }
     },
     {
+      "id": "transtelecom",
+      "upstream_key": "transtelecom",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/transtelecom.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/transtelecom.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/transtelecom.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/transtelecom.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/transtelecom.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/transtelecom.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "trello",
       "upstream_key": "trello",
       "behavior": "domain",
@@ -46376,6 +46871,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/uu-chat.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "v2ex",
+      "upstream_key": "v2ex",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/v2ex.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/v2ex.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/v2ex.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/v2ex.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/v2ex.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/v2ex.list",
           "format": "text",
           "requires_force_policy": true
         }
@@ -49550,6 +50078,39 @@
       }
     },
     {
+      "id": "xinhua",
+      "upstream_key": "xinhua",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/xinhua.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/xinhua.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/xinhua.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/xinhua.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/xinhua.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/xinhua.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
       "id": "xnxx",
       "upstream_key": "xnxx",
       "behavior": "domain",
@@ -49742,6 +50303,39 @@
         },
         "quantumultx": {
           "path": "quantumultx/xvideos.list",
+          "format": "text",
+          "requires_force_policy": true
+        }
+      }
+    },
+    {
+      "id": "yadro",
+      "upstream_key": "yadro",
+      "behavior": "domain",
+      "group": "service",
+      "clients": {
+        "clash": {
+          "path": "mihomo/yadro.yaml",
+          "format": "yaml"
+        },
+        "singbox": {
+          "path": "singbox/yadro.srs",
+          "format": "srs"
+        },
+        "surge": {
+          "path": "surge/yadro.list",
+          "format": "text"
+        },
+        "loon": {
+          "path": "loon/yadro.list",
+          "format": "text"
+        },
+        "shadowrocket": {
+          "path": "shadowrocket/yadro.list",
+          "format": "text"
+        },
+        "quantumultx": {
+          "path": "quantumultx/yadro.list",
           "format": "text",
           "requires_force_policy": true
         }

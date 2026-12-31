@@ -144,10 +144,12 @@ host-suffix,esm.run,category-cdn-not-cn
 host-suffix,esm.sh,category-cdn-not-cn
 host-suffix,every1dns.net,category-cdn-not-cn
 host-suffix,fastly-edge.com,category-cdn-not-cn
+host-suffix,fastly-insights.com,category-cdn-not-cn
 host-suffix,fastly-terrarium.com,category-cdn-not-cn
 host-suffix,fastly.com,category-cdn-not-cn
 host-suffix,fastly.io,category-cdn-not-cn
 host-suffix,fastly.net,category-cdn-not-cn
+host-suffix,fastlydns.net,category-cdn-not-cn
 host-suffix,fastlylabs.com,category-cdn-not-cn
 host-suffix,fastlylb.net,category-cdn-not-cn
 host-suffix,foundationdns.com,category-cdn-not-cn

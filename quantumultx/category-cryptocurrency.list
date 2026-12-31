@@ -27,6 +27,7 @@ host-suffix,binance.us,category-cryptocurrency
 host-suffix,binance.vision,category-cryptocurrency
 host-suffix,binanceapi.com,category-cryptocurrency
 host-suffix,binancecnt.com,category-cryptocurrency
+host-suffix,binancefuture.com,category-cryptocurrency
 host-suffix,binanceru.net,category-cryptocurrency
 host-suffix,binancezh.be,category-cryptocurrency
 host-suffix,binancezh.biz,category-cryptocurrency
@@ -81,6 +82,9 @@ host-suffix,bybit-global.com,category-cryptocurrency
 host-suffix,bybit.biz,category-cryptocurrency
 host-suffix,bybit.cloud,category-cryptocurrency
 host-suffix,bybit.com,category-cryptocurrency
+host-suffix,bybit.eu,category-cryptocurrency
+host-suffix,bybit.kz,category-cryptocurrency
+host-suffix,bybit.org,category-cryptocurrency
 host-suffix,bybitglobal.com,category-cryptocurrency
 host-suffix,bycbe.com,category-cryptocurrency
 host-suffix,bycsi.com,category-cryptocurrency
@@ -109,6 +113,7 @@ host-suffix,cryptomus.com,category-cryptocurrency
 host-suffix,curve.fi,category-cryptocurrency
 host-suffix,cyberx.com,category-cryptocurrency
 host-suffix,debank.com,category-cryptocurrency
+host-suffix,debot.ai,category-cryptocurrency
 host-suffix,delets.cash,category-cryptocurrency
 host-suffix,delets.online,category-cryptocurrency
 host-suffix,deribit.com,category-cryptocurrency
@@ -121,6 +126,8 @@ host-suffix,ethereum.org,category-cryptocurrency
 host-suffix,etherscan.io,category-cryptocurrency
 host-suffix,fantom.foundation,category-cryptocurrency
 host-suffix,fantom.network,category-cryptocurrency
+host-suffix,ffbbbdc6d3c353211fe2ba39c9f744cd.com,category-cryptocurrency
+host-suffix,ffe390afd658c19dcbf707e0597b846d.de,category-cryptocurrency
 host-suffix,fiat24.com,category-cryptocurrency
 host-suffix,flare.network,category-cryptocurrency
 host-suffix,fundingrates.xyz,category-cryptocurrency
@@ -169,6 +176,7 @@ host-suffix,mexc.co,category-cryptocurrency
 host-suffix,mexc.com,category-cryptocurrency
 host-suffix,mexcsensors.com,category-cryptocurrency
 host-suffix,mytokenapi.com,category-cryptocurrency
+host-suffix,nano.org,category-cryptocurrency
 host-suffix,nexo.com,category-cryptocurrency
 host-suffix,nexo.io,category-cryptocurrency
 host-suffix,nftstatic.com,category-cryptocurrency
@@ -228,6 +236,7 @@ host-suffix,wisecoin.com,category-cryptocurrency
 host-suffix,wiseid.com,category-cryptocurrency
 host-suffix,wisekey.com,category-cryptocurrency
 host-suffix,wisekey.com.hk,category-cryptocurrency
+host-suffix,wsot2022.com,category-cryptocurrency
 host-suffix,wynd.network,category-cryptocurrency
 host-suffix,wyndlabs.ai,category-cryptocurrency
 host-suffix,xhpjc6-cdn-settings.appsflyersdk.com,category-cryptocurrency

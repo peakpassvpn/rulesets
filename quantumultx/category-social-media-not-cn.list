@@ -2,6 +2,7 @@ host,e122475.dscg.akamaiedge.net,category-social-media-not-cn
 host,fbcdn-a.akamaihd.net,category-social-media-not-cn
 host,licdn.cn.cdn20.com,category-social-media-not-cn
 host,linkedin.sc.omtrdc.net,category-social-media-not-cn
+host,o30969.ingest.us.sentry.io,category-social-media-not-cn
 host-suffix,9ineverse.com,category-social-media-not-cn
 host-suffix,aboutfacebook.com,category-social-media-not-cn
 host-suffix,accessfacebookfromschool.com,category-social-media-not-cn
@@ -13,6 +14,7 @@ host-suffix,acheterdesfollowersinstagram.com,category-social-media-not-cn
 host-suffix,acheterfollowersinstagram.com,category-social-media-not-cn
 host-suffix,ads-twitter.com,category-social-media-not-cn
 host-suffix,advancediddetection.com,category-social-media-not-cn
+host-suffix,alive.bar,category-social-media-not-cn
 host-suffix,apiok.ru,category-social-media-not-cn
 host-suffix,askfacebook.net,category-social-media-not-cn
 host-suffix,askfacebook.org,category-social-media-not-cn
@@ -557,6 +559,7 @@ host-suffix,twttr.net,category-social-media-not-cn
 host-suffix,twvid.com,category-social-media-not-cn
 host-suffix,userapi.com,category-social-media-not-cn
 host-suffix,userapi.ru,category-social-media-not-cn
+host-suffix,utopia.cool,category-social-media-not-cn
 host-suffix,viewpointsfromfacebook.com,category-social-media-not-cn
 host-suffix,vine.co,category-social-media-not-cn
 host-suffix,vk-analytics.ru,category-social-media-not-cn

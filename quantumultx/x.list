@@ -1,6 +1,8 @@
+host,o30969.ingest.us.sentry.io,x
 host-suffix,ads-twitter.com,x
 host-suffix,cms-twdigitalassets.com,x
 host-suffix,grok.com,x
+host-suffix,grokbot.com,x
 host-suffix,grokipedia.com,x
 host-suffix,periscope.tv,x
 host-suffix,pscp.tv,x

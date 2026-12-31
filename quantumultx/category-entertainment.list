@@ -2,6 +2,7 @@ host,a.ppy.sh,category-entertainment
 host,a4e8s8k3.map2.ssl.hwcdn.net,category-entertainment
 host,abematv.akamaized.net,category-entertainment
 host,agb9r0ad.qllfkl.com,category-entertainment
+host,amp-api-edge.media.apple.com,category-entertainment
 host,apl-hamivideo.cdn.hinet.net,category-entertainment
 host,apple-tv-plus-press.apple.com,category-entertainment
 host,assets.ppy.sh,category-entertainment
@@ -27,6 +28,7 @@ host,d1fijc56o1fzod.cloudfront.net,category-entertainment
 host,d1g1f25tn8m2e6.cloudfront.net,category-entertainment
 host,d1k2us671qcoau.cloudfront.net,category-entertainment
 host,d1m7jfoe9zdc1j.cloudfront.net,category-entertainment
+host,d1mgq2hv32qvw2.cloudfront.net,category-entertainment
 host,d1mhjrowxxagfy.cloudfront.net,category-entertainment
 host,d1ndex63qxojbr.cloudfront.net,category-entertainment
 host,d1nu566dreq9vj.cloudfront.net,category-entertainment
@@ -113,6 +115,7 @@ host,images-fe.ssl-images-amazon.com,category-entertainment
 host,images-na.ssl-images-amazon.com,category-entertainment
 host,iosapps.itunes.g.aaplimg.com,category-entertainment
 host,itunesconnect.apple.com,category-entertainment
+host,jnn-pa.googleapis.com,category-entertainment
 host,kp-config-smart-tv.akamaized.net,category-entertainment
 host,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,category-entertainment
 host,lastfm-img.freetls.fastly.net,category-entertainment
@@ -147,6 +150,7 @@ host,prodforza.blob.core.windows.net,category-entertainment
 host,pubg1.battleye.com,category-entertainment
 host,pvr-hamivideo.cdn.hinet.net,category-entertainment
 host,q676790b.pmhcjk.com,category-entertainment
+host,riotgamespatcher-a.akamaihd.net,category-entertainment
 host,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,category-entertainment
 host,roblox-poc.global.ssl.fastly.net,category-entertainment
 host,robloxcorp.s.llnwi.net,category-entertainment
@@ -217,8 +221,13 @@ host,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,category-entertainment
 host,weblive-hamivideo.cdn.hinet.net,category-entertainment
 host,weblivea-hamivideo.cdn.hinet.net,category-entertainment
 host,webvodad-hamivideo.cdn.hinet.net,category-entertainment
+host,wide-youtube.l.google.com,category-entertainment
 host,ws.audioscrobbler.com,category-entertainment
 host,xz.pphimalayanrt.com,category-entertainment
+host,youtube-ui.l.google.com,category-entertainment
+host,youtube.googleapis.com,category-entertainment
+host,youtubeembeddedplayer.googleapis.com,category-entertainment
+host,youtubei.googleapis.com,category-entertainment
 host,yt3.googleusercontent.com,category-entertainment
 host-suffix,100classicbooks.com,category-entertainment
 host-suffix,112263.com,category-entertainment
@@ -322,6 +331,7 @@ host-suffix,applemusicconnect.com,category-entertainment
 host-suffix,applemusicfestival.com,category-entertainment
 host-suffix,applepodcasts.com,category-entertainment
 host-suffix,appmedia.jp,category-entertainment
+host-suffix,arcane.com,category-entertainment
 host-suffix,archiveofourown.com,category-entertainment
 host-suffix,archiveofourown.net,category-entertainment
 host-suffix,archiveofourown.org,category-entertainment
@@ -345,6 +355,7 @@ host-suffix,bahamut.com.tw,category-entertainment
 host-suffix,bamgrid.com,category-entertainment
 host-suffix,bamtech.net,category-entertainment
 host-suffix,bandcamp.com,category-entertainment
+host-suffix,bandletale.com,category-entertainment
 host-suffix,bang-dream.com,category-entertainment
 host-suffix,bangumi.tv,category-entertainment
 host-suffix,battle.net,category-entertainment
@@ -385,6 +396,7 @@ host-suffix,blubrry.com,category-entertainment
 host-suffix,bluearchive-cn.com,category-entertainment
 host-suffix,bluearchive.jp,category-entertainment
 host-suffix,blz-contentstack.com,category-entertainment
+host-suffix,blzstatic.com,category-entertainment
 host-suffix,bnxz.net,category-entertainment
 host-suffix,bohemia.net,category-entertainment
 host-suffix,boombeach.com,category-entertainment
@@ -457,6 +469,7 @@ host-suffix,colorfulstage.com,category-entertainment
 host-suffix,comic-growl.com,category-entertainment
 host-suffix,comicbushi-web.com,category-entertainment
 host-suffix,commandandconquer.com,category-entertainment
+host-suffix,competetft.com,category-entertainment
 host-suffix,conquerwithcharacter.com,category-entertainment
 host-suffix,content-ause1-ur-discovery1.uplynk.com,category-entertainment
 host-suffix,convrgencegame.com,category-entertainment
@@ -477,6 +490,7 @@ host-suffix,curseforge.com,category-entertainment
 host-suffix,cxacg.com,category-entertainment
 host-suffix,cyberpunk.net,category-entertainment
 host-suffix,cygames.co.jp,category-entertainment
+host-suffix,cygames.com,category-entertainment
 host-suffix,cygames.jp,category-entertainment
 host-suffix,d4dj-pj.com,category-entertainment
 host-suffix,da-files.com,category-entertainment
@@ -498,6 +512,7 @@ host-suffix,daznplayer.com,category-entertainment
 host-suffix,daznservices.com,category-entertainment
 host-suffix,deadspacegame.com,category-entertainment
 host-suffix,deezer.com,category-entertainment
+host-suffix,delta-dubbing.online,category-entertainment
 host-suffix,demonware.net,category-entertainment
 host-suffix,denfaminicogamer.jp,category-entertainment
 host-suffix,dengekionline.com,category-entertainment
@@ -682,6 +697,7 @@ host-suffix,electronicarts.fr,category-entertainment
 host-suffix,elpionero.es,category-entertainment
 host-suffix,embark-studios.com,category-entertainment
 host-suffix,embark.games,category-entertainment
+host-suffix,emea-competitiveops.com,category-entertainment
 host-suffix,enlisted.net,category-entertainment
 host-suffix,epicgames.com,category-entertainment
 host-suffix,epicgames.dev,category-entertainment
@@ -711,6 +727,7 @@ host-suffix,fanfiction.net,category-entertainment
 host-suffix,fanfictionero.com,category-entertainment
 host-suffix,fast.com,category-entertainment
 host-suffix,fc-buddyfight.com,category-entertainment
+host-suffix,fce.gg,category-entertainment
 host-suffix,fic.fan,category-entertainment
 host-suffix,ficador.com,category-entertainment
 host-suffix,ficbook.net,category-entertainment
@@ -869,6 +886,7 @@ host-suffix,hbotvsales.com,category-entertainment
 host-suffix,heaven-burns-red.com,category-entertainment
 host-suffix,heroesofdragonage.com,category-entertainment
 host-suffix,heroesofthestorm.com,category-entertainment
+host-suffix,hextechmayhem.com,category-entertainment
 host-suffix,hibiki-cast.jp,category-entertainment
 host-suffix,hidive.com,category-entertainment
 host-suffix,highmoonstudios.com,category-entertainment
@@ -1055,6 +1073,9 @@ host-suffix,likee.video,category-entertainment
 host-suffix,likeeapp.ru,category-entertainment
 host-suffix,likeevideo.com,category-entertainment
 host-suffix,likeevideo.ru,category-entertainment
+host-suffix,limbuscompany.global,category-entertainment
+host-suffix,limbuscompanyapi.com,category-entertainment
+host-suffix,limbuscompanycdn.org,category-entertainment
 host-suffix,linetv.tw,category-entertainment
 host-suffix,litbus-anime.com,category-entertainment
 host-suffix,litv.tv,category-entertainment
@@ -1358,6 +1379,8 @@ host-suffix,playmation.com,category-entertainment
 host-suffix,playnintendo.com,category-entertainment
 host-suffix,playoverwatch.com,category-entertainment
 host-suffix,playparagon.com,category-entertainment
+host-suffix,playriftbound.com,category-entertainment
+host-suffix,playruneterra.com,category-entertainment
 host-suffix,playshow.io,category-entertainment
 host-suffix,playshowtv.com,category-entertainment
 host-suffix,playstation,category-entertainment
@@ -1409,6 +1432,7 @@ host-suffix,prismlauncher.org,category-entertainment
 host-suffix,prod.service.minerva.devices.a2z.com,category-entertainment
 host-suffix,product.co.jp,category-entertainment
 host-suffix,projectapex.com,category-entertainment
+host-suffix,projectmoon.studio,category-entertainment
 host-suffix,promodj.com,category-entertainment
 host-suffix,protondb.com,category-entertainment
 host-suffix,pscdn.co,category-entertainment
@@ -1444,6 +1468,7 @@ host-suffix,rbxcdn.com,category-entertainment
 host-suffix,rbxinfra.net,category-entertainment
 host-suffix,rbxlabs.com,category-entertainment
 host-suffix,rbxtrk.com,category-entertainment
+host-suffix,rdatasrv.net,category-entertainment
 host-suffix,reachthefinals.com,category-entertainment
 host-suffix,realityscan.com,category-entertainment
 host-suffix,realsound.jp,category-entertainment
@@ -1458,20 +1483,27 @@ host-suffix,restream-media.net,category-entertainment
 host-suffix,restream.ru,category-entertainment
 host-suffix,revuestarlight.com,category-entertainment
 host-suffix,rewrite-anime.tv,category-entertainment
+host-suffix,rgmerch.io,category-entertainment
 host-suffix,rgpub.io,category-entertainment
 host-suffix,riot-games.com,category-entertainment
+host-suffix,riot-store.co.kr,category-entertainment
 host-suffix,riot.com,category-entertainment
 host-suffix,riot.net,category-entertainment
+host-suffix,riotcdn.com,category-entertainment
 host-suffix,riotcdn.net,category-entertainment
+host-suffix,riotesports.com,category-entertainment
+host-suffix,riotesportsdata.com,category-entertainment
 host-suffix,riotforgegames.com,category-entertainment
 host-suffix,riotgames.co.kr,category-entertainment
 host-suffix,riotgames.com,category-entertainment
 host-suffix,riotgames.info,category-entertainment
+host-suffix,riotgames.io,category-entertainment
 host-suffix,riotgames.jp,category-entertainment
 host-suffix,riotgames.net,category-entertainment
 host-suffix,riotgames.tv,category-entertainment
 host-suffix,riotpin.com,category-entertainment
 host-suffix,riotpoints.com,category-entertainment
+host-suffix,riotsports.com,category-entertainment
 host-suffix,ro-blox.com,category-entertainment
 host-suffix,roadblocks.com,category-entertainment
 host-suffix,roblocks.com,category-entertainment
@@ -1544,6 +1576,7 @@ host-suffix,simcity.com,category-entertainment
 host-suffix,simg.jp,category-entertainment
 host-suffix,skate2.com,category-entertainment
 host-suffix,sketchfab.com,category-entertainment
+host-suffix,skinswap.com,category-entertainment
 host-suffix,skylanders.com,category-entertainment
 host-suffix,sledgehammergames.com,category-entertainment
 host-suffix,sling.com,category-entertainment
@@ -1553,12 +1586,14 @@ host-suffix,smotreshka.tv,category-entertainment
 host-suffix,sndcdn.com,category-entertainment
 host-suffix,snk-corp.co.jp,category-entertainment
 host-suffix,snk-corp.info,category-entertainment
+host-suffix,snkesports.com,category-entertainment
 host-suffix,snkplaymore.info,category-entertainment
 host-suffix,snmc.io,category-entertainment
 host-suffix,snowmiku.com,category-entertainment
 host-suffix,solidstate.com,category-entertainment
 host-suffix,sonematic.net,category-entertainment
 host-suffix,sonemic.com,category-entertainment
+host-suffix,songofnunu.com,category-entertainment
 host-suffix,sonyclassics.com,category-entertainment
 host-suffix,sonyentertainmentnetwork.com,category-entertainment
 host-suffix,sonypictures.com,category-entertainment
@@ -1607,6 +1642,7 @@ host-suffix,starfox.com,category-entertainment
 host-suffix,stargazer-games.com,category-entertainment
 host-suffix,starott.com,category-entertainment
 host-suffix,starplus.com,category-entertainment
+host-suffix,starrails.com,category-entertainment
 host-suffix,start.ru,category-entertainment
 host-suffix,starwars.com,category-entertainment
 host-suffix,starwarsbattlefront.com,category-entertainment
@@ -1648,6 +1684,8 @@ host-suffix,stellasora.global,category-entertainment
 host-suffix,stellasora.jp,category-entertainment
 host-suffix,streamingdisney.net,category-entertainment
 host-suffix,subscene.com,category-entertainment
+host-suffix,suno.ai,category-entertainment
+host-suffix,suno.com,category-entertainment
 host-suffix,supercell.com,category-entertainment
 host-suffix,supercell.net,category-entertainment
 host-suffix,supercellcreators.com,category-entertainment
@@ -1672,14 +1710,17 @@ host-suffix,swtor.net,category-entertainment
 host-suffix,syosetu.com,category-entertainment
 host-suffix,take2games.com,category-entertainment
 host-suffix,tarkov.com,category-entertainment
+host-suffix,teamfighttactics.com,category-entertainment
 host-suffix,teamneedforspeed.com,category-entertainment
 host-suffix,teinon.net,category-entertainment
 host-suffix,tellmewhygame.com,category-entertainment
+host-suffix,tellstones.com,category-entertainment
 host-suffix,tgdaily.co.kr,category-entertainment
 host-suffix,theater-kktv.cdn.hinet.net,category-entertainment
 host-suffix,thedreadwolfrises.com,category-entertainment
 host-suffix,thehulubraintrust.com,category-entertainment
 host-suffix,thelegendarystarfy.com,category-entertainment
+host-suffix,themageseeker.com,category-entertainment
 host-suffix,themarvelexperiencetour.com,category-entertainment
 host-suffix,themoviedb.org,category-entertainment
 host-suffix,thesims.com,category-entertainment
@@ -1771,6 +1812,7 @@ host-suffix,uo.com,category-entertainment
 host-suffix,uoherald.com,category-entertainment
 host-suffix,uplay.com,category-entertainment
 host-suffix,uxzw.club,category-entertainment
+host-suffix,valorantesports.com,category-entertainment
 host-suffix,valve.net,category-entertainment
 host-suffix,valvesoftware.com,category-entertainment
 host-suffix,vhx.tv,category-entertainment
@@ -1797,6 +1839,7 @@ host-suffix,viu.com,category-entertainment
 host-suffix,viu.tv,category-entertainment
 host-suffix,vod360.net,category-entertainment
 host-suffix,vol.moe,category-entertainment
+host-suffix,volna.top,category-entertainment
 host-suffix,vrchat.cloud,category-entertainment
 host-suffix,vrchat.com,category-entertainment
 host-suffix,vrchat.net,category-entertainment
@@ -1822,7 +1865,6 @@ host-suffix,wgcdn.co,category-entertainment
 host-suffix,wgcrowd.io,category-entertainment
 host-suffix,wheelpop.com,category-entertainment
 host-suffix,whvn.cc,category-entertainment
-host-suffix,wide-youtube.l.google.com,category-entertainment
 host-suffix,wii-u.com,category-entertainment
 host-suffix,wiifit.com,category-entertainment
 host-suffix,wiifitu.com,category-entertainment
@@ -1831,6 +1873,7 @@ host-suffix,wiisports.com,category-entertainment
 host-suffix,wiisportsresort.com,category-entertainment
 host-suffix,wiiugamepad.com,category-entertainment
 host-suffix,wiivc.net,category-entertainment
+host-suffix,wildriftesports.com,category-entertainment
 host-suffix,wimpmusic.com,category-entertainment
 host-suffix,wink.am,category-entertainment
 host-suffix,wink.ru,category-entertainment
@@ -1900,8 +1943,8 @@ host-suffix,yostarplat.com,category-entertainment
 host-suffix,yourfantasybeginsnow.com,category-entertainment
 host-suffix,youtu.be,category-entertainment
 host-suffix,youtube,category-entertainment
+host-suffix,youtube-3rd-party.com,category-entertainment
 host-suffix,youtube-nocookie.com,category-entertainment
-host-suffix,youtube-ui.l.google.com,category-entertainment
 host-suffix,youtube.ae,category-entertainment
 host-suffix,youtube.al,category-entertainment
 host-suffix,youtube.am,category-entertainment
@@ -1925,11 +1968,16 @@ host-suffix,youtube.co.hu,category-entertainment
 host-suffix,youtube.co.id,category-entertainment
 host-suffix,youtube.co.il,category-entertainment
 host-suffix,youtube.co.in,category-entertainment
+host-suffix,youtube.co.it,category-entertainment
 host-suffix,youtube.co.jp,category-entertainment
 host-suffix,youtube.co.ke,category-entertainment
 host-suffix,youtube.co.kr,category-entertainment
 host-suffix,youtube.co.ma,category-entertainment
+host-suffix,youtube.co.me,category-entertainment
+host-suffix,youtube.co.ni,category-entertainment
+host-suffix,youtube.co.nl,category-entertainment
 host-suffix,youtube.co.nz,category-entertainment
+host-suffix,youtube.co.rs,category-entertainment
 host-suffix,youtube.co.th,category-entertainment
 host-suffix,youtube.co.tz,category-entertainment
 host-suffix,youtube.co.ug,category-entertainment
@@ -1947,6 +1995,7 @@ host-suffix,youtube.com.bo,category-entertainment
 host-suffix,youtube.com.br,category-entertainment
 host-suffix,youtube.com.by,category-entertainment
 host-suffix,youtube.com.co,category-entertainment
+host-suffix,youtube.com.cy,category-entertainment
 host-suffix,youtube.com.do,category-entertainment
 host-suffix,youtube.com.ec,category-entertainment
 host-suffix,youtube.com.ee,category-entertainment
@@ -1960,6 +2009,7 @@ host-suffix,youtube.com.hn,category-entertainment
 host-suffix,youtube.com.hr,category-entertainment
 host-suffix,youtube.com.jm,category-entertainment
 host-suffix,youtube.com.jo,category-entertainment
+host-suffix,youtube.com.kh,category-entertainment
 host-suffix,youtube.com.kw,category-entertainment
 host-suffix,youtube.com.lb,category-entertainment
 host-suffix,youtube.com.lv,category-entertainment
@@ -1992,17 +2042,19 @@ host-suffix,youtube.cr,category-entertainment
 host-suffix,youtube.cz,category-entertainment
 host-suffix,youtube.de,category-entertainment
 host-suffix,youtube.dk,category-entertainment
+host-suffix,youtube.ec,category-entertainment
 host-suffix,youtube.ee,category-entertainment
 host-suffix,youtube.es,category-entertainment
 host-suffix,youtube.fi,category-entertainment
 host-suffix,youtube.fr,category-entertainment
 host-suffix,youtube.ge,category-entertainment
-host-suffix,youtube.googleapis.com,category-entertainment
 host-suffix,youtube.gr,category-entertainment
 host-suffix,youtube.gt,category-entertainment
 host-suffix,youtube.hk,category-entertainment
+host-suffix,youtube.hn,category-entertainment
 host-suffix,youtube.hr,category-entertainment
 host-suffix,youtube.hu,category-entertainment
+host-suffix,youtube.id,category-entertainment
 host-suffix,youtube.ie,category-entertainment
 host-suffix,youtube.in,category-entertainment
 host-suffix,youtube.iq,category-entertainment
@@ -2013,6 +2065,7 @@ host-suffix,youtube.jp,category-entertainment
 host-suffix,youtube.kr,category-entertainment
 host-suffix,youtube.kz,category-entertainment
 host-suffix,youtube.la,category-entertainment
+host-suffix,youtube.li,category-entertainment
 host-suffix,youtube.lk,category-entertainment
 host-suffix,youtube.lt,category-entertainment
 host-suffix,youtube.lu,category-entertainment
@@ -2054,8 +2107,8 @@ host-suffix,youtube.ua,category-entertainment
 host-suffix,youtube.ug,category-entertainment
 host-suffix,youtube.uy,category-entertainment
 host-suffix,youtube.vn,category-entertainment
+host-suffix,youtubebrandcast.com,category-entertainment
 host-suffix,youtubeeducation.com,category-entertainment
-host-suffix,youtubeembeddedplayer.googleapis.com,category-entertainment
 host-suffix,youtubefanfest.com,category-entertainment
 host-suffix,youtubegaming.com,category-entertainment
 host-suffix,youtubego.co.id,category-entertainment
@@ -2064,9 +2117,10 @@ host-suffix,youtubego.com,category-entertainment
 host-suffix,youtubego.com.br,category-entertainment
 host-suffix,youtubego.id,category-entertainment
 host-suffix,youtubego.in,category-entertainment
-host-suffix,youtubei.googleapis.com,category-entertainment
 host-suffix,youtubekids.com,category-entertainment
 host-suffix,youtubemobilesupport.com,category-entertainment
+host-suffix,youtubemusic.com,category-entertainment
+host-suffix,youtubetv.com,category-entertainment
 host-suffix,yt.be,category-entertainment
 host-suffix,ytimg.com,category-entertainment
 host-suffix,yucf.top,category-entertainment

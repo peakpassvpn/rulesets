@@ -1,12 +1,9 @@
 host,izattime.qcomgeo2.com,category-ntp
-host,ntp-b.nist.gov,category-ntp
-host,ntp-c.colorado.edu,category-ntp
-host,ntp-d.nist.gov,category-ntp
-host,ntp-wwv.nist.gov,category-ntp
 host,ntp.aliyun.com,category-ntp
 host,ntp.tencent.com,category-ntp
 host,ntp.time.nl,category-ntp
 host,ntp.ubuntu.com,category-ntp
+host,ntp.ufe.cz,category-ntp
 host,ntp0.ntp-servers.net,category-ntp
 host,ntp1.aliyun.com,category-ntp
 host,ntp1.ntp-servers.net,category-ntp
@@ -31,6 +28,7 @@ host,ntp7.aliyun.com,category-ntp
 host,ntp7.ntp-servers.net,category-ntp
 host,ntppool1.time.nl,category-ntp
 host,ntppool2.time.nl,category-ntp
+host,stdtime.gov.hk,category-ntp
 host,time-a-b.nist.gov,category-ntp
 host,time-a-g.nist.gov,category-ntp
 host,time-a-wwv.nist.gov,category-ntp
@@ -50,12 +48,17 @@ host,time.amazonaws.cn,category-ntp
 host,time.apple.com,category-ntp
 host,time.asia.apple.com,category-ntp
 host,time.aws.com,category-ntp
+host,time.chu.nrc.ca,category-ntp
 host,time.cloudflare.com,category-ntp
 host,time.euro.apple.com,category-ntp
 host,time.facebook.com,category-ntp
 host,time.google.com,category-ntp
+host,time.hko.hk,category-ntp
 host,time.izatcloud.net,category-ntp
 host,time.nist.gov,category-ntp
+host,time.nrc.ca,category-ntp
+host,time.smg.gov.mo,category-ntp
+host,time.ufe.cz,category-ntp
 host,time.windows.com,category-ntp
 host,time.xtracloud.net,category-ntp
 host,time1.facebook.com,category-ntp
@@ -67,11 +70,7 @@ host,time3.google.com,category-ntp
 host,time4.facebook.com,category-ntp
 host,time4.google.com,category-ntp
 host,time5.facebook.com,category-ntp
-host,ut1-time.colorado.edu,category-ntp
 host,ut1-wwv.nist.gov,category-ntp
-host,utcnist.colorado.edu,category-ntp
-host,utcnist2.colorado.edu,category-ntp
-host,utcnist3.colorado.edu,category-ntp
 host,xtratime.qcomgeo2.com,category-ntp
 host-suffix,ats1.e-timing.ne.jp,category-ntp
 host-suffix,clock.isc.org,category-ntp
@@ -94,7 +93,6 @@ host-suffix,ntp.se,category-ntp
 host-suffix,ntp.t.ring.gr.jp,category-ntp
 host-suffix,ntp.tohoku.ac.jp,category-ntp
 host-suffix,ntp.tut.ac.jp,category-ntp
-host-suffix,ntp.ufe.cz,category-ntp
 host-suffix,ntp0.ring.gr.jp,category-ntp
 host-suffix,ntp1.jst.mfeed.ad.jp,category-ntp
 host-suffix,ntp1.plala.or.jp,category-ntp
@@ -112,4 +110,3 @@ host-suffix,ntp3.jst.mfeed.ad.jp,category-ntp
 host-suffix,ntp3.v6.mfeed.ad.jp,category-ntp
 host-suffix,pool.ntp.org,category-ntp
 host-suffix,s2csntp.miz.nao.ac.jp,category-ntp
-host-suffix,time.nrc.ca,category-ntp

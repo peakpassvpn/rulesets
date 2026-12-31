@@ -8,6 +8,7 @@ host,adblogger.vk.com,category-ads-and-telemetry
 host,adblogger.vk.ru,category-ads-and-telemetry
 host,adeventtracker.spotify.com,category-ads-and-telemetry
 host,adfstat.yandex.ru,category-ads-and-telemetry
+host,ads-api.twitter.com,category-ads-and-telemetry
 host,ads-gate.wildberries.ru,category-ads-and-telemetry
 host,ads-img.mozilla.org,category-ads-and-telemetry
 host,ads-integration.rustore.ru,category-ads-and-telemetry
@@ -81,9 +82,7 @@ host,click.rustore.ru,category-ads-and-telemetry
 host,copilot-telemetry-service.githubusercontent.com,category-ads-and-telemetry
 host,copilot-telemetry.githubusercontent.com,category-ads-and-telemetry
 host,crashlyticsreports-pa.googleapis.com,category-ads-and-telemetry
-host,dc.applicationinsights.azure.com,category-ads-and-telemetry
 host,dc.services.visualstudio.com,category-ads-and-telemetry
-host,disney.my.sentry.io,category-ads-and-telemetry
 host,error-tracking.megamarket.tech,category-ads-and-telemetry
 host,firebase-settings.crashlytics.com,category-ads-and-telemetry
 host,firebaselogging-pa.googleapis.com,category-ads-and-telemetry
@@ -92,7 +91,6 @@ host,google-analytics-suite.ozon.ru,category-ads-and-telemetry
 host,incoming-telemetry.thunderbird.net,category-ads-and-telemetry
 host,incoming.telemetry.mozilla.org,category-ads-and-telemetry
 host,informer.yandex.ru,category-ads-and-telemetry
-host,live.applicationinsights.azure.com,category-ads-and-telemetry
 host,log-sdk.gifshow.com,category-ads-and-telemetry
 host,log.strm.yandex.ru,category-ads-and-telemetry
 host,log3-applog-hl.fqnovel.com,category-ads-and-telemetry
@@ -109,9 +107,6 @@ host,mc.yango.com,category-ads-and-telemetry
 host,metrics.21-school.ru,category-ads-and-telemetry
 host,metrika.kontur.ru,category-ads-and-telemetry
 host,new-adv.ozon.ru,category-ads-and-telemetry
-host,o33249.ingest.sentry.io,category-ads-and-telemetry
-host,o33249.ingest.us.sentry.io,category-ads-and-telemetry
-host,o4504926511693824.ingest.sentry.io,category-ads-and-telemetry
 host,openai.qualtrics.com,category-ads-and-telemetry
 host,p3-ad-sign.byteimg.com,category-ads-and-telemetry
 host,p6-ad-sign.byteimg.com,category-ads-and-telemetry
@@ -154,6 +149,8 @@ host,stats.dev.telega.info,category-ads-and-telemetry
 host,stats.rustore.ru,category-ads-and-telemetry
 host,stats.telega.info,category-ads-and-telemetry
 host,stats.vk-portal.net,category-ads-and-telemetry
+host,stats.wordpress.com,category-ads-and-telemetry
+host,stats.wp.com,category-ads-and-telemetry
 host,t.mail.ru,category-ads-and-telemetry
 host,target.vk.com,category-ads-and-telemetry
 host,top-staging.mail.ru,category-ads-and-telemetry
@@ -183,6 +180,8 @@ host-suffix,a.youdao.com,category-ads-and-telemetry
 host-suffix,aaid.umeng.com,category-ads-and-telemetry
 host-suffix,aaxads.com,category-ads-and-telemetry
 host-suffix,acjs.aliyun.com,category-ads-and-telemetry
+host-suffix,ad-cdn.qingting.fm,category-ads-and-telemetry
+host-suffix,ad-cdn.qtfm.cn,category-ads-and-telemetry
 host-suffix,ad-srv.net,category-ads-and-telemetry
 host-suffix,ad.12306.cn,category-ads-and-telemetry
 host-suffix,ad.api.3g.youku.com,category-ads-and-telemetry
@@ -197,7 +196,9 @@ host-suffix,ad.m.iqiyi.com,category-ads-and-telemetry
 host-suffix,ad.mail.ru,category-ads-and-telemetry
 host-suffix,ad.mi.com,category-ads-and-telemetry
 host-suffix,ad.mobile.youku.com,category-ads-and-telemetry
+host-suffix,ad.qingting.fm,category-ads-and-telemetry
 host-suffix,ad.qq.com,category-ads-and-telemetry
+host-suffix,ad.qtfm.cn,category-ads-and-telemetry
 host-suffix,ad.qun.qq.com,category-ads-and-telemetry
 host-suffix,ad.sina.com.cn,category-ads-and-telemetry
 host-suffix,ad.tencentmusic.com,category-ads-and-telemetry
@@ -235,6 +236,8 @@ host-suffix,adimg.uve.weibo.com,category-ads-and-telemetry
 host-suffix,adivery.com,category-ads-and-telemetry
 host-suffix,adivery.ir,category-ads-and-telemetry
 host-suffix,adkwai.com,category-ads-and-telemetry
+host-suffix,adlaunch.qingting.fm,category-ads-and-telemetry
+host-suffix,adlaunch.qtfm.cn,category-ads-and-telemetry
 host-suffix,admetrica.ru,category-ads-and-telemetry
 host-suffix,admob-cn.com,category-ads-and-telemetry
 host-suffix,admob.com,category-ads-and-telemetry
@@ -245,8 +248,13 @@ host-suffix,adnet.sohu.com,category-ads-and-telemetry
 host-suffix,adobestats.io,category-ads-and-telemetry
 host-suffix,adping.qq.com,category-ads-and-telemetry
 host-suffix,adpm.app.qq.com,category-ads-and-telemetry
+host-suffix,ads-api-o.api.leiniao.com,category-ads-and-telemetry
+host-suffix,ads-api-t.my7v.com,category-ads-and-telemetry
 host-suffix,ads-api.duolingo.com,category-ads-and-telemetry
+host-suffix,ads-api.tiktok.com,category-ads-and-telemetry
+host-suffix,ads-o.res.leiniao.com,category-ads-and-telemetry
 host-suffix,ads-pixiv.net,category-ads-and-telemetry
+host-suffix,ads-sg.tiktok.com,category-ads-and-telemetry
 host-suffix,ads-twitter.com,category-ads-and-telemetry
 host-suffix,ads-union.jd.com,category-ads-and-telemetry
 host-suffix,ads-uo.api.leiniao.com,category-ads-and-telemetry
@@ -259,6 +267,7 @@ host-suffix,ads.sber.ru,category-ads-and-telemetry
 host-suffix,ads.service.kugou.com,category-ads-and-telemetry
 host-suffix,ads.sina.com,category-ads-and-telemetry
 host-suffix,ads.sohu.com,category-ads-and-telemetry
+host-suffix,ads.tiktok.com,category-ads-and-telemetry
 host-suffix,ads.trafficjunky.net,category-ads-and-telemetry
 host-suffix,ads.uc.cn,category-ads-and-telemetry
 host-suffix,ads.union.jd.com,category-ads-and-telemetry
@@ -270,6 +279,7 @@ host-suffix,ads.yandex,category-ads-and-telemetry
 host-suffix,ads.yandex.ru,category-ads-and-telemetry
 host-suffix,ads.youtube.com,category-ads-and-telemetry
 host-suffix,adsadvisor.io,category-ads-and-telemetry
+host-suffix,adsbygoogle.com,category-ads-and-telemetry
 host-suffix,adscdn.baidu.com,category-ads-and-telemetry
 host-suffix,adsclick.qq.com,category-ads-and-telemetry
 host-suffix,adse.wsa.ximalaya.com,category-ads-and-telemetry
@@ -334,6 +344,7 @@ host-suffix,amazon-adsystem.com,category-ads-and-telemetry
 host-suffix,an.yandex.ru,category-ads-and-telemetry
 host-suffix,analytics-alv.google.com,category-ads-and-telemetry
 host-suffix,analytics-data.io,category-ads-and-telemetry
+host-suffix,analytics-sg.tiktok.com,category-ads-and-telemetry
 host-suffix,analytics.163.com,category-ads-and-telemetry
 host-suffix,analytics.cloud.unity3d.com,category-ads-and-telemetry
 host-suffix,analytics.facebook.com,category-ads-and-telemetry
@@ -355,6 +366,7 @@ host-suffix,app-analytics-services.com,category-ads-and-telemetry
 host-suffix,app-measurement-cn.com,category-ads-and-telemetry
 host-suffix,app-measurement.com,category-ads-and-telemetry
 host-suffix,apple.www.letv.com,category-ads-and-telemetry
+host-suffix,applicationinsights.azure.com,category-ads-and-telemetry
 host-suffix,applicationinsights.io,category-ads-and-telemetry
 host-suffix,applicationinsights.net,category-ads-and-telemetry
 host-suffix,applogcdn.com,category-ads-and-telemetry
@@ -364,6 +376,7 @@ host-suffix,appmetrica.yandex.com,category-ads-and-telemetry
 host-suffix,appmetrica.yandex.net,category-ads-and-telemetry
 host-suffix,appmetrica.yandex.ru,category-ads-and-telemetry
 host-suffix,appmetrica.yango.com,category-ads-and-telemetry
+host-suffix,appsflyer.com,category-ads-and-telemetry
 host-suffix,appsflyersdk.com,category-ads-and-telemetry
 host-suffix,apptracer.ru,category-ads-and-telemetry
 host-suffix,ar.umeng.com,category-ads-and-telemetry
@@ -382,6 +395,7 @@ host-suffix,audid.umeng.com,category-ads-and-telemetry
 host-suffix,badjs.weixinbridge.com,category-ads-and-telemetry
 host-suffix,baichuan-sdk.alicdn.com,category-ads-and-telemetry
 host-suffix,baifen.music.baidu.com,category-ads-and-telemetry
+host-suffix,base.api.my7v.com,category-ads-and-telemetry
 host-suffix,bds.snssdk.com,category-ads-and-telemetry
 host-suffix,bdu.focus.cn,category-ads-and-telemetry
 host-suffix,beacon.cdn.qq.com,category-ads-and-telemetry
@@ -397,6 +411,7 @@ host-suffix,browser.events.data.msn.com,category-ads-and-telemetry
 host-suffix,bs.yandex.ru,category-ads-and-telemetry
 host-suffix,btrace.qq.com,category-ads-and-telemetry
 host-suffix,bugly.qq.com,category-ads-and-telemetry
+host-suffix,bugsnag.com,category-ads-and-telemetry
 host-suffix,byteadverts.com,category-ads-and-telemetry
 host-suffix,bzclk.baidu.com,category-ads-and-telemetry
 host-suffix,c-adash.m.taobao.com,category-ads-and-telemetry
@@ -449,12 +464,18 @@ host-suffix,cupid.iqiyi.com,category-ads-and-telemetry
 host-suffix,cxhub.ru,category-ads-and-telemetry
 host-suffix,da.hunantv.com,category-ads-and-telemetry
 host-suffix,da.mgtv.com,category-ads-and-telemetry
-host-suffix,data.flurry.com,category-ads-and-telemetry
 host-suffix,data.microsoft.com,category-ads-and-telemetry
 host-suffix,data.mistat.india.xiaomi.com,category-ads-and-telemetry
 host-suffix,data.mistat.intl.xiaomi.com,category-ads-and-telemetry
 host-suffix,data.mistat.rus.xiaomi.com,category-ads-and-telemetry
 host-suffix,data.mistat.xiaomi.com,category-ads-and-telemetry
+host-suffix,datayi.cn,category-ads-and-telemetry
+host-suffix,dc-conf-o.api.leiniao.com,category-ads-and-telemetry
+host-suffix,dc-conf-t.api.leiniao.com,category-ads-and-telemetry
+host-suffix,dc-o.api.leiniao.com,category-ads-and-telemetry
+host-suffix,dc-t.api.leiniao.com,category-ads-and-telemetry
+host-suffix,dc-uo.api.leiniao.com,category-ads-and-telemetry
+host-suffix,dc-ut.api.leiniao.com,category-ads-and-telemetry
 host-suffix,dc.letv.com,category-ads-and-telemetry
 host-suffix,decide.mixpanel.com,category-ads-and-telemetry
 host-suffix,demdex.net,category-ads-and-telemetry
@@ -462,6 +483,7 @@ host-suffix,dig.bdurl.net,category-ads-and-telemetry
 host-suffix,doubleclick-cn.net,category-ads-and-telemetry
 host-suffix,doubleclick.cn,category-ads-and-telemetry
 host-suffix,doubleclick.com,category-ads-and-telemetry
+host-suffix,doubleclick.ne.jp,category-ads-and-telemetry
 host-suffix,doubleclick.net,category-ads-and-telemetry
 host-suffix,drmcmm.baidu.com,category-ads-and-telemetry
 host-suffix,dt.dbankcloud.ru,category-ads-and-telemetry
@@ -496,9 +518,11 @@ host-suffix,fclog.baidu.com,category-ads-and-telemetry
 host-suffix,fcmatch.google.com,category-ads-and-telemetry
 host-suffix,fenxi.360.cn,category-ads-and-telemetry
 host-suffix,fenxi.com,category-ads-and-telemetry
+host-suffix,flurry.com,category-ads-and-telemetry
 host-suffix,fourier.taobao.com,category-ads-and-telemetry
 host-suffix,fout.jp,category-ads-and-telemetry
 host-suffix,fpb.sohu.com,category-ads-and-telemetry
+host-suffix,freshmarketer.com,category-ads-and-telemetry
 host-suffix,g.163.com,category-ads-and-telemetry
 host-suffix,g.click.taobao.com,category-ads-and-telemetry
 host-suffix,g.mindbox.ru,category-ads-and-telemetry
@@ -507,7 +531,10 @@ host-suffix,g3.letv.com,category-ads-and-telemetry
 host-suffix,gdt.qq.com,category-ads-and-telemetry
 host-suffix,gdtimg.com,category-ads-and-telemetry
 host-suffix,gemini.yahoo.com,category-ads-and-telemetry
+host-suffix,getsentry.com,category-ads-and-telemetry
 host-suffix,gia.jd.com,category-ads-and-telemetry
+host-suffix,gio.ren,category-ads-and-telemetry
+host-suffix,giocdn.com,category-ads-and-telemetry
 host-suffix,gmossp-sp.jp,category-ads-and-telemetry
 host-suffix,go2.global,category-ads-and-telemetry
 host-suffix,google-analytics-cn.com,category-ads-and-telemetry
@@ -534,6 +561,9 @@ host-suffix,googlevads-cn.com,category-ads-and-telemetry
 host-suffix,gozendata.com,category-ads-and-telemetry
 host-suffix,graph-fallback.instagram.com,category-ads-and-telemetry
 host-suffix,graph.instagram.com,category-ads-and-telemetry
+host-suffix,growin.cn,category-ads-and-telemetry
+host-suffix,growingio.cn,category-ads-and-telemetry
+host-suffix,growingio.com,category-ads-and-telemetry
 host-suffix,gs.amplitude.com,category-ads-and-telemetry
 host-suffix,gs.eu.amplitude.com,category-ads-and-telemetry
 host-suffix,guanggaoad.youku.com,category-ads-and-telemetry
@@ -547,6 +577,7 @@ host-suffix,h2tcbox.baidu.com,category-ads-and-telemetry
 host-suffix,hao123union.baidu.com,category-ads-and-telemetry
 host-suffix,hm.baidu.com,category-ads-and-telemetry
 host-suffix,hmma.baidu.com,category-ads-and-telemetry
+host-suffix,hotjar.com,category-ads-and-telemetry
 host-suffix,hq-tracking.qq.com,category-ads-and-telemetry
 host-suffix,htrace.wetvinfo.com,category-ads-and-telemetry
 host-suffix,hubcloud.com.cn,category-ads-and-telemetry
@@ -570,7 +601,6 @@ host-suffix,imglnkd.com,category-ads-and-telemetry
 host-suffix,imgstat.baidu.com,category-ads-and-telemetry
 host-suffix,imp.go.sohu.com,category-ads-and-telemetry
 host-suffix,impact-ad.jp,category-ads-and-telemetry
-host-suffix,in.applicationinsights.azure.com,category-ads-and-telemetry
 host-suffix,inner-active.mobi,category-ads-and-telemetry
 host-suffix,innovid.com,category-ads-and-telemetry
 host-suffix,insights-collector.gog.com,category-ads-and-telemetry
@@ -580,6 +610,7 @@ host-suffix,ipinyou.com,category-ads-and-telemetry
 host-suffix,ipinyou.com.cn,category-ads-and-telemetry
 host-suffix,ironbeast.io,category-ads-and-telemetry
 host-suffix,isdspeed.qq.com,category-ads-and-telemetry
+host-suffix,isms-o.api.my7v.com,category-ads-and-telemetry
 host-suffix,iwanad.baidu.com,category-ads-and-telemetry
 host-suffix,ja.gamersky.com,category-ads-and-telemetry
 host-suffix,ja1.gamersky.com,category-ads-and-telemetry
@@ -617,6 +648,7 @@ host-suffix,lqc006.com,category-ads-and-telemetry
 host-suffix,lstat.youku.com,category-ads-and-telemetry
 host-suffix,lu.sogou.com,category-ads-and-telemetry
 host-suffix,lu.sogoucdn.com,category-ads-and-telemetry
+host-suffix,luckyorange.com,category-ads-and-telemetry
 host-suffix,m-adash.m.taobao.com,category-ads-and-telemetry
 host-suffix,m.aty.sohu.com,category-ads-and-telemetry
 host-suffix,mail-ads.google.com,category-ads-and-telemetry
@@ -654,6 +686,7 @@ host-suffix,monitor.music.qq.com,category-ads-and-telemetry
 host-suffix,monitor.uu.qq.com,category-ads-and-telemetry
 host-suffix,mopub.com,category-ads-and-telemetry
 host-suffix,mountain.zhidao.baidu.com,category-ads-and-telemetry
+host-suffix,mouseflow.com,category-ads-and-telemetry
 host-suffix,mpush.qq.com,category-ads-and-telemetry
 host-suffix,ms.dzen.ru,category-ads-and-telemetry
 host-suffix,ms.vk.com,category-ads-and-telemetry
@@ -721,6 +754,8 @@ host-suffix,push.qq.com,category-ads-and-telemetry
 host-suffix,pv.hd.sohu.com,category-ads-and-telemetry
 host-suffix,pv.sohu.com,category-ads-and-telemetry
 host-suffix,qhupdate.com,category-ads-and-telemetry
+host-suffix,qms-report-o.api.leiniao.com,category-ads-and-telemetry
+host-suffix,qms-report-t.api.leiniao.com,category-ads-and-telemetry
 host-suffix,qpb.sohu.com,category-ads-and-telemetry
 host-suffix,qpb1.sohu.com,category-ads-and-telemetry
 host-suffix,qqdata.ab.qq.com,category-ads-and-telemetry
@@ -755,9 +790,16 @@ host-suffix,sbeacon.sina.com.cn,category-ads-and-telemetry
 host-suffix,sbermarketing.ru,category-ads-and-telemetry
 host-suffix,sclick.baidu.com,category-ads-and-telemetry
 host-suffix,sdkclick.mobile.sina.cn,category-ads-and-telemetry
+host-suffix,segment.com,category-ads-and-telemetry
+host-suffix,segment.io,category-ads-and-telemetry
+host-suffix,segmenthub.com,category-ads-and-telemetry
+host-suffix,segmentify.com,category-ads-and-telemetry
 host-suffix,sensors.umetrip.com.cn,category-ads-and-telemetry
+host-suffix,sentry-cdn.com,category-ads-and-telemetry
 host-suffix,sentry.d.mi.com,category-ads-and-telemetry
 host-suffix,sentry.d.xiaomi.net,category-ads-and-telemetry
+host-suffix,sentry.dev,category-ads-and-telemetry
+host-suffix,sentry.io,category-ads-and-telemetry
 host-suffix,sentry.music.163.com,category-ads-and-telemetry
 host-suffix,serving-sys.com,category-ads-and-telemetry
 host-suffix,sf3-ttcdn-tos.pstatp.com,category-ads-and-telemetry
@@ -779,7 +821,6 @@ host-suffix,ssp.api.tappx.com,category-ads-and-telemetry
 host-suffix,stat.m.jd.com,category-ads-and-telemetry
 host-suffix,stat.y.qq.com,category-ads-and-telemetry
 host-suffix,stat.youku.com,category-ads-and-telemetry
-host-suffix,static.hotjar.com,category-ads-and-telemetry
 host-suffix,static.javhd.com,category-ads-and-telemetry
 host-suffix,static.sensorsdata.cn,category-ads-and-telemetry
 host-suffix,statis.api.3g.youku.com,category-ads-and-telemetry
@@ -795,6 +836,7 @@ host-suffix,tcss.qq.com,category-ads-and-telemetry
 host-suffix,tdsdk.cpatrk.net,category-ads-and-telemetry
 host-suffix,telecome.cn,category-ads-and-telemetry
 host-suffix,telemetry.microsoft.com,category-ads-and-telemetry
+host-suffix,tencentads.com,category-ads-and-telemetry
 host-suffix,testads.api.my7v.com,category-ads-and-telemetry
 host-suffix,theta.sogoucdn.com,category-ads-and-telemetry
 host-suffix,tjqonline.cn,category-ads-and-telemetry

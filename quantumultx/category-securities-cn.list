@@ -8,6 +8,8 @@ host-suffix,bdfund.cn,category-securities-cn
 host-suffix,bobbns.com,category-securities-cn
 host-suffix,boscam.com.cn,category-securities-cn
 host-suffix,bosera.com,category-securities-cn
+host-suffix,bse.cn,category-securities-cn
+host-suffix,bseinfo.net,category-securities-cn
 host-suffix,ccfund.com.cn,category-securities-cn
 host-suffix,ccnew.com,category-securities-cn
 host-suffix,cczq.com,category-securities-cn
@@ -18,6 +20,7 @@ host-suffix,cfzq.com,category-securities-cn
 host-suffix,cgws.com,category-securities-cn
 host-suffix,changanfunds.com,category-securities-cn
 host-suffix,chinaclear.cn,category-securities-cn
+host-suffix,chinahtz.com,category-securities-cn
 host-suffix,chinalions.com,category-securities-cn
 host-suffix,chinanature.com.cn,category-securities-cn
 host-suffix,chinastock.com.cn,category-securities-cn
@@ -28,10 +31,12 @@ host-suffix,cindasc.com,category-securities-cn
 host-suffix,cjsc.com,category-securities-cn
 host-suffix,cnhbstock.com,category-securities-cn
 host-suffix,cnht.com.cn,category-securities-cn
+host-suffix,cnindex.com.cn,category-securities-cn
 host-suffix,cninfo.com.cn,category-securities-cn
 host-suffix,cryuantafund.com,category-securities-cn
 host-suffix,csco.com.cn,category-securities-cn
 host-suffix,csfounder.com,category-securities-cn
+host-suffix,csindex.com.cn,category-securities-cn
 host-suffix,ctfund.com,category-securities-cn
 host-suffix,ctsec.com,category-securities-cn
 host-suffix,daton.com.cn,category-securities-cn
@@ -128,11 +133,13 @@ host-suffix,shhxzq.com,category-securities-cn
 host-suffix,shzq.com,category-securities-cn
 host-suffix,sse.com.cn,category-securities-cn
 host-suffix,sseinfo.com,category-securities-cn
+host-suffix,ssetech.com.cn,category-securities-cn
 host-suffix,stocke.com.cn,category-securities-cn
 host-suffix,swhysc.com,category-securities-cn
 host-suffix,swsc.com.cn,category-securities-cn
 host-suffix,swsmu.com,category-securities-cn
 host-suffix,szse.cn,category-securities-cn
+host-suffix,szsi.cn,category-securities-cn
 host-suffix,taipingfund.com.cn,category-securities-cn
 host-suffix,tebon.com.cn,category-securities-cn
 host-suffix,tfzq.com,category-securities-cn

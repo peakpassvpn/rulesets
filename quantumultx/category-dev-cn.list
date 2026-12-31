@@ -57,6 +57,7 @@ host-suffix,gitcode.com,category-dev-cn
 host-suffix,gitcode.net,category-dev-cn
 host-suffix,gitee.com,category-dev-cn
 host-suffix,gitee.io,category-dev-cn
+host-suffix,giteeusercontent.com,category-dev-cn
 host-suffix,gneec.com,category-dev-cn
 host-suffix,gneec.com.cn,category-dev-cn
 host-suffix,gneec3.com,category-dev-cn
@@ -86,12 +87,18 @@ host-suffix,kaihong.com,category-dev-cn
 host-suffix,linglong.space,category-dev-cn
 host-suffix,linyaps.org.cn,category-dev-cn
 host-suffix,mindspore.cn,category-dev-cn
+host-suffix,moark.com,category-dev-cn
 host-suffix,mysxl.cn,category-dev-cn
 host-suffix,nnthink.com,category-dev-cn
+host-suffix,oafimg.cn,category-dev-cn
 host-suffix,oend.net,category-dev-cn
+host-suffix,openatom.cn,category-dev-cn
+host-suffix,openeuler.org,category-dev-cn
 host-suffix,openkylin.top,category-dev-cn
+host-suffix,openloongarch.cn,category-dev-cn
 host-suffix,openmidas.com,category-dev-cn
 host-suffix,openvela.com,category-dev-cn
+host-suffix,oschina.cn,category-dev-cn
 host-suffix,oschina.net,category-dev-cn
 host-suffix,owsgo.com,category-dev-cn
 host-suffix,pgyer.com,category-dev-cn

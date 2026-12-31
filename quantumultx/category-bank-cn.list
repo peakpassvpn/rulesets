@@ -1,10 +1,13 @@
 host-suffix,8008205555.cn,category-bank-cn
 host-suffix,8008205555.com,category-bank-cn
+host-suffix,95508.com,category-bank-cn
 host-suffix,95516.com,category-bank-cn
 host-suffix,95516.net,category-bank-cn
 host-suffix,95588.com,category-bank-cn
 host-suffix,95588.com.cn,category-bank-cn
 host-suffix,abchina.com,category-bank-cn
+host-suffix,abchina.com.cn,category-bank-cn
+host-suffix,aibank.com,category-bank-cn
 host-suffix,bank-of-china.com,category-bank-cn
 host-suffix,bankcomm.cn,category-bank-cn
 host-suffix,bankcomm.com,category-bank-cn
@@ -62,6 +65,7 @@ host-suffix,cignacmbamc.com,category-bank-cn
 host-suffix,citibank.com.cn,category-bank-cn
 host-suffix,citic,category-bank-cn
 host-suffix,citic-prudential.com.cn,category-bank-cn
+host-suffix,citicaibank.cn,category-bank-cn
 host-suffix,citicbank.com,category-bank-cn
 host-suffix,citiccapital.com,category-bank-cn
 host-suffix,citiciam.com,category-bank-cn
@@ -83,6 +87,7 @@ host-suffix,cmf.biz,category-bank-cn
 host-suffix,cmf.ltd,category-bank-cn
 host-suffix,cmfchina.com,category-bank-cn
 host-suffix,cmfunds.cn,category-bank-cn
+host-suffix,crbank.com.cn,category-bank-cn
 host-suffix,csc108.com,category-bank-cn
 host-suffix,csxbank.com,category-bank-cn
 host-suffix,cup.com.cn,category-bank-cn
@@ -90,6 +95,7 @@ host-suffix,cup62.cn,category-bank-cn
 host-suffix,dccnet.com.cn,category-bank-cn
 host-suffix,ecitic.com,category-bank-cn
 host-suffix,fbank.com,category-bank-cn
+host-suffix,hsbank.com.cn,category-bank-cn
 host-suffix,hsbc.com.cn,category-bank-cn
 host-suffix,hsbcinsurance.com.cn,category-bank-cn
 host-suffix,hsbcqh.com.cn,category-bank-cn
@@ -106,10 +112,12 @@ host-suffix,icbcstandardbank.com,category-bank-cn
 host-suffix,icbcstandardresources.com,category-bank-cn
 host-suffix,icbcstandardsecurities.com,category-bank-cn
 host-suffix,joying.com,category-bank-cn
+host-suffix,jsbchina.cn,category-bank-cn
 host-suffix,kcbebank.com,category-bank-cn
 host-suffix,kshbank.cn,category-bank-cn
 host-suffix,ms-bank.cn,category-bank-cn
 host-suffix,mybank.cn,category-bank-cn
+host-suffix,nbcb.com.cn,category-bank-cn
 host-suffix,newupbank.com,category-bank-cn
 host-suffix,njcb.com.cn,category-bank-cn
 host-suffix,onebank.com.cn,category-bank-cn
@@ -117,6 +125,7 @@ host-suffix,psbc.com,category-bank-cn
 host-suffix,shrbank.com,category-bank-cn
 host-suffix,spdb.com.cn,category-bank-cn
 host-suffix,suningbank.com,category-bank-cn
+host-suffix,suzhoubank.com,category-bank-cn
 host-suffix,tctpwebankcdn.net,category-bank-cn
 host-suffix,test-cignacmb.com,category-bank-cn
 host-suffix,unionpay.com,category-bank-cn

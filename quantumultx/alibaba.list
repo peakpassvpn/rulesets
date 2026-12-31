@@ -32,6 +32,7 @@ host-suffix,alibabacloud.com.hk,alibaba
 host-suffix,alibabacloud.com.my,alibaba
 host-suffix,alibabacloud.com.sg,alibaba
 host-suffix,alibabacloud.com.tw,alibaba
+host-suffix,alibabacloudsso.com,alibaba
 host-suffix,alibabacorp.com,alibaba
 host-suffix,alibabadesign.com,alibaba
 host-suffix,alibabadns.com,alibaba
@@ -135,6 +136,7 @@ host-suffix,cdngslb.com,alibaba
 host-suffix,cheng.xin,alibaba
 host-suffix,cloudeagle.cn,alibaba
 host-suffix,cn-beijing.aliyuncs.com,alibaba
+host-suffix,cn-beijing.maas.aliyuncs.com,alibaba
 host-suffix,cn-chengdu.aliyuncs.com,alibaba
 host-suffix,cn-guangzhou.aliyuncs.com,alibaba
 host-suffix,cn-hangzhou.aliyuncs.com,alibaba
@@ -144,6 +146,7 @@ host-suffix,cnzz.com,alibaba
 host-suffix,cueme.cn,alibaba
 host-suffix,damai.cn,alibaba
 host-suffix,danniao.com,alibaba
+host-suffix,dashscope.aliyuncs.com,alibaba
 host-suffix,dayu.com,alibaba
 host-suffix,ddurl.to,alibaba
 host-suffix,dfkhgj.com,alibaba
@@ -162,6 +165,7 @@ host-suffix,dongting.com,alibaba
 host-suffix,doservice.com,alibaba
 host-suffix,dratio.com,alibaba
 host-suffix,duanqu.com,alibaba
+host-suffix,effirst.com,alibaba
 host-suffix,ele.me,alibaba
 host-suffix,ele.to,alibaba
 host-suffix,eleme.cn,alibaba
@@ -285,6 +289,7 @@ host-suffix,oss-cn-shanghai.aliyuncs.com,alibaba
 host-suffix,oss-cn-shenzhen.aliyuncs.com,alibaba
 host-suffix,oss-cn-wulanchabu.aliyuncs.com,alibaba
 host-suffix,oss-cn-zhangjiakou.aliyuncs.com,alibaba
+host-suffix,oss-enet.aliyuncs.com,alibaba
 host-suffix,oss-eu-central-1.aliyuncs.com,alibaba
 host-suffix,oss-eu-west-1.aliyuncs.com,alibaba
 host-suffix,oss-me-east-1.aliyuncs.com,alibaba

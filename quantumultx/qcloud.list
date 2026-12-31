@@ -224,6 +224,7 @@ host-suffix,tencentcloud-aiot.com,qcloud
 host-suffix,tencentcloudapi.com,qcloud
 host-suffix,tencentcloudclub.com,qcloud
 host-suffix,tencentcloudcr.com,qcloud
+host-suffix,tencentcloudmaas.com,qcloud
 host-suffix,tencentcloudmarket.com,qcloud
 host-suffix,tencentcloudns.com,qcloud
 host-suffix,tencentcloudsec.com,qcloud
@@ -242,6 +243,7 @@ host-suffix,tencenteiam.com,qcloud
 host-suffix,tencentelasticsearch.com,qcloud
 host-suffix,tencentid.com,qcloud
 host-suffix,tencentidentity.com,qcloud
+host-suffix,tencentmaas.com,qcloud
 host-suffix,tencentproxy.com,qcloud
 host-suffix,tencentrio.com,qcloud
 host-suffix,tencenttid.com,qcloud

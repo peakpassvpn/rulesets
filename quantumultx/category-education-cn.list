@@ -4,6 +4,8 @@ host-suffix,17zuoye.cn,category-education-cn
 host-suffix,17zuoye.com,category-education-cn
 host-suffix,17zuoye.net,category-education-cn
 host-suffix,21cnjy.com,category-education-cn
+host-suffix,53inside.com,category-education-cn
+host-suffix,53zaixian.com,category-education-cn
 host-suffix,91yunxiao.com,category-education-cn
 host-suffix,aiyunxiao.com,category-education-cn
 host-suffix,aoshu.com,category-education-cn
@@ -14,6 +16,8 @@ host-suffix,baicizhan.org,category-education-cn
 host-suffix,banmaaike.com,category-education-cn
 host-suffix,banxiaoer.com,category-education-cn
 host-suffix,banxiaoer.net,category-education-cn
+host-suffix,baoxuexi.cn,category-education-cn
+host-suffix,baoxuexiedu.com,category-education-cn
 host-suffix,baydn.com,category-education-cn
 host-suffix,bczcdn.com,category-education-cn
 host-suffix,bczeducation.cn,category-education-cn
@@ -45,7 +49,9 @@ host-suffix,dcshfu.com,category-education-cn
 host-suffix,dearedu.com,category-education-cn
 host-suffix,dgjy.net,category-education-cn
 host-suffix,dict.cn,category-education-cn
+host-suffix,diyifanwen.com,category-education-cn
 host-suffix,duifene.com,category-education-cn
+host-suffix,dxsbb.com,category-education-cn
 host-suffix,edu.cn,category-education-cn
 host-suffix,eduei.com,category-education-cn
 host-suffix,eduu.com,category-education-cn
@@ -53,15 +59,20 @@ host-suffix,eduuu.com,category-education-cn
 host-suffix,eduyun.cn,category-education-cn
 host-suffix,eoffcn.com,category-education-cn
 host-suffix,eol.cn,category-education-cn
+host-suffix,ezijing.com,category-education-cn
 host-suffix,fbstatic.cn,category-education-cn
 host-suffix,fenbi.com,category-education-cn
 host-suffix,fenbike.cn,category-education-cn
 host-suffix,fenbike.com,category-education-cn
 host-suffix,fenbilantian.cn,category-education-cn
 host-suffix,fenbilantian.com,category-education-cn
+host-suffix,gaodun.com,category-education-cn
+host-suffix,gaodunwangxiao.com,category-education-cn
 host-suffix,gaojidata.com,category-education-cn
 host-suffix,gaokao.cn,category-education-cn
 host-suffix,gaokao.com,category-education-cn
+host-suffix,gaotu.cn,category-education-cn
+host-suffix,gaotu100.com,category-education-cn
 host-suffix,gatzs.com.cn,category-education-cn
 host-suffix,gfbzb.cn,category-education-cn
 host-suffix,gfbzb.com,category-education-cn
@@ -69,8 +80,12 @@ host-suffix,gfbzb.com.cn,category-education-cn
 host-suffix,gfbzb.gov.cn,category-education-cn
 host-suffix,gfbzb.net,category-education-cn
 host-suffix,gk100.com,category-education-cn
+host-suffix,gsxcdn.com,category-education-cn
+host-suffix,gsxtj.com,category-education-cn
 host-suffix,guojibk.com,category-education-cn
+host-suffix,gwy.com,category-education-cn
 host-suffix,gzasc.com,category-education-cn
+host-suffix,hanyuguoxue.com,category-education-cn
 host-suffix,haofenshu.com,category-education-cn
 host-suffix,hep.com.cn,category-education-cn
 host-suffix,hjapi.com,category-education-cn
@@ -92,6 +107,7 @@ host-suffix,jyeoo.net,category-education-cn
 host-suffix,jzagile.com,category-education-cn
 host-suffix,keboyunxiao.com,category-education-cn
 host-suffix,ketangpai.com,category-education-cn
+host-suffix,kmf.com,category-education-cn
 host-suffix,koocdn.com,category-education-cn
 host-suffix,koolearn.com,category-education-cn
 host-suffix,koopass.com,category-education-cn
@@ -100,6 +116,7 @@ host-suffix,liulishuo.com,category-education-cn
 host-suffix,llsapp.com,category-education-cn
 host-suffix,llscdn.com,category-education-cn
 host-suffix,llsserver.com,category-education-cn
+host-suffix,lxzwedu.com,category-education-cn
 host-suffix,magedu.com,category-education-cn
 host-suffix,maimemo.com,category-education-cn
 host-suffix,maimemostatus.com,category-education-cn
@@ -108,6 +125,7 @@ host-suffix,mddclass.com,category-education-cn
 host-suffix,modex.com.cn,category-education-cn
 host-suffix,mojidict.com,category-education-cn
 host-suffix,mooc.cn,category-education-cn
+host-suffix,muchong.com,category-education-cn
 host-suffix,mypep.cn,category-education-cn
 host-suffix,nattest-china.com,category-education-cn
 host-suffix,ncss.cn,category-education-cn
@@ -138,7 +156,9 @@ host-suffix,shanbay.com,category-education-cn
 host-suffix,shareintelli.com,category-education-cn
 host-suffix,sksight.com,category-education-cn
 host-suffix,smartedu.cn,category-education-cn
+host-suffix,sparke.cn,category-education-cn
 host-suffix,speiyou.com,category-education-cn
+host-suffix,stzy.com,category-education-cn
 host-suffix,sydw8.com,category-education-cn
 host-suffix,szu.app,category-education-cn
 host-suffix,szu.moe,category-education-cn
@@ -157,8 +177,11 @@ host-suffix,xiguacity.cn,category-education-cn
 host-suffix,xir.cn,category-education-cn
 host-suffix,xiyouyingyu.com,category-education-cn
 host-suffix,xkw.com,category-education-cn
+host-suffix,xmcimg.com,category-education-cn
 host-suffix,xueersi.com,category-education-cn
 host-suffix,xuetangx.com,category-education-cn
+host-suffix,yangcong345.com,category-education-cn
+host-suffix,yangcongxueyuan.com,category-education-cn
 host-suffix,ybccode.com,category-education-cn
 host-suffix,yeshj.com,category-education-cn
 host-suffix,yooc.me,category-education-cn
@@ -190,6 +213,7 @@ host-suffix,zuowenku.net,category-education-cn
 host-suffix,zuowenwang.net,category-education-cn
 host-suffix,zuoyebang.cc,category-education-cn
 host-suffix,zuoyebang.com,category-education-cn
+host-suffix,zww.com.cn,category-education-cn
 host-suffix,zxxk.com,category-education-cn
 host-suffix,zybang.com,category-education-cn
 host-suffix,zysn.net,category-education-cn

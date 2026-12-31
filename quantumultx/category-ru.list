@@ -1,6 +1,6 @@
 host,kp-config-smart-tv.akamaized.net,category-ru
 host,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,category-ru
-host,mvideo.edna.io,category-ru
+host-suffix,1440.space,category-ru
 host-suffix,1917live.red,category-ru
 host-suffix,24h.tv,category-ru
 host-suffix,2gis.ae,category-ru
@@ -22,11 +22,13 @@ host-suffix,5post.market,category-ru
 host-suffix,accesspoint.uz,category-ru
 host-suffix,acmvid.com,category-ru
 host-suffix,actualidad-rt.com,category-ru
+host-suffix,admkamyshin.info,category-ru
 host-suffix,adsadvisor.io,category-ru
 host-suffix,adygtelecom.com,category-ru
 host-suffix,ahilesva.info,category-ru
 host-suffix,alefbank.com,category-ru
 host-suffix,alfa.me,category-ru
+host-suffix,alfabank.sale,category-ru
 host-suffix,alfabank.st,category-ru
 host-suffix,algoritmika.org,category-ru
 host-suffix,amt-insurance.com,category-ru
@@ -52,11 +54,13 @@ host-suffix,baltnews.lt,category-ru
 host-suffix,bank131.com,category-ru
 host-suffix,baranky.com,category-ru
 host-suffix,bargipsy.com,category-ru
+host-suffix,barnaul.org,category-ru
 host-suffix,beeline.tv,category-ru
 host-suffix,beget.app,category-ru
 host-suffix,beget.cloud,category-ru
 host-suffix,beget.com,category-ru
 host-suffix,beget.de,category-ru
+host-suffix,beget.email,category-ru
 host-suffix,beget.hosting,category-ru
 host-suffix,beget.pro,category-ru
 host-suffix,beget.tech,category-ru
@@ -120,11 +124,13 @@ host-suffix,de-rt.com,category-ru
 host-suffix,de-rt.org,category-ru
 host-suffix,de-rtnews.com,category-ru
 host-suffix,de-rtnews.net,category-ru
+host-suffix,delta-dubbing.online,category-ru
 host-suffix,dert.online,category-ru
 host-suffix,dert.site,category-ru
 host-suffix,dert.tech,category-ru
 host-suffix,dev-my.com,category-ru
 host-suffix,dev-my.games,category-ru
+host-suffix,devmachine.ai,category-ru
 host-suffix,dodois.com,category-ru
 host-suffix,dodois.io,category-ru
 host-suffix,dodopizza.com,category-ru
@@ -152,6 +158,8 @@ host-suffix,eadaily.info,category-ru
 host-suffix,eadaily.net,category-ru
 host-suffix,eadaily.org,category-ru
 host-suffix,eaptechka.online,category-ru
+host-suffix,edna.id,category-ru
+host-suffix,edna.io,category-ru
 host-suffix,edu22.info,category-ru
 host-suffix,eligens.cl,category-ru
 host-suffix,eligens.com.br,category-ru
@@ -215,6 +223,7 @@ host-suffix,gismeteo.net,category-ru
 host-suffix,gismeteo.st,category-ru
 host-suffix,gogettaxi.org,category-ru
 host-suffix,goicq.org,category-ru
+host-suffix,goodline.info,category-ru
 host-suffix,gorzdrav.org,category-ru
 host-suffix,goup.ai,category-ru
 host-suffix,gramotei.online,category-ru
@@ -279,6 +288,7 @@ host-suffix,icqtoday.com,category-ru
 host-suffix,icqtutor.com,category-ru
 host-suffix,icqvideo.com,category-ru
 host-suffix,ideco.dev,category-ru
+host-suffix,imob.is,category-ru
 host-suffix,it-territory.com,category-ru
 host-suffix,ivi.tv,category-ru
 host-suffix,ivicdn.tv,category-ru
@@ -341,8 +351,11 @@ host-suffix,kaspersky.pt,category-ru
 host-suffix,kaspersky.ro,category-ru
 host-suffix,kaspersky.rs,category-ru
 host-suffix,kaspersky.se,category-ru
+host-suffix,kaspiysk.org,category-ru
+host-suffix,kchr.info,category-ru
 host-suffix,keyboardmen.com,category-ru
 host-suffix,khangar.net,category-ru
+host-suffix,khural.org,category-ru
 host-suffix,kinescopecdn.net,category-ru
 host-suffix,kinorium.com,category-ru
 host-suffix,knightspeak.com,category-ru
@@ -352,6 +365,7 @@ host-suffix,koronapay.com,category-ru
 host-suffix,koshelek.app,category-ru
 host-suffix,ktalk.host,category-ru
 host-suffix,ktech.team,category-ru
+host-suffix,kvantora.ai,category-ru
 host-suffix,lenta.com,category-ru
 host-suffix,lenta.tech,category-ru
 host-suffix,lexgarant.com,category-ru
@@ -362,9 +376,12 @@ host-suffix,mailicq.org,category-ru
 host-suffix,maritimebank.com,category-ru
 host-suffix,mcc250.pub.3gppnetwork.org,category-ru
 host-suffix,mcs.st,category-ru
+host-suffix,mediascope.net,category-ru
 host-suffix,medrocket.me,category-ru
 host-suffix,medsi.com,category-ru
 host-suffix,medsi.pro,category-ru
+host-suffix,megabitus.com,category-ru
+host-suffix,megafon.cloud,category-ru
 host-suffix,megafon.com,category-ru
 host-suffix,megamarket.tech,category-ru
 host-suffix,mel.fm,category-ru
@@ -391,6 +408,7 @@ host-suffix,mp.world,category-ru
 host-suffix,mpgw-my.com,category-ru
 host-suffix,mradx.net,category-ru
 host-suffix,mts-ws.net,category-ru
+host-suffix,murom.info,category-ru
 host-suffix,mvk.com,category-ru
 host-suffix,my-manager-account.com,category-ru
 host-suffix,my.com,category-ru
@@ -410,6 +428,9 @@ host-suffix,netschool.website,category-ru
 host-suffix,ngenix.net,category-ru
 host-suffix,noticias-rt.com,category-ru
 host-suffix,notimundo.press,category-ru
+host-suffix,novoshakhtinsk.org,category-ru
+host-suffix,ntagil.org,category-ru
+host-suffix,o7.com,category-ru
 host-suffix,odnoklasniki.by,category-ru
 host-suffix,odnoklasniki.ua,category-ru
 host-suffix,odnoklassniki.am,category-ru
@@ -427,7 +448,9 @@ host-suffix,okl.lt,category-ru
 host-suffix,okolo.app,category-ru
 host-suffix,opennet.dev,category-ru
 host-suffix,oskelly.co,category-ru
+host-suffix,oskol.city,category-ru
 host-suffix,ostin.com,category-ru
+host-suffix,otzovik.com,category-ru
 host-suffix,ozon.app,category-ru
 host-suffix,ozon.by,category-ru
 host-suffix,ozon.com,category-ru
@@ -454,9 +477,11 @@ host-suffix,ozonru.eu,category-ru
 host-suffix,ozonru.me,category-ru
 host-suffix,ozonusercontent.com,category-ru
 host-suffix,paywb.com,category-ru
+host-suffix,payzonaecom.com,category-ru
 host-suffix,perekrestok.com,category-ru
 host-suffix,pixonic.com,category-ru
 host-suffix,pobeda.page,category-ru
+host-suffix,podryad.tv,category-ru
 host-suffix,polza.ai,category-ru
 host-suffix,popmechanic.io,category-ru
 host-suffix,poudobnee.com,category-ru
@@ -480,6 +505,7 @@ host-suffix,rbsgate.com,category-ru
 host-suffix,rbsuat.com,category-ru
 host-suffix,rbth.com,category-ru
 host-suffix,reaviz.com,category-ru
+host-suffix,redcom.net,category-ru
 host-suffix,reg.cloud,category-ru
 host-suffix,reg.com,category-ru
 host-suffix,renins.com,category-ru
@@ -543,6 +569,7 @@ host-suffix,ru,category-ru
 host-suffix,ru.ccb.com,category-ru
 host-suffix,ru.com,category-ru
 host-suffix,ru.net,category-ru
+host-suffix,rubtsovsk.org,category-ru
 host-suffix,rugpt.io,category-ru
 host-suffix,ruhub.tv,category-ru
 host-suffix,runewsrt.com,category-ru
@@ -597,6 +624,7 @@ host-suffix,smartmed.pro,category-ru
 host-suffix,smena.cafe,category-ru
 host-suffix,smotreshka.tv,category-ru
 host-suffix,sn-esp.site,category-ru
+host-suffix,sobranie.info,category-ru
 host-suffix,sokolov.io,category-ru
 host-suffix,sourcecraft.dev,category-ru
 host-suffix,spasibo.digital,category-ru
@@ -642,19 +670,23 @@ host-suffix,tildacdn.com,category-ru
 host-suffix,tildacdn.net,category-ru
 host-suffix,timeweb.cloud,category-ru
 host-suffix,timeweb.com,category-ru
+host-suffix,timeweb.org,category-ru
 host-suffix,timeweb.tech,category-ru
 host-suffix,timewebcloud.kz,category-ru
 host-suffix,tinkoff-group.com,category-ru
 host-suffix,tinkoff.ai,category-ru
 host-suffix,tinkoffmobile.com,category-ru
 host-suffix,tips.tips,category-ru
+host-suffix,tiwi.pro,category-ru
 host-suffix,tochka-tech.com,category-ru
 host-suffix,tochka.com,category-ru
 host-suffix,tok.media,category-ru
 host-suffix,tokenator.top,category-ru
+host-suffix,tomyo.app,category-ru
 host-suffix,trbcdn.net,category-ru
 host-suffix,turbopages.org,category-ru
 host-suffix,tvoyodbo.online,category-ru
+host-suffix,twc1.net,category-ru
 host-suffix,ubs.com,category-ru
 host-suffix,ucoz.ae,category-ru
 host-suffix,ucoz.club,category-ru
@@ -690,6 +722,7 @@ host-suffix,unidraw.io,category-ru
 host-suffix,unirest.tech,category-ru
 host-suffix,userapi.com,category-ru
 host-suffix,usocial.pro,category-ru
+host-suffix,vigo.tech,category-ru
 host-suffix,vimu.tv,category-ru
 host-suffix,viqeo.tv,category-ru
 host-suffix,viqeotv.com,category-ru
@@ -730,6 +763,7 @@ host-suffix,vkuservideo.net,category-ru
 host-suffix,vkworkspace.kz,category-ru
 host-suffix,vmailru.net,category-ru
 host-suffix,volganet.net,category-ru
+host-suffix,volna.top,category-ru
 host-suffix,vscale.blog,category-ru
 host-suffix,vscale.io,category-ru
 host-suffix,vtb-direct.com,category-ru
@@ -796,6 +830,7 @@ host-suffix,xn--p1acf,category-ru
 host-suffix,xn--p1ai,category-ru
 host-suffix,ya.cc,category-ru
 host-suffix,yadi.sk,category-ru
+host-suffix,yadro.com,category-ru
 host-suffix,yads.tech,category-ru
 host-suffix,yandex,category-ru
 host-suffix,yandex-ad.cn,category-ru
@@ -846,7 +881,6 @@ host-suffix,yandexdataschool.com,category-ru
 host-suffix,yandexgo.com,category-ru
 host-suffix,yandexmetrica.com,category-ru
 host-suffix,yandexwebcache.net,category-ru
-host-suffix,yandexwebcache.org,category-ru
 host-suffix,yango-ads.com,category-ru
 host-suffix,yango-b2b.com,category-ru
 host-suffix,yango-team.com,category-ru
@@ -869,5 +903,7 @@ host-suffix,ydb.tech,category-ru
 host-suffix,yndx.net,category-ru
 host-suffix,youla.io,category-ru
 host-suffix,yourgood.app,category-ru
+host-suffix,zapishu.me,category-ru
+host-suffix,zsttk.net,category-ru
 host-suffix,zvuk-b2b.com,category-ru
 host-suffix,zvuk.com,category-ru
