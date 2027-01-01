@@ -3,13 +3,13 @@
   "sources": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "0630bc5add4855e5565b08ecc986ff6903164420",
       "license": "MIT",
       "url": "https://github.com/v2fly/domain-list-community"
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "84ecef74760e3fb28e4a55a54847b0469c161b68",
+      "commit": "4b15b2a7ff4e1567f11e022f0021d02b60f1d3f0",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },

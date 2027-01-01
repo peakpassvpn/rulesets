@@ -31,6 +31,7 @@ host-suffix,akibank.ru,category-finance
 host-suffix,akita-bank.co.jp,category-finance
 host-suffix,albank.ru,category-finance
 host-suffix,alefbank.com,category-finance
+host-suffix,alfa.fp.f6.security,category-finance
 host-suffix,alfa.me,category-finance
 host-suffix,alfabank.ru,category-finance
 host-suffix,alfabank.sale,category-finance
@@ -1225,6 +1226,7 @@ host-suffix,vneshtbank.ru,category-finance
 host-suffix,vtb-direct.com,category-finance
 host-suffix,vtb-grants.fut.ru,category-finance
 host-suffix,vtb.com,category-finance
+host-suffix,vtb.fp.f6.security,category-finance
 host-suffix,vtb.ru,category-finance
 host-suffix,vtbbo.ru,category-finance
 host-suffix,vtbglobalperspectives.com,category-finance

@@ -13,13 +13,13 @@
   "sources": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "commit": "0630bc5add4855e5565b08ecc986ff6903164420",
       "license": "MIT",
       "url": "https://github.com/v2fly/domain-list-community"
     },
     "china_ip": {
       "repository": "gaoyifan/china-operator-ip",
-      "commit": "84ecef74760e3fb28e4a55a54847b0469c161b68",
+      "commit": "4b15b2a7ff4e1567f11e022f0021d02b60f1d3f0",
       "license": "MIT",
       "url": "https://github.com/gaoyifan/china-operator-ip"
     },
@@ -3409,18 +3409,18 @@
         }
       },
       "category-bank-ru": {
-        "canonical_count": 359,
-        "portable_count": 359,
+        "canonical_count": 361,
+        "portable_count": 361,
         "omitted_from_portable_clients": {
           "unsupported_rules": 0
         },
         "clients": {
-          "mihomo": 359,
-          "singbox": 359,
-          "surge": 359,
-          "loon": 359,
-          "shadowrocket": 359,
-          "quantumultx": 359
+          "mihomo": 361,
+          "singbox": 361,
+          "surge": 361,
+          "loon": 361,
+          "shadowrocket": 361,
+          "quantumultx": 361
         }
       },
       "category-betting-ru": {
@@ -3904,18 +3904,18 @@
         }
       },
       "category-finance": {
-        "canonical_count": 1274,
-        "portable_count": 1274,
+        "canonical_count": 1276,
+        "portable_count": 1276,
         "omitted_from_portable_clients": {
           "unsupported_rules": 0
         },
         "clients": {
-          "mihomo": 1274,
-          "singbox": 1274,
-          "surge": 1274,
-          "loon": 1274,
-          "shadowrocket": 1274,
-          "quantumultx": 1274
+          "mihomo": 1276,
+          "singbox": 1276,
+          "surge": 1276,
+          "loon": 1276,
+          "shadowrocket": 1276,
+          "quantumultx": 1276
         }
       },
       "category-flight-simulator": {
@@ -23614,18 +23614,18 @@
         }
       },
       "cn-ip": {
-        "canonical_count": 5407,
-        "portable_count": 5407,
+        "canonical_count": 5414,
+        "portable_count": 5414,
         "omitted_from_portable_clients": {
           "unsupported_rules": 0
         },
         "clients": {
-          "mihomo": 5407,
-          "singbox": 5407,
-          "surge": 5407,
-          "loon": 5407,
-          "shadowrocket": 5407,
-          "quantumultx": 5407
+          "mihomo": 5414,
+          "singbox": 5414,
+          "surge": 5414,
+          "loon": 5414,
+          "shadowrocket": 5414,
+          "quantumultx": 5414
         }
       }
     }
@@ -23643,12 +23643,12 @@
     },
     {
       "path": "README.md",
-      "sha256": "3e699a7209a2442c1bbab1f7cc164c546210759cd5c8156e9df8008fca4b47af",
+      "sha256": "bb2c6eb383a6d194af53307eeb835f78659ef46217c071fb229ae97f239d5ee6",
       "size": 930071
     },
     {
       "path": "catalog.json",
-      "sha256": "5869bc1fb0e3007e32b1780d3f4c6a20c9b159641bd08c854e2941fd5234d872",
+      "sha256": "73a1a7043592910423d8f1a59a59739a54f2a6ab91192343a9bdd32be986d8ac",
       "size": 1273143
     },
     {
@@ -24778,8 +24778,8 @@
     },
     {
       "path": "loon/category-bank-ru.list",
-      "sha256": "26142db0c5dc9a02da963b034def72f29e44a8f5a12b171e32a912db8e46ba09",
-      "size": 9629
+      "sha256": "3e43e174eb9e8c1ce58ff01df9f493a1ae3053e56db5d345d6e8ca4c2b0ed849",
+      "size": 9696
     },
     {
       "path": "loon/category-betting-ru.list",
@@ -24943,8 +24943,8 @@
     },
     {
       "path": "loon/category-finance.list",
-      "sha256": "66d4402725481e5227313079caf3e5b3baca755f28c074e6987a83e81583595b",
-      "size": 36826
+      "sha256": "308f2f9ed65da4a60335edc79cfc5847a26876f5694f251cc2d0edf12fe76e0f",
+      "size": 36893
     },
     {
       "path": "loon/category-flight-simulator.list",
@@ -25553,8 +25553,8 @@
     },
     {
       "path": "loon/cn-ip.list",
-      "sha256": "88265c92d75e65a132badc41ba5c847c753ab17af792ea404d1d52685843d878",
-      "size": 190970
+      "sha256": "777a350f0076e4a73d147cbc4fde28cfcadb585502f362e49eed03422362f140",
+      "size": 191215
     },
     {
       "path": "loon/cn.list",
@@ -32643,8 +32643,8 @@
     },
     {
       "path": "mihomo/category-bank-ru.yaml",
-      "sha256": "69c13dfa82cedc6707c9ea1cf1aa4f4c7d215e6dc4e057afd0922c746f97d950",
-      "size": 11793
+      "sha256": "5713c130631a84957c841b62d45761cb98d0f4548814cf432f00b439f4043f4d",
+      "size": 11872
     },
     {
       "path": "mihomo/category-betting-ru.yaml",
@@ -32808,8 +32808,8 @@
     },
     {
       "path": "mihomo/category-finance.yaml",
-      "sha256": "ed5eb63c92ef8251e3fa069442caed82c34a40786dc9eb206db2250640b8ffa9",
-      "size": 44480
+      "sha256": "2979172ad6804737e2cfb7e1d5fd1779c26d39160081995f901c699196e749ae",
+      "size": 44559
     },
     {
       "path": "mihomo/category-flight-simulator.yaml",
@@ -33418,8 +33418,8 @@
     },
     {
       "path": "mihomo/cn-ip.yaml",
-      "sha256": "347962157c808199560c7c89516e0111866e177e200c4aa3226359560e24ddbc",
-      "size": 163945
+      "sha256": "5db4280182f8a7b59cb3a01682c7b943128ae0a3eb27509b804eefeb05a73146",
+      "size": 164155
     },
     {
       "path": "mihomo/cn.yaml",
@@ -40508,8 +40508,8 @@
     },
     {
       "path": "quantumultx/category-bank-ru.list",
-      "sha256": "b9b13a30dd77769ea60ca50e37f5be749365ee879e5dae17605aae8db0f21083",
-      "size": 15014
+      "sha256": "ea68f71e4382843e7fe97996e6d4446280402713270acad894eb48368b376c7c",
+      "size": 15111
     },
     {
       "path": "quantumultx/category-betting-ru.list",
@@ -40673,8 +40673,8 @@
     },
     {
       "path": "quantumultx/category-finance.list",
-      "sha256": "f43a228b97e4362cf61806ecfaf0da4e08d0ccdecaa5bf7b00e8702361a29d59",
-      "size": 55936
+      "sha256": "ffd0623dc13db0aa1329b365eb1877dce1f5f1e29e9357317208fa2b1acf5b71",
+      "size": 56033
     },
     {
       "path": "quantumultx/category-flight-simulator.list",
@@ -41283,8 +41283,8 @@
     },
     {
       "path": "quantumultx/cn-ip.list",
-      "sha256": "5638dcb4f6f88448067ccd5cbaaca20bf03279017db167f77c07fde5108baf7d",
-      "size": 163935
+      "sha256": "7717cb3444b06904de522f489be824846b782ad9e83c276cef8ab052ecd401e8",
+      "size": 164145
     },
     {
       "path": "quantumultx/cn.list",
@@ -48373,8 +48373,8 @@
     },
     {
       "path": "shadowrocket/category-bank-ru.list",
-      "sha256": "26142db0c5dc9a02da963b034def72f29e44a8f5a12b171e32a912db8e46ba09",
-      "size": 9629
+      "sha256": "3e43e174eb9e8c1ce58ff01df9f493a1ae3053e56db5d345d6e8ca4c2b0ed849",
+      "size": 9696
     },
     {
       "path": "shadowrocket/category-betting-ru.list",
@@ -48538,8 +48538,8 @@
     },
     {
       "path": "shadowrocket/category-finance.list",
-      "sha256": "66d4402725481e5227313079caf3e5b3baca755f28c074e6987a83e81583595b",
-      "size": 36826
+      "sha256": "308f2f9ed65da4a60335edc79cfc5847a26876f5694f251cc2d0edf12fe76e0f",
+      "size": 36893
     },
     {
       "path": "shadowrocket/category-flight-simulator.list",
@@ -49148,8 +49148,8 @@
     },
     {
       "path": "shadowrocket/cn-ip.list",
-      "sha256": "88265c92d75e65a132badc41ba5c847c753ab17af792ea404d1d52685843d878",
-      "size": 190970
+      "sha256": "777a350f0076e4a73d147cbc4fde28cfcadb585502f362e49eed03422362f140",
+      "size": 191215
     },
     {
       "path": "shadowrocket/cn.list",
@@ -56238,8 +56238,8 @@
     },
     {
       "path": "singbox/category-bank-ru.srs",
-      "sha256": "bf2bde37b536d89a17db9c578c5f96ededf3b9569da7eca080897392f570cce7",
-      "size": 2482
+      "sha256": "2bf8c6bf753cdbc3bbdfab1b64869808a884a0e25614ec6829ea00ed694796e6",
+      "size": 2507
     },
     {
       "path": "singbox/category-betting-ru.srs",
@@ -56403,8 +56403,8 @@
     },
     {
       "path": "singbox/category-finance.srs",
-      "sha256": "dc92a30a6b5d0f43423a0992f47019dd28cd44c6f8cca48acdc57a3d53664880",
-      "size": 10100
+      "sha256": "bb75ed61a0b3b143f43b664cf2339c179ea9867ef6d4445551cfcdfa30f2b2c4",
+      "size": 10119
     },
     {
       "path": "singbox/category-flight-simulator.srs",
@@ -57013,8 +57013,8 @@
     },
     {
       "path": "singbox/cn-ip.srs",
-      "sha256": "e6a85c0d42e51ecc3bdf297842b1641fab5c187a1c4ba9bb53ec905d4cc199a8",
-      "size": 20036
+      "sha256": "a5c486bacce332ad7b79a1ba9b73e1a628642e5acfbc7cb17a0c8e9c8fb83846",
+      "size": 20041
     },
     {
       "path": "singbox/cn.srs",
@@ -64103,8 +64103,8 @@
     },
     {
       "path": "surge/category-bank-ru.list",
-      "sha256": "26142db0c5dc9a02da963b034def72f29e44a8f5a12b171e32a912db8e46ba09",
-      "size": 9629
+      "sha256": "3e43e174eb9e8c1ce58ff01df9f493a1ae3053e56db5d345d6e8ca4c2b0ed849",
+      "size": 9696
     },
     {
       "path": "surge/category-betting-ru.list",
@@ -64268,8 +64268,8 @@
     },
     {
       "path": "surge/category-finance.list",
-      "sha256": "66d4402725481e5227313079caf3e5b3baca755f28c074e6987a83e81583595b",
-      "size": 36826
+      "sha256": "308f2f9ed65da4a60335edc79cfc5847a26876f5694f251cc2d0edf12fe76e0f",
+      "size": 36893
     },
     {
       "path": "surge/category-flight-simulator.list",
@@ -64878,8 +64878,8 @@
     },
     {
       "path": "surge/cn-ip.list",
-      "sha256": "88265c92d75e65a132badc41ba5c847c753ab17af792ea404d1d52685843d878",
-      "size": 190970
+      "sha256": "777a350f0076e4a73d147cbc4fde28cfcadb585502f362e49eed03422362f140",
+      "size": 191215
     },
     {
       "path": "surge/cn.list",

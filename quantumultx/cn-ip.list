@@ -1567,7 +1567,7 @@ ip-cidr,110.173.192.0/19,cn-ip
 ip-cidr,110.176.0.0/12,cn-ip
 ip-cidr,110.199.0.0/16,cn-ip
 ip-cidr,110.203.0.0/23,cn-ip
-ip-cidr,110.211.0.0/23,cn-ip
+ip-cidr,110.211.0.0/22,cn-ip
 ip-cidr,110.218.0.0/15,cn-ip
 ip-cidr,110.228.0.0/14,cn-ip
 ip-cidr,110.236.0.0/15,cn-ip
@@ -4227,7 +4227,6 @@ ip6-cidr,2400:f720::/32,cn-ip
 ip6-cidr,2400:fe00::/32,cn-ip
 ip6-cidr,2401:800::/32,cn-ip
 ip6-cidr,2401:1160::/32,cn-ip
-ip6-cidr,2401:1200::/48,cn-ip
 ip6-cidr,2401:1320::/32,cn-ip
 ip6-cidr,2401:18ef:1000::/44,cn-ip
 ip6-cidr,2401:1d40::/32,cn-ip
@@ -5274,7 +5273,15 @@ ip6-cidr,240a:a038::/29,cn-ip
 ip6-cidr,240a:a040::/26,cn-ip
 ip6-cidr,240a:a080::/25,cn-ip
 ip6-cidr,240a:a100::/24,cn-ip
-ip6-cidr,240a:a200::/23,cn-ip
+ip6-cidr,240a:a200::/24,cn-ip
+ip6-cidr,240a:a300::/26,cn-ip
+ip6-cidr,240a:a340::/31,cn-ip
+ip6-cidr,240a:a342::/32,cn-ip
+ip6-cidr,240a:a344::/30,cn-ip
+ip6-cidr,240a:a348::/29,cn-ip
+ip6-cidr,240a:a350::/28,cn-ip
+ip6-cidr,240a:a360::/27,cn-ip
+ip6-cidr,240a:a380::/25,cn-ip
 ip6-cidr,240a:a400::/22,cn-ip
 ip6-cidr,240a:a800::/31,cn-ip
 ip6-cidr,240a:a804::/31,cn-ip
